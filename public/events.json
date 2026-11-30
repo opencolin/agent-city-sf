@@ -1923,6 +1923,26 @@
   "image": "https://images.lumacdn.com/uploads/cz/5ee2d4ae-cb5a-4953-b944-eb607ac0f98f.png"
  },
  {
+  "name": "Notion Market",
+  "date": "2026-12-10",
+  "time": "3:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Richelle Stewart",
+   "Nancy Chen"
+  ],
+  "link": "https://luma.com/notion-market",
+  "source": "Notion",
+  "score": 0,
+  "kind": "talk",
+  "neighborhood": "Yerba Buena",
+  "city": "San Francisco",
+  "lat": 37.78733766462052,
+  "lng": -122.40476664315727,
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/yi/491fc96e-338f-498c-8a20-3044db07a3ba.png"
+ },
+ {
   "name": "Agent37: Agent Builder Demo Night",
   "date": "2026-12-10",
   "time": "5:00 PM",
@@ -2385,6 +2405,27 @@
   "lng": -122.43568039018699,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png"
+ },
+ {
+  "name": "Banff Mountain Film Festival World Tour - San Francisco",
+  "date": "2026-12-14",
+  "time": "5:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [],
+  "link": "https://luma.com/banff",
+  "source": "WorkOS",
+  "score": 0,
+  "kind": "talk",
+  "venue": "Palace of Fine Arts Theatre",
+  "address": "Palace of Fine Arts Theatre, 3301 Lyon St, San Francisco, CA 94123, USA",
+  "short_address": "3301 Lyon St, San Francisco",
+  "neighborhood": "Marina District",
+  "city": "San Francisco",
+  "place_id": "ChIJmaQNTACHhYAR7_voNH_Bays",
+  "lat": 37.8018942,
+  "lng": -122.4483494,
+  "venue_visibility": "public",
+  "image": "https://images.lumacdn.com/uploads/gq/041b5623-3912-4e86-a832-5edfc7afaf42.jpg"
  },
  {
   "name": "Women in Tech, Fintech, AI, Startups, Networking Event & Elevator Pitch SF",
