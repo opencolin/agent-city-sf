@@ -1596,6 +1596,25 @@
   "image": "https://images.lumacdn.com/uploads/3s/f9d7c1da-e6ac-4528-be36-c1369b86e0dc.png"
  },
  {
+  "name": "GTM Series #05: Jason Lemkin, SaaStr AI",
+  "date": "2026-12-08",
+  "time": "6:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Ava Ghilarducci"
+  ],
+  "link": "https://luma.com/gtm-series-jason-lemkin",
+  "source": "Granola",
+  "score": 0,
+  "kind": "talk",
+  "neighborhood": "Yerba Buena",
+  "city": "San Francisco",
+  "lat": 37.782732663078086,
+  "lng": -122.40121165916865,
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/i8/f0f73b7e-842f-48c5-ba1d-85f5c032a0e6.png"
+ },
+ {
   "name": "OpenOakland - Civic Tech for the Community December Meeting",
   "date": "2026-12-08",
   "time": "6:30 PM",
@@ -1825,6 +1844,26 @@
   "lng": -121.98579,
   "venue_visibility": "public",
   "image": "https://secure.meetupstatic.com/photos/event/3/d/7/9/600_530115737.jpeg"
+ },
+ {
+  "name": "Assistant Benchmark Presents: Agent Wars",
+  "date": "2026-12-09",
+  "time": "7:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "David Pawlan",
+   "Brittney Le Roy"
+  ],
+  "link": "https://luma.com/hz1hopu7",
+  "source": "Merit Systems",
+  "score": 0,
+  "kind": "talk",
+  "neighborhood": "SoMa",
+  "city": "San Francisco",
+  "lat": 37.774276765082305,
+  "lng": -122.41214617052388,
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/qq/ca9a4ec9-516b-4ea9-bf92-b2472e1823ca.png"
  },
  {
   "name": "AI INFRA SUMMIT 6",
@@ -2304,6 +2343,29 @@
   "image": "https://images.lumacdn.com/uploads/ba/315ab204-fb21-415c-8f3b-7f9a9a9fc499.png"
  },
  {
+  "name": "Artist Talk: Mario Klingemann & Simon Hudson",
+  "date": "2026-12-13",
+  "time": "12:00 PM",
+  "location": "Palo Alto, CA",
+  "hosts": [
+   "NODE"
+  ],
+  "link": "https://luma.com/node-Botto",
+  "source": "NODE",
+  "score": 0,
+  "kind": "talk",
+  "venue": "NODE",
+  "address": "NODE, 180 University Ave, Palo Alto, CA 94301, USA",
+  "short_address": "180 University Ave, Palo Alto",
+  "neighborhood": "Downtown North",
+  "city": "Palo Alto",
+  "place_id": "ChIJJUwcDSe7j4AROb902d__VUI",
+  "lat": 37.4444693,
+  "lng": -122.1627873,
+  "venue_visibility": "public",
+  "image": "https://images.lumacdn.com/uploads/dq/19c78968-d015-434a-8731-240066943b7f.png"
+ },
+ {
   "name": "Accelr8 | Dinner + Demo Night",
   "date": "2026-12-13",
   "time": "7:00 PM",
@@ -2515,5 +2577,27 @@
   "lng": -122.43633467930692,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png"
+ },
+ {
+  "name": "Mango Hacks",
+  "date": "2027-01-23",
+  "time": "8:00 AM",
+  "location": "Bay Area",
+  "hosts": [
+   "krishay suresh",
+   "Kush Theethira"
+  ],
+  "link": "https://luma.com/j95l4cwz",
+  "source": "Mango Hacks",
+  "score": 0,
+  "kind": "hackathon",
+  "venue": "San Francisco Bay Area",
+  "address": "San Francisco Bay Area, CA, USA",
+  "short_address": "San Francisco Bay Area",
+  "place_id": "ChIJtdeIpqODhYARqR9GV4QbiYw",
+  "lat": 37.8271784,
+  "lng": -122.29130780000001,
+  "venue_visibility": "public",
+  "image": "https://images.lumacdn.com/uploads/vc/c63ad4af-0010-45d2-94d2-c2dd195a2bb5.jpg"
  }
 ]
