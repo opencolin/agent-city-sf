@@ -2577,27 +2577,5 @@
   "lng": -122.43633467930692,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png"
- },
- {
-  "name": "Mango Hacks",
-  "date": "2027-01-23",
-  "time": "8:00 AM",
-  "location": "Bay Area",
-  "hosts": [
-   "krishay suresh",
-   "Kush Theethira"
-  ],
-  "link": "https://luma.com/j95l4cwz",
-  "source": "Mango Hacks",
-  "score": 0,
-  "kind": "hackathon",
-  "venue": "San Francisco Bay Area",
-  "address": "San Francisco Bay Area, CA, USA",
-  "short_address": "San Francisco Bay Area",
-  "place_id": "ChIJtdeIpqODhYARqR9GV4QbiYw",
-  "lat": 37.8271784,
-  "lng": -122.29130780000001,
-  "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/vc/c63ad4af-0010-45d2-94d2-c2dd195a2bb5.jpg"
  }
 ]
