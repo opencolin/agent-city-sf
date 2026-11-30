@@ -1,0 +1,29 @@
+public/index.html
+  s_5223872918bdc2::t_66c1fbfc2966ad 225-227,446
+  s_5223872918bdc2::t_7dc01b5828c108 647-653,704-705,709-710,771,777,782,842,860,1161
+scripts/fetch_calendars.py
+  s_5223872918bdc2::t_66c1fbfc2966ad 42,50-51
+  s_5223872918bdc2::t_4e62addb2aad1b 41,43-46,48,52,178-179
+scripts/fetch_events.py
+  s_5223872918bdc2::t_4e62addb2aad1b 12,23,25-27,57-60,67
+scripts/daily_agent.py
+  s_5223872918bdc2::t_4e62addb2aad1b 62-63,228-229,234,245
+public/events.json
+  s_5223872918bdc2::t_12bf3535f6de5a 200,998,1016,1037,1937,2023,2049,2161,2300,2418
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1895cfba4337a2adecc23b0e1113a40f08513e90",
+  "prompts": {},
+  "sessions": {
+    "s_5223872918bdc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3804b475-5484-43ec-8ccd-cc9c939c5c25",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
