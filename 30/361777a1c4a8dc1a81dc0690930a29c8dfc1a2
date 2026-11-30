@@ -1,0 +1,19 @@
+public/events.json
+  s_5223872918bdc2::t_3b6aabc1de4fc8 1598-1616,1848-1867,2345-2367,2580-2601
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "30361777a1c4a8dc1a81dc0690930a29c8dfc1a2",
+  "prompts": {},
+  "sessions": {
+    "s_5223872918bdc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3804b475-5484-43ec-8ccd-cc9c939c5c25",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
