@@ -222,6 +222,9 @@ nav.sections a:hover { text-decoration: underline; }
 .badge.hack { background: #fde2dc; color: #8a1c12; }
 .badge.demo { background: #dfeaf3; color: #1d4a6e; }
 .badge.talk { background: var(--chip); color: var(--ink-2); }
+.badge.social { background: #f3e3ef; color: #6e1d5c; }
+:root[data-theme="dark"] .badge.social { background: #40203a; color: #efbfe3; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .badge.social { background: #40203a; color: #efbfe3; } }
 :root[data-theme="dark"] .badge.hack { background: #4a1f19; color: #ffb4a8; }
 :root[data-theme="dark"] .badge.demo { background: #1b3346; color: #b6d4ec; }
 @media (prefers-color-scheme: dark) {
@@ -440,6 +443,7 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
     <a href="#tonightBand">Tonight</a>
     <a href="#hackathons">Hackathons</a>
     <a href="#demos">Demo Days</a>
+    <a href="#society">Society</a>
     <a href="#credits">Free Credits</a>
     <a href="#accelerators">Accelerators</a>
     <a href="#venues">Where to Work</a>
@@ -640,6 +644,13 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
       <div class="flyer-grid" id="demoList"></div>
     </section>
 
+    <section class="band" id="society">
+      <div class="kicker">Society · Parties &amp; Mixers</div>
+      <h2 class="banner">The Society Page</h2>
+      <p class="lede">Where the tech scene goes when the laptops close: holiday parties, mixers, happy hours and the odd film night. <a href="#listings" data-filter="social" style="text-decoration:underline">See all of them →</a></p>
+      <div class="flyer-grid" id="socialList"></div>
+    </section>
+
     <section class="band" id="brunch">
       <div class="kicker">Food · #brunchlife</div>
       <h2 class="banner">Brunch Is a Business Meeting</h2>
@@ -690,10 +701,13 @@ const fmtDay = s => parseDay(s).toLocaleDateString("en-US", { weekday: "long", m
 const fmtShort = s => parseDay(s).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
 const city = l => (l || "").replace(/,\s*(CA|California)$/i, "");
 
-const KIND = { hack: "Hackathon", demo: "Demo & Pitch", talk: "Talk & Meetup" };
+const KIND = { hack: "Hackathon", demo: "Demo & Pitch", talk: "Talk & Meetup", social: "Social" };
+const SOCIAL = /happy hour|mixer|(?<!-)\bpart(y|ies)\b|afterparty|\bsocial\b(?! media)|soir[eé]e|\bgala\b|holiday|christmas|shipmas|karaoke|(?<!to-)\bmarket\b(?!ing| map| fit)|\bfilm\b|movie|trivia|game night|run club|\bhike\b|picnic|cocktail|\bdrinks\b|celebration/i;
 function classify(e) {
   const n = e.name;
   if (/hack|build (night|day)|buildathon|jam\b|map-a-thon|build bar|build boutique/i.test(n)) return "hack";
+  const staged = /demo|pitch|finale/i.test(n) && !/demo day afterparty/i.test(n);  // a demo night with a party after is still a demo night
+  if (!staged && (SOCIAL.test(n) || e.kind === "social")) return "social";
   if (/demo|pitch|shark|\bvc|fund|founder|investor|batter up/i.test(n)) return "demo";
   return e.kind === "hackathon" ? "hack" : e.kind === "demo" ? "demo" : "talk";
 }
@@ -754,17 +768,18 @@ function render() {
   const by = k => up.filter(e => e.k === k);
 
   // Ticker
-  const c = { hack: by("hack").length, demo: by("demo").length, talk: by("talk").length };
+  const c = { hack: by("hack").length, demo: by("demo").length, talk: by("talk").length, social: by("social").length };
 
 
   // Lead
   const n = (week.length || up.length);
   $("#leadHl").textContent = `San Francisco Has ${n} Builder Events This Week. Here Are the Ones Worth Your Night.`;
-  $("#leadDek").textContent = `${c.hack} hackathons, ${c.demo} demo days and pitch nights, and ${c.talk} talks across the Bay, pulled from Luma and ranked by eventhunt. Pick your persona and we'll tell you which rooms you'll like and actually get into.`;
+  $("#leadDek").textContent = `${c.hack} hackathons, ${c.demo} demo days and pitch nights, ${c.talk} talks and ${c.social} parties and mixers across the Bay, pulled from Luma and ranked by eventhunt. Pick your persona and we'll tell you which rooms you'll like and actually get into.`;
 
   // Columns
   $("#hackList").innerHTML = by("hack").slice(0, 3).map(storyHtml).join("");
   $("#demoList").innerHTML = by("demo").slice(0, 8).map(storyHtml).join("");
+  $("#socialList").innerHTML = by("social").slice(0, 8).map(storyHtml).join("") || `<p class="empty">No parties on the calendar yet.</p>`;
 
   const broke = up.filter(e => (e.k === "hack" && /AM/.test(e.time || "")) || /🍕|pizza|dinner|lunch|breakfast|brunch|coffee|croissant|bbq|happy hour|drinks|cocktail|taco|free food/i.test(e.name)).slice(0, 8);
   $("#brokeList").innerHTML = broke.map(miniHtml).join("");
@@ -824,7 +839,7 @@ function renderListings() {
   const last = isoLocal(new Date(Date.now() + 9 * 864e5));
   let up = EVENTS.filter(e => e.date >= today && e.date <= last);
   if (!up.length) up = EVENTS;
-  const opts = [["all", "Everything"], ["hack", "Hackathons"], ["demo", "Demo & Pitch"], ["talk", "Talks & Meetups"]];
+  const opts = [["all", "Everything"], ["hack", "Hackathons"], ["demo", "Demo & Pitch"], ["talk", "Talks & Meetups"], ["social", "Social"]];
   $("#filters").innerHTML = opts.map(([k, l]) => `<button type="button" class="chip" data-k="${k}" aria-pressed="${filter === k}">${l} <span style="opacity:.6">${k === "all" ? up.length : up.filter(e => e.k === k).length}</span></button>`).join("");
   const list = filter === "all" ? up : up.filter(e => e.k === filter);
   const days = {};
@@ -842,7 +857,7 @@ function renderToday() {
   $("#earTodayTxt").textContent = todays.length === 1 ? "event in the Bay today" : "events in the Bay today";
   const EVE = 17 * 60, day = todays.filter(e => evMins(e.time) < EVE), eve = todays.filter(e => evMins(e.time) >= EVE);
   const n = (es, k, one, many) => { const c = es.filter(e => e.k === k).length; return `${c} ${c === 1 ? one : many}`; };
-  const counts = es => `${n(es, "hack", "hackathon", "hackathons")}, ${n(es, "demo", "demo or pitch night", "demo and pitch nights")}, and ${n(es, "talk", "talk", "talks")}`;
+  const counts = es => `${n(es, "hack", "hackathon", "hackathons")}, ${n(es, "demo", "demo or pitch night", "demo and pitch nights")}, ${n(es, "talk", "talk", "talks")}, and ${n(es, "social", "social", "socials")}`;
   const rows = es => es.map(e => {
     const live = Math.abs(evMins(e.time) - mins) < 90 && evMins(e.time) <= mins;
     return rowHtml(e).replace('<span class="t">', `<span class="t">${live ? '<span class="now-tag">NOW</span><br>' : ""}`);
@@ -1143,7 +1158,7 @@ fetch("agent.json").then(r => r.ok ? r.json() : null).then(a => {
 // ── Page button: current page and section, with a menu of all sections ──
 (function () {
   const PAGES = [["front", "Front Page"], ["weather", "Weather"], ["todayBand", "Today"], ["tonightBand", "Tonight"], ["news", "Tech News"], ["credits", "Free Credits"], ["accelerators", "Accelerators"],
-    ["personas", "Sign Up"], ["venues", "Where to Work"], ["listings", "Next 10 Days"], ["style", "Style"], ["demos", "Demo Days"], ["brunch", "Brunch"], ["artifacts", "#buildweek"]]
+    ["personas", "Sign Up"], ["venues", "Where to Work"], ["listings", "Next 10 Days"], ["style", "Style"], ["demos", "Demo Days"], ["society", "Society"], ["brunch", "Brunch"], ["artifacts", "#buildweek"]]
     .filter(([id]) => document.getElementById(id)).map(([id, name], i) => ({ id, name, n: "A" + (i + 1), el: document.getElementById(id) }));
   const box = $("#pager"), btn = box.querySelector("button"), menu = $("#pagerMenu");
   menu.innerHTML = PAGES.map(p => `<li><a href="#${p.id}" data-id="${p.id}"><span class="n">${p.n}</span>${esc(p.name)}</a></li>`).join("")

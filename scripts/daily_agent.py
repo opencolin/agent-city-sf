@@ -59,6 +59,8 @@ TAVILY_QUERIES = [
     "Cafe Compute San Francisco luma",
     "Cursor Cafe San Francisco",
     f"founder brunch OR builders breakfast San Francisco {MONTH}",
+    f"tech happy hour OR mixer San Francisco {MONTH} luma",
+    f"startup holiday party OR afterparty San Francisco {MONTH}",
 ]
 X_QUERIES = [
     ("#buildweek", "social"),
@@ -223,12 +225,13 @@ def extract_events(pages):
         batch = items[i:i + 12]
         res = llm(f"""Today is {TODAY.isoformat()} in San Francisco. Below are web pages that may be event listings.
 For each one that is a single in-person event for builders (hackathon, demo day, pitch night, tech talk, meetup,
-founder dinner) happening in the San Francisco Bay Area between {TODAY.isoformat()} and {UNTIL.isoformat()},
+founder dinner), or a social event for the tech scene (a party, mixer, happy hour, holiday market or outing
+hosted by a tech company, a founder or a builder community; skip parties with no tie to tech), happening in the San Francisco Bay Area between {TODAY.isoformat()} and {UNTIL.isoformat()},
 return an object. Skip online-only events, recurring series pages, past events and anything you are not sure about.
 Never guess a date or a city: if the page doesn't state it, skip the page.
 
 Return only a JSON array of objects with keys: id, name, date (YYYY-MM-DD), time (like "6:00 PM" or null),
-city, venue (or null), hosts (array of org names, up to 4), kind ("hackathon", "demo" or "talk").
+city, venue (or null), hosts (array of org names, up to 4), kind ("hackathon", "demo", "talk" or "social").
 
 Pages:
 {json.dumps(batch, ensure_ascii=False)}""") or []
@@ -239,7 +242,7 @@ Pages:
             out.append({k: v for k, v in {
                 "name": e["name"].strip(), "date": e["date"], "time": e.get("time"), "location": f"{e['city']}, CA",
                 "hosts": e.get("hosts") or [], "link": src["url"], "source": (e.get("hosts") or [urllib.parse.urlsplit(src["url"]).netloc])[0],
-                "score": 0, "kind": e.get("kind") if e.get("kind") in ("hackathon", "demo", "talk") else kind_of(e["name"]),
+                "score": 0, "kind": e.get("kind") if e.get("kind") in ("hackathon", "demo", "talk", "social") else kind_of(e["name"]),
                 "venue": e.get("venue"), "city": e["city"], "venue_visibility": "public" if e.get("venue") else "guests-only",
                 "found_by": "agent",
             }.items() if v is not None})

@@ -38,9 +38,18 @@ def get(url):
         return r.read().decode("utf-8", "replace")
 
 
+SOCIAL = re.compile(
+    r"happy hour|mixer|(?<!-)\bpart(y|ies)\b|afterparty|\bsocial\b(?! media)|soir[eé]e|\bgala\b|holiday|christmas|shipmas|"
+    r"karaoke|(?<!to-)\bmarket\b(?!ing| map| fit)|\bfilm\b|movie|trivia|game night|run club|\bhike\b|picnic|cocktail|"
+    r"\bdrinks\b|celebration", re.I)  # keep in step with SOCIAL in public/index.html
+
+
 def kind_of(name):
-    if re.search(r"hack", name, re.I):
+    if re.search(r"hack|build (night|day)", name, re.I):
         return "hackathon"
+    staged = re.search(r"demo|pitch|finale", name, re.I) and not re.search(r"demo day afterparty", name, re.I)
+    if SOCIAL.search(name) and not staged:  # a demo night with a party after is still a demo night
+        return "social"
     if re.search(r"demo|pitch|showcase|show-and-tell", name, re.I):
         return "demo"
     return "talk"
@@ -166,7 +175,8 @@ def main():
             if r["link"] not in events and is_dupe(r, events):  # already listed under another link
                 continue
             old = events.get(r["link"], {})
-            events[r["link"]] = {**r, "kind": old.get("kind", r["kind"]), "score": old.get("score", 0)}
+            kind = r["kind"] if r["kind"] == "social" else old.get("kind", r["kind"])
+            events[r["link"]] = {**r, "kind": kind, "score": old.get("score", 0)}
             n += 1
         print(f"  {n:3d} Bay Area events from {source}")
         time.sleep(0.5)
