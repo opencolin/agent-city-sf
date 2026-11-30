@@ -1,33 +1,48 @@
 {
- "ran_at": "2026-11-29T04:28-08:00",
- "events": 111,
- "added": [],
- "dropped": 2,
+ "ran_at": "2026-11-30T04:31-08:00",
+ "events": 123,
+ "added": [
+  {
+   "name": "🚀 Startup Pitch Night SF | Builders for San Francisco",
+   "date": "2026-12-10",
+   "link": "https://luma.com/6jj1gzum",
+   "source": "Builders for San Francisco"
+  },
+  {
+   "name": "San Francisco Claude Meetup | Physical AI for Science Demo Night",
+   "date": "2026-12-05",
+   "link": "https://luma.com/claude-9us2",
+   "source": "Claude Community Events"
+  }
+ ],
+ "dropped": 5,
  "posts_added": 0,
  "log": [
-  "Build Week agent, Sun Nov 29 2026 4:28 AM PT",
-  "fetch_events.py:    10 Bay Area events for 'AI talks and meetups in San Francisco next week'",
+  "Build Week agent, Mon Nov 30 2026 4:31 AM PT",
+  "fetch_events.py:    13 Bay Area events for 'AI talks and meetups in San Francisco next week'",
   "  fetch_events.py failed: ^^^^^^^^^^^^^^^^^\n  File \"/home/tenki/actions-runner/_work/agent-city-sf/agent-city-sf/scripts/fetch_events.py\", line 62, in <lambda>\n    rows = sorted(events.values(), key=lambda e: (e[\"date\"], e[\"time\"] or \"\"))\n                                                             ~^^^^^^^^\nKeyError: 'time'",
-  "fetch_calendars.py: 113 events -> /home/tenki/actions-runner/_work/agent-city-sf/agent-city-sf/public/events.json",
+  "fetch_calendars.py: 126 events -> /home/tenki/actions-runner/_work/agent-city-sf/agent-city-sf/public/events.json",
   "tavily 'AI hackathon San Francisco November 2026': 15 results, 2 event links",
-  "tavily 'hackathon Bay Area this weekend November 2026': 15 results, 1 event links",
-  "tavily 'demo day San Francisco November 2026 startups': 15 results, 3 event links",
-  "tavily 'pitch night San Francisco November 2026': 15 results, 5 event links",
-  "tavily 'AI meetup San Francisco this week November 2026': 15 results, 3 event links",
-  "tavily 'builder events SoMa San Francisco November 2026 luma': 15 results, 4 event links",
-  "tavily 'agents hackathon Palo Alto OR Berkeley OR Oakland November 2026': 15 results, 5 event links",
+  "tavily 'hackathon Bay Area this weekend November 2026': 15 results, 3 event links",
+  "tavily 'demo day San Francisco November 2026 startups': 15 results, 1 event links",
+  "tavily 'pitch night San Francisco November 2026': 15 results, 3 event links",
+  "tavily 'AI meetup San Francisco this week November 2026': 15 results, 4 event links",
+  "tavily 'builder events SoMa San Francisco November 2026 luma': 15 results, 9 event links",
+  "tavily 'agents hackathon Palo Alto OR Berkeley OR Oakland November 2026': 15 results, 4 event links",
   "tavily '#buildweek San Francisco': 15 results, 0 event links",
-  "tavily 'Cafe Compute San Francisco luma': 15 results, 2 event links",
-  "tavily 'Cursor Cafe San Francisco': 15 results, 0 event links",
+  "tavily 'Cafe Compute San Francisco luma': 15 results, 1 event links",
+  "tavily 'Cursor Cafe San Francisco': 15 results, 1 event links",
   "tavily 'founder brunch OR builders breakfast San Francisco November 2026': 15 results, 0 event links",
   "aisa '#buildweek': 20 posts, 0 event links",
   "aisa '#buildswag': 1 posts, 0 event links",
   "aisa '#brunchlife (hackathon OR builders OR founders)': 1 posts, 0 event links",
   "aisa '(hackathon OR \"demo day\" OR \"pitch night\") (\"San Francisco\" OR SF) (url:lu.ma OR url:luma.com) -filter:replies': 20 posts, 46 event links",
-  "aisa '(\"AI meetup\" OR \"builders dinner\" OR hackathon) \"Bay Area\" (url:lu.ma OR url:luma.com OR url:partiful.com) -filter:replies': 20 posts, 22 event links",
-  "93 event links found, 90 not on the site yet",
+  "aisa '(\"AI meetup\" OR \"builders dinner\" OR hackathon) \"Bay Area\" (url:lu.ma OR url:luma.com OR url:partiful.com) -filter:replies': 5 posts, 4 event links",
+  "78 event links found, 73 not on the site yet",
   "  could not read https://luma.com/pdcbjkq9: HTTP Error 404: Not Found",
-  "  75 Luma links -> 53 Bay Area events; 15 other pages -> 1 events; 53 outside the next 30 days, 1 already listed under another link",
-  "0 events added, 2 past events dropped, 111 on the site; 0 new posts, 0 in social.json"
+  "  62 Luma links -> 44 Bay Area events; 11 other pages -> 0 events; 42 outside the next 30 days, 0 already listed under another link",
+  "  + 2026-12-10 🚀 Startup Pitch Night SF | Builders for San Francisco (https://luma.com/6jj1gzum)",
+  "  + 2026-12-05 San Francisco Claude Meetup | Physical AI for Science Demo Night (https://luma.com/claude-9us2)",
+  "2 events added, 5 past events dropped, 123 on the site; 0 new posts, 0 in social.json"
  ]
 }
