@@ -1,132 +1,5 @@
 [
  {
-  "name": "SF × MIT Hack Day: Peptides - Claims vs Evidence",
-  "date": "2026-11-29",
-  "time": "10:00 AM",
-  "location": "San Francisco, CA",
-  "hosts": [],
-  "link": "https://luma.com/sfxmit-peptides-staged",
-  "source": "HackList SF",
-  "score": 0,
-  "kind": "hackathon",
-  "image": "https://images.lumacdn.com/uploads/th/1752132e-e3bc-4b4d-a2a3-0396b59ea5cb.png",
-  "neighborhood": "Clarendon Heights",
-  "city": "San Francisco",
-  "lat": 37.757203148151845,
-  "lng": -122.44900618972218,
-  "venue_visibility": "guests-only"
- },
- {
-  "name": "GTM & AI Builders Brunch",
-  "date": "2026-11-29",
-  "time": "10:00 AM",
-  "location": "San Francisco, CA",
-  "hosts": [],
-  "link": "https://luma.com/xm2tkg6e",
-  "source": "aicollective.com",
-  "score": 0,
-  "kind": "demo",
-  "city": "San Francisco",
-  "venue": "425 Bush St",
-  "address": "425 Bush St, San Francisco, CA 94108, USA",
-  "short_address": "425 Bush St, San Francisco",
-  "neighborhood": "Union Square",
-  "place_id": "ChIJ7w3BeYmAhYARGAkVM-88b3Y",
-  "lat": 37.7904311,
-  "lng": -122.4044726,
-  "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/td/1e43b741-a026-4afd-a488-06afc66535ca.png"
- },
- {
-  "name": "Sundae Robotics 12: What Scale Does Not Fix — Representation and Architecture in Robot Manipulation",
-  "date": "2026-11-29",
-  "time": "2:00 PM",
-  "location": "San Francisco, CA",
-  "hosts": [
-   "Edmond",
-   "James (Jingxi) Xu",
-   "haseab 🌵",
-   "Sze Yuan Cheong"
-  ],
-  "link": "https://luma.com/gcvq12da",
-  "source": "Bond AI SF",
-  "score": 0,
-  "kind": "talk",
-  "venue": "Founders, Inc. | San Francisco Lab",
-  "address": "Founders, Inc. | San Francisco Lab, 2 Marina Blvd B300, San Francisco, CA 94123, USA",
-  "short_address": "Landmark Building B, Fort Mason Center, 2 Marina Blvd B300, San Francisco",
-  "neighborhood": "Fort Mason",
-  "city": "San Francisco",
-  "place_id": "ChIJLSyGWKuBhYARyFS3ZTQ1vn8",
-  "lat": 37.8069129,
-  "lng": -122.4318963,
-  "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/u5/87a10636-fb9e-4964-8818-b1c2ec8278b0.jpg"
- },
- {
-  "name": "Pulitzer Prize-winning artist and illustrator Mona Chalabi on her new book, Ten Lives, and wealth in America",
-  "date": "2026-11-29",
-  "time": "6:00 PM",
-  "location": "Oakland, CA",
-  "hosts": [
-   "Local Economy"
-  ],
-  "link": "https://luma.com/5wpizor6",
-  "source": "Local Economy",
-  "score": 0,
-  "kind": "talk",
-  "image": "https://images.lumacdn.com/uploads/h9/f7c8267b-adde-4e9a-a2f2-0947efb3a032.jpg",
-  "venue": "Local Economy",
-  "address": "Local Economy, 6028 College Ave, Oakland, CA 94618, USA",
-  "short_address": "6028 College Ave, Oakland",
-  "neighborhood": "Rockridge",
-  "city": "Oakland",
-  "place_id": "ChIJzRwk9DR9hYARjsWFAE9ejAc",
-  "lat": 37.84859610000001,
-  "lng": -122.25206100000001,
-  "venue_visibility": "public"
- },
- {
-  "name": "Stop AI Meeting Berkeley",
-  "date": "2026-11-29",
-  "time": "6:00 PM",
-  "location": "Berkeley, CA",
-  "hosts": [],
-  "link": "https://luma.com/rud2l7s6",
-  "source": "aicollective.com",
-  "score": 0,
-  "kind": "talk",
-  "city": "Berkeley",
-  "venue": "Tender Greens",
-  "address": "Tender Greens, 2071 University Ave, Berkeley, CA 94704, USA",
-  "place_id": "ChIJC_fp755-hYARwgv3kb8Kljw",
-  "lat": 37.8723019,
-  "lng": -122.2689999,
-  "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/event-covers/q8/4b4e6c2e-0ede-49b0-9c5b-3299f058a524.png"
- },
- {
-  "name": "Accelr8 | Dinner + Demo Night",
-  "date": "2026-11-29",
-  "time": "7:00 PM",
-  "location": "San Francisco, CA",
-  "hosts": [
-   "Daniel Morgan",
-   "Pat Santiago",
-   "Victoria"
-  ],
-  "link": "https://luma.com/accelr8-7g5t",
-  "source": "Accelr8",
-  "score": 0,
-  "kind": "demo",
-  "neighborhood": "Alamo Square",
-  "city": "San Francisco",
-  "lat": 37.777083423505466,
-  "lng": -122.43971374896783,
-  "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png"
- },
- {
   "name": "Richard Socher | Why AI is Key to Unlocking New Era of Scientific Discovery",
   "date": "2026-11-30",
   "time": "12:00 PM",
@@ -198,15 +71,11 @@
   "source": "Bond AI SF",
   "score": 0,
   "kind": "social",
-  "venue": "Southern Pacific Brewing",
-  "address": "Southern Pacific Brewing, 620 Treat Ave, San Francisco, CA 94110, USA",
-  "short_address": "620 Treat Ave, San Francisco",
-  "neighborhood": "Mission District",
+  "neighborhood": "SoMa",
   "city": "San Francisco",
-  "place_id": "ChIJn5G9Fzp-j4ARRs66QTw4XAY",
-  "lat": 37.7600757,
-  "lng": -122.41422369999998,
-  "venue_visibility": "public",
+  "lat": 37.79011320843423,
+  "lng": -122.39977149604951,
+  "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-26.png"
  },
  {
@@ -415,6 +284,26 @@
   "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1192321449%252F3001223644819%252F1%252Foriginal.20260831-224200%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26s%3D6086cd64102792c56b8013efaeeb7677&w=940&q=75"
  },
  {
+  "name": "Co-working afternoon + photoshoot at LUMA",
+  "date": "2026-12-02",
+  "time": "12:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Kate Yanchenko"
+  ],
+  "link": "https://luma.com/hhg4xswi",
+  "source": "Lamoom: Meet people in SF",
+  "score": 0,
+  "kind": "talk",
+  "neighborhood": "Mission Bay",
+  "city": "San Francisco",
+  "lat": 37.774280531738334,
+  "lng": -122.39208556717097,
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/8o/f585c073-ab0f-44df-bed5-48d1e12465d8.png",
+  "found_by": "agent"
+ },
+ {
   "name": "AI Tech & Startup Night — San Francisco",
   "date": "2026-12-02",
   "time": "3:00 PM",
@@ -559,7 +448,8 @@
   "time": "5:30 PM",
   "location": "San Francisco, CA",
   "hosts": [
-   "Andrew Powers"
+   "Andrew Powers",
+   "Modernist"
   ],
   "link": "https://luma.com/pagelines-8fv3",
   "source": "Bond AI SF",
@@ -895,32 +785,6 @@
   "image": "https://images.lumacdn.com/uploads/hz/4a6ce7b5-ca98-4e97-8ccb-32784e3f7ee7.png"
  },
  {
-  "name": "BOTOPIA: Live Finale + Afterparty | Afore x Cognition",
-  "date": "2026-12-03",
-  "time": "5:00 PM",
-  "location": "San Francisco, CA",
-  "hosts": [
-   "Yulia U",
-   "Afore Capital",
-   "Alex Starr",
-   "Cognition"
-  ],
-  "link": "https://luma.com/e2wotq5j",
-  "source": "Bond AI SF",
-  "score": 0,
-  "kind": "talk",
-  "venue": "680 2nd St",
-  "address": "680 2nd St, San Francisco, CA 94107, USA",
-  "short_address": "680 2nd St, San Francisco",
-  "neighborhood": "South Beach",
-  "city": "San Francisco",
-  "place_id": "ChIJD9CJCniAhYARmEr6gEuk3Ho",
-  "lat": 37.7806831,
-  "lng": -122.3913735,
-  "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/3q/3c57f6d2-96be-4fd9-ab92-e797cbf1d173.png"
- },
- {
   "name": "Agentic tools & evals night with Alpic + Apify",
   "date": "2026-12-03",
   "time": "5:30 PM",
@@ -1026,6 +890,52 @@
   "image": "https://images.lumacdn.com/uploads/aa/bc9ab509-a53a-4bdd-86b7-94db2968fa1b.png"
  },
  {
+  "name": "Scaling AI Products: AI-native growth with Kristin Fracchia (Gamma)",
+  "date": "2026-12-03",
+  "time": "6:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Catalyst Bay",
+   "Nazar Gulyk",
+   "Alina Blyzniuk",
+   "Sasha Kviatkovska"
+  ],
+  "link": "https://luma.com/scaling-ai-products-kristin-fracchia",
+  "source": "Bond AI SF",
+  "score": 0,
+  "kind": "talk",
+  "neighborhood": "North Beach",
+  "city": "San Francisco",
+  "lat": 37.79873789649693,
+  "lng": -122.40022377315432,
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/5y/557669a2-32da-4121-8aed-5f84be074477.png"
+ },
+ {
+  "name": "Enactus Berkeley Demo Day",
+  "date": "2026-12-03",
+  "time": "6:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Madison Zhan"
+  ],
+  "link": "https://luma.com/v1dylv06",
+  "source": "Personal",
+  "score": 0,
+  "kind": "demo",
+  "venue": "Entrepreneurs First",
+  "address": "Entrepreneurs First, 501 Folsom St, San Francisco, CA 94105, USA",
+  "short_address": "501 Folsom St, San Francisco",
+  "neighborhood": "Rincon Hill",
+  "city": "San Francisco",
+  "place_id": "ChIJ0SMYUgCBhYARquYKimp7nR8",
+  "lat": 37.7869785,
+  "lng": -122.39447000000001,
+  "venue_visibility": "public",
+  "image": "https://images.lumacdn.com/uploads/ui/b0d862b1-21eb-400d-a135-6f8931335402.jpg",
+  "found_by": "agent"
+ },
+ {
   "name": "YC Demo Day Afterparty 🕺",
   "date": "2026-12-03",
   "time": "7:00 PM",
@@ -1085,7 +995,7 @@
   "image": "https://images.lumacdn.com/gallery-images/iz/715dd128-cc88-40e7-bf7d-6fb8f7242007"
  },
  {
-  "name": "Good evals for naughty agents w/ Ratel, AWS, Manufact (YC S25)",
+  "name": "Good Evals for Naughty Agents w/ Ratel, AWS, Xulux (YC) and Freestyle Cloud (YC)",
   "date": "2026-12-04",
   "time": "11:30 AM",
   "location": "San Francisco, CA",
@@ -1108,7 +1018,7 @@
   "lat": 37.7904122,
   "lng": -122.39934480000001,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/t9/2ef423b9-1b7c-4996-a581-a905f27b1c0e.png"
+  "image": "https://images.lumacdn.com/uploads/no/85b11513-9949-4452-a31b-ae81f127d94c.png"
  },
  {
   "name": "Human in the Loop: Creative Hackathon",
@@ -1148,7 +1058,7 @@
   "image": "https://images.aitinkerers.org/cdn-cgi/image/format=jpeg/blog_images/option-official-logos-png-o-pR.png"
  },
  {
-  "name": "ITCHATHON - Solve actual problems (Waste Industry)",
+  "name": "ITCHATHON - Solve actual problems | Sponsored by Base44",
   "date": "2026-12-05",
   "time": "10:00 AM",
   "location": "San Francisco, CA",
@@ -1170,7 +1080,7 @@
   "lat": 37.7819145,
   "lng": -122.39486069999998,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/dh/bfbb1c2a-bcf0-4105-8638-fc899b60455e.png"
+  "image": "https://images.lumacdn.com/uploads/oh/e3c5bac8-1651-4613-a3d9-6c2315293185.png"
  },
  {
   "name": "Bay Area AI War Room - Berkeley Edition - Saturday, 10:00 AM",
@@ -1188,6 +1098,52 @@
   "lng": -122.26846,
   "venue_visibility": "public",
   "image": "https://secure.meetupstatic.com/photos/event/9/2/d/8/600_526117592.jpeg"
+ },
+ {
+  "name": "MomenTUM Hackathon",
+  "date": "2026-12-05",
+  "time": "10:00 AM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "TUM.ai Luma",
+   "Modal",
+   "Cognition",
+   "Chalk"
+  ],
+  "link": "https://luma.com/0qlwf7ti",
+  "source": "TUM.ai",
+  "score": 0,
+  "kind": "hackathon",
+  "neighborhood": "China Basin",
+  "city": "San Francisco",
+  "lat": 37.78074286509269,
+  "lng": -122.39457253678304,
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/70/824209be-3ead-4c58-857b-7052ebb4658f.png",
+  "found_by": "agent"
+ },
+ {
+  "name": "Dating Profile Hackathon",
+  "date": "2026-12-05",
+  "time": "1:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Kate Yanchenko",
+   "Connie Lin",
+   "Teamily AI",
+   "NERDCONF"
+  ],
+  "link": "https://luma.com/lpo2uxd0",
+  "source": "Lamoom: Meet people in SF",
+  "score": 0,
+  "kind": "hackathon",
+  "neighborhood": "Union Square",
+  "city": "San Francisco",
+  "lat": 37.788866254242976,
+  "lng": -122.40323307937798,
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/0f/71742520-cf91-476e-8ddb-30487a64a804.png",
+  "found_by": "agent"
  },
  {
   "name": "San Francisco Claude Meetup | Physical AI for Science Demo Night",
@@ -1335,6 +1291,26 @@
   "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png"
  },
  {
+  "name": "Neurotech@Berkeley Symposium & Happy Hour",
+  "date": "2026-12-07",
+  "time": "5:00 PM",
+  "location": "Bay Area",
+  "hosts": [
+   "Frontier Tower",
+   "Morgan Hough",
+   "Neurotech@Berkeley",
+   "NeuroTechX Global"
+  ],
+  "link": "https://luma.com/neurotechberkeley-showcase",
+  "source": "Frontier Tower SF",
+  "score": 0,
+  "kind": "social",
+  "venue": "Frontier Tower @ Spaceship 995 Market Street, San Francisco",
+  "venue_visibility": "public",
+  "image": "https://images.lumacdn.com/uploads/od/650f5b65-18e4-4711-ad79-92e72a9524f0.png",
+  "found_by": "agent"
+ },
+ {
   "name": "Demo Night @ WorkOS (December)",
   "date": "2026-12-07",
   "time": "5:30 PM",
@@ -1394,6 +1370,32 @@
   "lng": -122.39560020468342,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/uploads/ai/d2df8577-f5c1-4ea6-a2dc-9d0179ab613f.png"
+ },
+ {
+  "name": "AI Builders Holiday Party + BOTOPIA Finale | Afore x Cognition",
+  "date": "2026-12-08",
+  "time": "5:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Yulia U",
+   "Afore Capital",
+   "Alex Starr",
+   "Cognition"
+  ],
+  "link": "https://luma.com/e2wotq5j",
+  "source": "Bond AI SF",
+  "score": 0,
+  "kind": "talk",
+  "venue": "680 2nd St",
+  "address": "680 2nd St, San Francisco, CA 94107, USA",
+  "short_address": "680 2nd St, San Francisco",
+  "neighborhood": "South Beach",
+  "city": "San Francisco",
+  "place_id": "ChIJD9CJCniAhYARmEr6gEuk3Ho",
+  "lat": 37.7806831,
+  "lng": -122.3913735,
+  "venue_visibility": "public",
+  "image": "https://images.lumacdn.com/uploads/lg/8917f814-f436-439d-9f87-7bcc8e9ef15e.png"
  },
  {
   "name": "Agentic AI Year in Review",
@@ -1593,7 +1595,7 @@
   "lat": 37.3813639,
   "lng": -122.11425779999999,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/3s/f9d7c1da-e6ac-4528-be36-c1369b86e0dc.png"
+  "image": "https://images.lumacdn.com/uploads/10/f9ebeb05-1915-4ec1-befb-90e63ffcdcf1.png"
  },
  {
   "name": "GTM Series #05: Jason Lemkin, SaaStr AI",
@@ -1810,8 +1812,8 @@
   "hosts": [
    "Lisa Akselrod",
    "TinyFish",
-   "Tony Cueva Bravo",
-   "Sahar Mor (Bond AI)"
+   "Sahar Mor (Bond AI)",
+   "Jeffrey"
   ],
   "link": "https://luma.com/zfo2h3w6",
   "source": "Bond AI SF",
@@ -2108,7 +2110,8 @@
   "hosts": [
    "AI Valley",
    "Courtney Ko",
-   "Sahar Mor (Bond AI)"
+   "Sahar Mor (Bond AI)",
+   "Sujata Chettri"
   ],
   "link": "https://luma.com/aivalley-6grj",
   "source": "Bond AI SF",
@@ -2292,19 +2295,21 @@
   "hosts": [
    "NERDCONF",
    "Sahar Mor (Bond AI)",
-   "Nebius Developer Community"
+   "Nebius Developer Community",
+   "Pat Santiago"
   ],
   "link": "https://luma.com/5623x3ae",
   "source": "Accelr8",
   "score": 0,
   "kind": "social",
-  "venue": "San Francisco",
-  "address": "San Francisco, CA, USA",
-  "short_address": "San Francisco",
+  "venue": "Frontier Tower 🧑‍🚀",
+  "address": "Frontier Tower 🧑‍🚀, 995 Market St, San Francisco, CA 94103, USA",
+  "short_address": "Hewes Building, 995 Market St, San Francisco",
+  "neighborhood": "Mid-Market",
   "city": "San Francisco",
-  "place_id": "ChIJIQBpAG2ahYAR_6128GcTUEo",
-  "lat": 37.7749295,
-  "lng": -122.41941550000001,
+  "place_id": "ChIJFwoupK-BhYARMWbdafFyOtc",
+  "lat": 37.7822672,
+  "lng": -122.4099607,
   "venue_visibility": "public",
   "image": "https://images.lumacdn.com/uploads/kw/16a7c8e7-86b5-4f60-b12a-992a792a175f.jpg"
  },
@@ -2558,7 +2563,7 @@
   "lat": 37.7904122,
   "lng": -122.39934480000001,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/cs/14087ca6-d7b1-4fdd-ba5a-0a474ff1eeed.png"
+  "image": "https://images.lumacdn.com/uploads/3n/ccb4c328-eb8b-4581-a207-372dc28ea2bb.png"
  },
  {
   "name": "Bay Area AI War Room - SF Edition - Saturday, 10:00 AM",
@@ -2597,6 +2602,23 @@
   "lng": -122.43522998330519,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png"
+ },
+ {
+  "name": "Investor Connect: Pitch & Deal Flow Night | San Francisco",
+  "date": "2026-12-23",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Ascent Valley"
+  ],
+  "link": "https://eventbrite.com/e/investor-connect-pitch-deal-flow-night-san-francisco-tickets-2004494251265",
+  "source": "Ascent Valley",
+  "score": 0,
+  "kind": "demo",
+  "venue": "Toy Soldier",
+  "city": "San Francisco",
+  "venue_visibility": "public",
+  "found_by": "agent",
+  "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197448458%252F2985960207467%252F1%252Foriginal.20261106-184300%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.034%26fp-y%3D0.174%26s%3D3f69bf7a0c66f34b7eb47e697e8ab20f&w=940&q=75"
  },
  {
   "name": "Accelr8 | Dinner + Demo Night",

@@ -1,48 +1,77 @@
 {
- "ran_at": "2026-11-30T04:31-08:00",
- "events": 123,
+ "ran_at": "2026-12-01T04:40-08:00",
+ "events": 129,
  "added": [
   {
-   "name": "🚀 Startup Pitch Night SF | Builders for San Francisco",
-   "date": "2026-12-10",
-   "link": "https://luma.com/6jj1gzum",
-   "source": "Builders for San Francisco"
+   "name": "MomenTUM Hackathon",
+   "date": "2026-12-05",
+   "link": "https://luma.com/0qlwf7ti",
+   "source": "TUM.ai"
   },
   {
-   "name": "San Francisco Claude Meetup | Physical AI for Science Demo Night",
+   "name": "Co-working afternoon + photoshoot at LUMA",
+   "date": "2026-12-02",
+   "link": "https://luma.com/hhg4xswi",
+   "source": "Lamoom: Meet people in SF"
+  },
+  {
+   "name": "Neurotech@Berkeley Symposium & Happy Hour",
+   "date": "2026-12-07",
+   "link": "https://luma.com/neurotechberkeley-showcase",
+   "source": "Frontier Tower SF"
+  },
+  {
+   "name": "Dating Profile Hackathon",
    "date": "2026-12-05",
-   "link": "https://luma.com/claude-9us2",
-   "source": "Claude Community Events"
+   "link": "https://luma.com/lpo2uxd0",
+   "source": "Lamoom: Meet people in SF"
+  },
+  {
+   "name": "Enactus Berkeley Demo Day",
+   "date": "2026-12-03",
+   "link": "https://luma.com/v1dylv06",
+   "source": "Personal"
+  },
+  {
+   "name": "Investor Connect: Pitch & Deal Flow Night | San Francisco",
+   "date": "2026-12-23",
+   "link": "https://eventbrite.com/e/investor-connect-pitch-deal-flow-night-san-francisco-tickets-2004494251265",
+   "source": "Ascent Valley"
   }
  ],
- "dropped": 5,
+ "dropped": 6,
  "posts_added": 0,
  "log": [
-  "Build Week agent, Mon Nov 30 2026 4:31 AM PT",
-  "fetch_events.py:    13 Bay Area events for 'AI talks and meetups in San Francisco next week'",
-  "  fetch_events.py failed: ^^^^^^^^^^^^^^^^^\n  File \"/home/tenki/actions-runner/_work/agent-city-sf/agent-city-sf/scripts/fetch_events.py\", line 62, in <lambda>\n    rows = sorted(events.values(), key=lambda e: (e[\"date\"], e[\"time\"] or \"\"))\n                                                             ~^^^^^^^^\nKeyError: 'time'",
-  "fetch_calendars.py: 126 events -> /home/tenki/actions-runner/_work/agent-city-sf/agent-city-sf/public/events.json",
-  "tavily 'AI hackathon San Francisco November 2026': 15 results, 2 event links",
-  "tavily 'hackathon Bay Area this weekend November 2026': 15 results, 3 event links",
-  "tavily 'demo day San Francisco November 2026 startups': 15 results, 1 event links",
-  "tavily 'pitch night San Francisco November 2026': 15 results, 3 event links",
-  "tavily 'AI meetup San Francisco this week November 2026': 15 results, 4 event links",
-  "tavily 'builder events SoMa San Francisco November 2026 luma': 15 results, 9 event links",
-  "tavily 'agents hackathon Palo Alto OR Berkeley OR Oakland November 2026': 15 results, 4 event links",
+  "Build Week agent, Tue Dec 1 2026 4:40 AM PT",
+  "fetch_events.py:    27 Bay Area events for 'Tech parties, mixers and happy hours in San Francisco in the next two weeks'",
+  "  fetch_events.py failed: /agent-city-sf/scripts/fetch_events.py\", line 70, in <lambda>\n    rows = sorted((e for e in events.values() if web_link(e[\"link\"])), key=lambda e: (e[\"date\"], e[\"time\"] or \"\"))\n                                                                                                 ~^^^^^^^^\nKeyError: 'time'",
+  "fetch_calendars.py: 129 events -> /home/tenki/actions-runner/_work/agent-city-sf/agent-city-sf/public/events.json",
+  "tavily 'AI hackathon San Francisco December 2026': 15 results, 5 event links",
+  "tavily 'hackathon Bay Area this weekend December 2026': 15 results, 1 event links",
+  "tavily 'demo day San Francisco December 2026 startups': 15 results, 4 event links",
+  "tavily 'pitch night San Francisco December 2026': 15 results, 2 event links",
+  "tavily 'AI meetup San Francisco this week December 2026': 15 results, 1 event links",
+  "tavily 'builder events SoMa San Francisco December 2026 luma': 15 results, 5 event links",
+  "tavily 'agents hackathon Palo Alto OR Berkeley OR Oakland December 2026': 15 results, 0 event links",
   "tavily '#buildweek San Francisco': 15 results, 0 event links",
-  "tavily 'Cafe Compute San Francisco luma': 15 results, 1 event links",
-  "tavily 'Cursor Cafe San Francisco': 15 results, 1 event links",
-  "tavily 'founder brunch OR builders breakfast San Francisco November 2026': 15 results, 0 event links",
+  "tavily 'Cafe Compute San Francisco luma': 15 results, 4 event links",
+  "tavily 'Cursor Cafe San Francisco': 15 results, 0 event links",
+  "tavily 'founder brunch OR builders breakfast San Francisco December 2026': 15 results, 3 event links",
+  "tavily 'tech happy hour OR mixer San Francisco December 2026 luma': 15 results, 9 event links",
+  "tavily 'startup holiday party OR afterparty San Francisco December 2026': 15 results, 2 event links",
   "aisa '#buildweek': 20 posts, 0 event links",
-  "aisa '#buildswag': 1 posts, 0 event links",
+  "aisa '#buildswag': 0 posts, 0 event links",
   "aisa '#brunchlife (hackathon OR builders OR founders)': 1 posts, 0 event links",
-  "aisa '(hackathon OR \"demo day\" OR \"pitch night\") (\"San Francisco\" OR SF) (url:lu.ma OR url:luma.com) -filter:replies': 20 posts, 46 event links",
-  "aisa '(\"AI meetup\" OR \"builders dinner\" OR hackathon) \"Bay Area\" (url:lu.ma OR url:luma.com OR url:partiful.com) -filter:replies': 5 posts, 4 event links",
-  "78 event links found, 73 not on the site yet",
-  "  could not read https://luma.com/pdcbjkq9: HTTP Error 404: Not Found",
-  "  62 Luma links -> 44 Bay Area events; 11 other pages -> 0 events; 42 outside the next 30 days, 0 already listed under another link",
-  "  + 2026-12-10 🚀 Startup Pitch Night SF | Builders for San Francisco (https://luma.com/6jj1gzum)",
-  "  + 2026-12-05 San Francisco Claude Meetup | Physical AI for Science Demo Night (https://luma.com/claude-9us2)",
-  "2 events added, 5 past events dropped, 123 on the site; 0 new posts, 0 in social.json"
+  "aisa '(hackathon OR \"demo day\" OR \"pitch night\") (\"San Francisco\" OR SF) (url:lu.ma OR url:luma.com) -filter:replies': 20 posts, 44 event links",
+  "aisa '(\"AI meetup\" OR \"builders dinner\" OR hackathon) \"Bay Area\" (url:lu.ma OR url:luma.com OR url:partiful.com) -filter:replies': 20 posts, 22 event links",
+  "102 event links found, 97 not on the site yet",
+  "  78 Luma links -> 62 Bay Area events; 19 other pages -> 9 events; 57 outside the next 30 days, 8 already listed under another link",
+  "  + 2026-12-05 MomenTUM Hackathon (https://luma.com/0qlwf7ti)",
+  "  + 2026-12-02 Co-working afternoon + photoshoot at LUMA (https://luma.com/hhg4xswi)",
+  "  + 2026-12-07 Neurotech@Berkeley Symposium & Happy Hour (https://luma.com/neurotechberkeley-showcase)",
+  "  + 2026-12-05 Dating Profile Hackathon (https://luma.com/lpo2uxd0)",
+  "  + 2026-12-03 Enactus Berkeley Demo Day (https://luma.com/v1dylv06)",
+  "  + 2026-12-23 Investor Connect: Pitch & Deal Flow Night | San Francisco (https://eventbrite.com/e/investor-connect-pitch-deal-flow-night-san-francisco-tickets-2004494251265)",
+  "6 events added, 6 past events dropped, 129 on the site; 0 new posts, 0 in social.json"
  ]
 }
