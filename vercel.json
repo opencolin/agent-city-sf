@@ -42,6 +42,10 @@
     {
       "source": "/webdataloft",
       "destination": "/map.html"
+    },
+    {
+      "source": "/springrun",
+      "destination": "/springrun.html"
     }
   ]
 }

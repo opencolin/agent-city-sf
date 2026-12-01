@@ -1,0 +1,1605 @@
+{
+ "title": "SPRING RUN 2027",
+ "zh": "湾区 Founder 游学",
+ "en": "Bay Area Founder Tour",
+ "version": "v1.2",
+ "days": [
+  {
+   "day": "D0",
+   "date": "2027-02-08",
+   "weekday": "周一",
+   "lunar": "初三",
+   "zh": "抵达 · 湾区开年饭",
+   "en": "Arrival and the New Year Dinner",
+   "stay": [
+    "旧金山",
+    "San Francisco"
+   ],
+   "items": [
+    {
+     "start": "07:05",
+     "end": "09:30",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "分批落地 SFO",
+     "en": "Staggered arrivals at SFO",
+     "detail": "香港 UA862 07:05、CX870 09:30；上海 UA858 08:25、MU589 09:00。入关，取行李，群里报平安。北京 CA985 周一不飞，只有 UA889 14:50 到",
+     "place": "SFO",
+     "status": [
+      "机票自订",
+      "Book your own",
+      "self"
+     ]
+    },
+    {
+     "start": "09:30",
+     "end": "12:00",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "自己到团队酒店，寄存行李",
+     "en": "Make your own way to the team hotel, drop bags",
+     "detail": "BART 到 Powell St 站约 30 分钟；先寄存行李，下午办入住",
+     "place": "Union Square 一带，团队酒店 12 月公布",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "12:00",
+     "end": "13:30",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "午饭",
+     "en": "Lunch",
+     "detail": "自理，Union Square 或唐人街一带",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "13:30",
+     "end": "16:30",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "自由活动，倒时差",
+     "en": "Free time, beat the jet lag",
+     "detail": "白天尽量别睡；下午办入住。北京晚班 UA889 14:50 落地的直接去酒店",
+     "place": "酒店周边"
+    },
+    {
+     "start": "16:30",
+     "end": "17:30",
+     "type": "集合",
+     "type_en": "Meet-up",
+     "zh": "酒店大堂签到",
+     "en": "Check-in in the hotel lobby",
+     "detail": "领行程手册、名牌、Founder 福利包；对一遍自己 9 天的分组",
+     "who": "带队团队 4 人；9 位同行博主",
+     "place": "酒店大堂",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "17:30",
+     "end": "18:00",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "去开年饭现场",
+     "en": "Head to the New Year dinner",
+     "detail": "18:00 前自己到；想一起走的 17:40 大堂集合，步行约 15 分钟",
+     "place": "酒店 → 餐厅"
+    },
+    {
+     "start": "18:00",
+     "end": "18:30",
+     "type": "集合",
+     "type_en": "Meet-up",
+     "zh": "到场入座",
+     "en": "Arrive and take your seat",
+     "detail": "10 人一桌，按桌签坐",
+     "place": "唐人街一带，餐厅待定",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "18:30",
+     "end": "19:20",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "湾区开年饭",
+     "en": "Bay Area New Year Dinner",
+     "detail": "团餐，团费已含",
+     "who": "同行的 15–25 位 Founder",
+     "place": "唐人街一带，餐厅待定",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "19:20",
+     "end": "20:00",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "每人 1 分钟自我介绍",
+     "en": "One-minute intros",
+     "detail": "我是谁，做什么，这趟想见哪类投资人",
+     "who": "同行 Founder",
+     "place": "唐人街一带，餐厅待定",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "20:00",
+     "end": "21:00",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "行前会",
+     "en": "Pre-trip briefing",
+     "detail": "带队同事讲 9 天的规则；确认明天 Office Hours 的分组",
+     "who": "带队团队",
+     "place": "唐人街一带，餐厅待定",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "21:00",
+     "end": "22:30",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "步行回酒店，休息",
+     "en": "Walk back to the hotel, rest",
+     "detail": "结伴走；建议 22:30 前睡，明早 08:30 早餐简报",
+     "place": "酒店"
+    }
+   ]
+  },
+  {
+   "day": "D1",
+   "date": "2027-02-09",
+   "weekday": "周二",
+   "lunar": "初四",
+   "zh": "投资人日",
+   "en": "Investor Day: Office Hours, a16z, YC",
+   "stay": [
+    "旧金山",
+    "San Francisco"
+   ],
+   "items": [
+    {
+     "start": "07:00",
+     "end": "08:30",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "起床，早餐",
+     "en": "Wake up, breakfast",
+     "detail": "自理",
+     "place": "酒店或周边",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "08:30",
+     "end": "09:00",
+     "type": "集合",
+     "type_en": "Meet-up",
+     "zh": "早餐简报，大堂集合",
+     "en": "Breakfast briefing in the lobby",
+     "detail": "发当天分组名单和每家基金的背景；每人过一遍 3 分钟怎么讲",
+     "who": "融资线负责人",
+     "place": "酒店大堂",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "09:00",
+     "end": "09:30",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "包车去 Office Hours 场地",
+     "en": "Coach to the Office Hours venue",
+     "detail": "09:00 发车",
+     "place": "旧金山市内，场地待定"
+    },
+    {
+     "start": "09:30",
+     "end": "10:10",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "投资人 Office Hours 第一轮：时段 1",
+     "en": "Investor Office Hours, Round 1: Slot 1",
+     "detail": "分 3–4 组，每位 Founder 3 分钟讲项目，其余问答",
+     "who": "多家早期基金，每组见 2–3 家（名单确认后公布）",
+     "place": "场地待定",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "10:10",
+     "end": "10:20",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "换场",
+     "en": "Switch rooms"
+    },
+    {
+     "start": "10:20",
+     "end": "11:00",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "投资人 Office Hours 第一轮：时段 2",
+     "en": "Investor Office Hours, Round 1: Slot 2",
+     "detail": "各组换一家基金",
+     "who": "多家早期基金，每组见 2–3 家（名单确认后公布）",
+     "place": "场地待定",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "11:00",
+     "end": "11:10",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "换场",
+     "en": "Switch rooms"
+    },
+    {
+     "start": "11:10",
+     "end": "12:00",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "投资人 Office Hours 第一轮：时段 3",
+     "en": "Investor Office Hours, Round 1: Slot 3",
+     "detail": "11:50 收尾，记下每家基金的反馈",
+     "who": "多家早期基金，每组见 2–3 家（名单确认后公布）",
+     "place": "场地待定",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "12:00",
+     "end": "12:15",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "步行去午饭",
+     "en": "Walk to lunch",
+     "place": "SoMa"
+    },
+    {
+     "start": "12:15",
+     "end": "13:30",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "SoMa 午饭",
+     "en": "Lunch in SoMa",
+     "detail": "自理；各组交换上午听到的反馈",
+     "place": "SoMa",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "13:30",
+     "end": "14:00",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "包车去 a16z",
+     "en": "Coach to a16z",
+     "detail": "13:30 发车",
+     "place": "地点以 a16z 确认为准"
+    },
+    {
+     "start": "14:00",
+     "end": "15:30",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "a16z 交流",
+     "en": "Session with a16z",
+     "detail": "每人准备一句话介绍和一个问题",
+     "who": "a16z",
+     "place": "以 a16z 确认为准",
+     "status": [
+      "已约 · 时段待定",
+      "Booked, time TBC",
+      "ok"
+     ]
+    },
+    {
+     "start": "15:30",
+     "end": "16:00",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "包车去 YC",
+     "en": "Coach to YC",
+     "place": "地点以 YC 确认为准"
+    },
+    {
+     "start": "16:00",
+     "end": "17:30",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "YC 交流",
+     "en": "Session with YC",
+     "detail": "每人准备一句话介绍和一个问题",
+     "who": "YC",
+     "place": "以 YC 确认为准",
+     "status": [
+      "已约 · 时段待定",
+      "Booked, time TBC",
+      "ok"
+     ]
+    },
+    {
+     "start": "17:30",
+     "end": "18:30",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "晚饭，转场",
+     "en": "Dinner and transfer",
+     "detail": "自理，在当晚场地附近吃",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "18:30",
+     "end": "21:00",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "社区 demo night",
+     "en": "Community demo night",
+     "detail": "1 月下旬锁定场次；没申请到的自由活动",
+     "who": "湾区 builder 社区",
+     "place": "旧金山",
+     "status": [
+      "按场申请",
+      "By application",
+      "tbc"
+     ]
+    },
+    {
+     "start": "21:00",
+     "end": "22:30",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "包车回酒店，休息",
+     "en": "Coach back to the hotel, rest",
+     "detail": "记下今天每家基金的反馈；收好行李，明早 07:15 大堂装车",
+     "place": "酒店"
+    }
+   ]
+  },
+  {
+   "day": "D2",
+   "date": "2027-02-10",
+   "weekday": "周三",
+   "lunar": "初五",
+   "zh": "DeveloperWeek 第一天",
+   "en": "DeveloperWeek, Day 1",
+   "stay": [
+    "Santa Clara",
+    "Santa Clara"
+   ],
+   "items": [
+    {
+     "start": "06:15",
+     "end": "07:15",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "起床，早餐，退房",
+     "en": "Wake up, breakfast, check out",
+     "detail": "早餐自理，来不及就打包",
+     "place": "酒店",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "07:15",
+     "end": "07:30",
+     "type": "集合",
+     "type_en": "Meet-up",
+     "zh": "酒店大堂集合，行李装车",
+     "en": "Meet in the lobby, load luggage",
+     "detail": "点人数和行李",
+     "place": "酒店大堂"
+    },
+    {
+     "start": "07:30",
+     "end": "09:00",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "包车南下 Santa Clara",
+     "en": "Coach south to Santa Clara",
+     "detail": "约 70 公里，路上留 1.5 小时；也可 09:00 自己到会展中心",
+     "place": "旧金山 → Santa Clara",
+     "status": [
+      "已含",
+      "Included",
+      "ok"
+     ]
+    },
+    {
+     "start": "09:00",
+     "end": "12:00",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "DeveloperWeek 第一天",
+     "en": "DeveloperWeek, Day 1",
+     "detail": "领证件，行李存 Hyatt。分会场 9:30–16:30，展区到 18:00；入选 AI Startup Alley 的守展台，其他人挑两个分会场",
+     "who": "DeveloperWeek 的开发者和参展公司",
+     "place": "Santa Clara 会展中心",
+     "status": [
+      "已含",
+      "Included",
+      "ok"
+     ]
+    },
+    {
+     "start": "12:00",
+     "end": "13:00",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "会场午饭",
+     "en": "Lunch at the venue",
+     "detail": "自理",
+     "place": "会展中心",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "13:00",
+     "end": "16:00",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "继续逛展",
+     "en": "More of the expo",
+     "detail": "每人带回 3 个值得跟进的工具或团队；期间分批办入住",
+     "who": "AI Startup Alley 的创业公司",
+     "place": "会展中心",
+     "status": [
+      "已含",
+      "Included",
+      "ok"
+     ]
+    },
+    {
+     "start": "16:00",
+     "end": "18:00",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "Expo Block Party",
+     "en": "Expo Block Party",
+     "detail": "展区里的社交时段",
+     "who": "参会的开发者",
+     "place": "会展中心",
+     "status": [
+      "已含",
+      "Included",
+      "ok"
+     ]
+    },
+    {
+     "start": "18:00",
+     "end": "20:00",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "Dev AfterHours",
+     "en": "Dev AfterHours",
+     "detail": "晚饭自理",
+     "who": "参会的开发者",
+     "place": "会展中心",
+     "status": [
+      "已含",
+      "Included",
+      "ok"
+     ]
+    },
+    {
+     "start": "20:00",
+     "end": "21:30",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "初五迎财神小聚，Demo Night 彩排",
+     "en": "God of Wealth gathering and Demo Night rehearsal",
+     "detail": "两个房间彩排：每人 3 分钟英文路演 + 2 分钟点评；发明天的分组和上台顺序",
+     "who": "领队、融资线负责人点评",
+     "place": "Hyatt Regency Santa Clara",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "21:30",
+     "end": "22:30",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "休息",
+     "en": "Rest",
+     "detail": "睡前再过一遍路演",
+     "place": "酒店"
+    }
+   ]
+  },
+  {
+   "day": "D3",
+   "date": "2027-02-11",
+   "weekday": "周四",
+   "lunar": "初六",
+   "zh": "Sand Hill Road · 开工 Demo Night",
+   "en": "Sand Hill Road and the Kickoff Demo Night",
+   "stay": [
+    "Santa Clara",
+    "Santa Clara"
+   ],
+   "items": [
+    {
+     "start": "07:00",
+     "end": "08:45",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "起床，早餐",
+     "en": "Wake up, breakfast",
+     "detail": "自理",
+     "place": "酒店",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "08:45",
+     "end": "09:00",
+     "type": "集合",
+     "type_en": "Meet-up",
+     "zh": "酒店大堂集合",
+     "en": "Meet in the hotel lobby",
+     "detail": "带上晚上路演的衣服和电脑",
+     "place": "Hyatt 大堂"
+    },
+    {
+     "start": "09:00",
+     "end": "12:30",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "DeveloperWeek 第二天",
+     "en": "DeveloperWeek, Day 2",
+     "detail": "展区到 16:00；逛展、听分会场，或在酒店再过一遍路演",
+     "who": "参展公司和开发者",
+     "place": "会展中心",
+     "status": [
+      "已含",
+      "Included",
+      "ok"
+     ]
+    },
+    {
+     "start": "12:30",
+     "end": "13:05",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "午饭",
+     "en": "Lunch",
+     "detail": "自理，快吃",
+     "place": "会展中心",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "13:05",
+     "end": "13:45",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "包车去 Sand Hill Road",
+     "en": "Coach to Sand Hill Road",
+     "detail": "约 25 公里",
+     "place": "Santa Clara → Sand Hill Road",
+     "status": [
+      "已含",
+      "Included",
+      "ok"
+     ]
+    },
+    {
+     "start": "13:45",
+     "end": "14:00",
+     "type": "集合",
+     "type_en": "Meet-up",
+     "zh": "到达，按组分开",
+     "en": "Arrive and split into groups",
+     "detail": "分组和第一轮一样",
+     "place": "Sand Hill Road"
+    },
+    {
+     "start": "14:00",
+     "end": "14:45",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "投资人 Office Hours 第二轮：时段 1",
+     "en": "Investor Office Hours, Round 2: Slot 1",
+     "detail": "每段 45 分钟",
+     "who": "Sand Hill Road 的风投基金，每组见 2–3 家（名单确认后公布）",
+     "place": "Sand Hill Road",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "14:45",
+     "end": "15:00",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "换场",
+     "en": "Switch rooms"
+    },
+    {
+     "start": "15:00",
+     "end": "15:45",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "投资人 Office Hours 第二轮：时段 2",
+     "en": "Investor Office Hours, Round 2: Slot 2",
+     "detail": "各组换一家基金",
+     "who": "Sand Hill Road 的风投基金，每组见 2–3 家（名单确认后公布）",
+     "place": "Sand Hill Road",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "15:45",
+     "end": "16:00",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "换场",
+     "en": "Switch rooms"
+    },
+    {
+     "start": "16:00",
+     "end": "17:00",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "投资人 Office Hours 第二轮：时段 3",
+     "en": "Investor Office Hours, Round 2: Slot 3",
+     "detail": "16:45 收尾上车",
+     "who": "Sand Hill Road 的风投基金，每组见 2–3 家（名单确认后公布）",
+     "place": "Sand Hill Road",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "17:00",
+     "end": "18:15",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "转场 Palo Alto，布场",
+     "en": "Transfer to Palo Alto, set up",
+     "detail": "试麦，过一遍上台顺序",
+     "place": "Palo Alto 一带，备选计算机历史博物馆"
+    },
+    {
+     "start": "18:15",
+     "end": "18:30",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "候场",
+     "en": "Standby",
+     "place": "Sand Hill Road"
+    },
+    {
+     "start": "18:30",
+     "end": "19:00",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "开工 Demo Night：入场，冷餐",
+     "en": "Kickoff Demo Night: doors and buffet",
+     "detail": "活动供餐，团费已含",
+     "who": "约 30 位投资人（从两轮 Office Hours 的机构里请）、约 30 位创始人",
+     "place": "Sand Hill Road",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "19:00",
+     "end": "20:30",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "开工 Demo Night：路演",
+     "en": "Kickoff Demo Night: pitches",
+     "detail": "每位 Founder 3 分钟英文路演，不设问答",
+     "who": "约 30 位投资人（从两轮 Office Hours 的机构里请）、约 30 位创始人",
+     "place": "Sand Hill Road",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "20:30",
+     "end": "21:00",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "开工 Demo Night：自由交流",
+     "en": "Kickoff Demo Night: mingling",
+     "detail": "投资人留下想再聊的名单",
+     "who": "约 30 位投资人（从两轮 Office Hours 的机构里请）、约 30 位创始人",
+     "place": "Sand Hill Road",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "21:00",
+     "end": "22:30",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "包车回酒店，休息",
+     "en": "Coach back to the hotel, rest",
+     "detail": "当晚群里发明天二次见面的时间表；明早退房，行李带上车",
+     "place": "酒店"
+    }
+   ]
+  },
+  {
+   "day": "D4",
+   "date": "2027-02-12",
+   "weekday": "周五",
+   "lunar": "初七",
+   "zh": "二次见面 · 斯坦福",
+   "en": "Follow-ups and Stanford",
+   "stay": [
+    "旧金山",
+    "San Francisco"
+   ],
+   "items": [
+    {
+     "start": "07:30",
+     "end": "09:15",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "起床，早餐，退房",
+     "en": "Wake up, breakfast, check out",
+     "detail": "自理；行李装车，今晚住回旧金山",
+     "place": "酒店",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "09:15",
+     "end": "09:30",
+     "type": "集合",
+     "type_en": "Meet-up",
+     "zh": "酒店大堂集合",
+     "en": "Meet in the hotel lobby",
+     "detail": "按名单分线上车",
+     "place": "Hyatt 大堂"
+    },
+    {
+     "start": "09:30",
+     "end": "12:00",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "投资人二次见面",
+     "en": "Investor follow-up meetings",
+     "detail": "一对一，每场 30 分钟。没有二次见面的：拜访一家半岛 AI 公司（待约），或去计算机历史博物馆和谷歌访客中心",
+     "who": "Demo Night 之后有意向的投资人",
+     "place": "按投资人定；Mountain View",
+     "status": [
+      "按意向安排",
+      "By investor interest",
+      "tbc"
+     ]
+    },
+    {
+     "start": "12:00",
+     "end": "12:30",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "各线到 Mountain View 汇合",
+     "en": "Regroup in Mountain View",
+     "place": "Mountain View"
+    },
+    {
+     "start": "12:30",
+     "end": "13:45",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "Mountain View 午饭",
+     "en": "Lunch in Mountain View",
+     "detail": "自理",
+     "place": "Mountain View",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "13:45",
+     "end": "14:30",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "包车到斯坦福",
+     "en": "Coach to Stanford",
+     "status": [
+      "已含",
+      "Included",
+      "ok"
+     ]
+    },
+    {
+     "start": "14:30",
+     "end": "16:30",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "斯坦福自助参观",
+     "en": "Self-guided Stanford visit",
+     "detail": "自己走",
+     "place": "斯坦福"
+    },
+    {
+     "start": "16:30",
+     "end": "18:00",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "Founder 人物访谈",
+     "en": "Founder profile interviews",
+     "detail": "同行博主一对一拍摄，自愿报名",
+     "who": "9 位同行博主",
+     "place": "斯坦福",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "18:00",
+     "end": "19:15",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "包车北上回旧金山",
+     "en": "Coach north to San Francisco",
+     "detail": "约 55 公里，周五晚高峰留 75 分钟",
+     "status": [
+      "已含",
+      "Included",
+      "ok"
+     ]
+    },
+    {
+     "start": "19:15",
+     "end": "22:30",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "入住旧金山酒店，自由活动",
+     "en": "Check in to the SF hotel, free evening",
+     "detail": "晚饭自理",
+     "place": "旧金山团队酒店"
+    }
+   ]
+  },
+  {
+   "day": "D5",
+   "date": "2027-02-13",
+   "weekday": "周六",
+   "lunar": "初八",
+   "zh": "融资圆桌 · 春节 Build Night",
+   "en": "Roundtable and the Lunar New Year Build Night",
+   "stay": [
+    "旧金山",
+    "San Francisco"
+   ],
+   "items": [
+    {
+     "start": "07:30",
+     "end": "09:30",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "起床，早餐",
+     "en": "Wake up, breakfast",
+     "detail": "自理",
+     "place": "酒店或周边",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "09:30",
+     "end": "10:00",
+     "type": "集合",
+     "type_en": "Meet-up",
+     "zh": "酒店大堂集合，包车出发",
+     "en": "Meet in the lobby, coach departs",
+     "place": "酒店大堂"
+    },
+    {
+     "start": "10:00",
+     "end": "10:55",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "律师和银行 Office Hours：上半场",
+     "en": "Lawyer and Bank Office Hours: first half",
+     "detail": "两个房间。律师：公司架构、SAFE、对华投资审查自查；银行：美国开户、公司卡、跨境收付",
+     "who": "硅谷创业律所与创业银行（名单确认后公布）",
+     "place": "场地待定",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "10:55",
+     "end": "11:05",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "对调房间",
+     "en": "Swap rooms"
+    },
+    {
+     "start": "11:05",
+     "end": "12:00",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "律师和银行 Office Hours：下半场",
+     "en": "Lawyer and Bank Office Hours: second half",
+     "detail": "两组对调",
+     "who": "硅谷创业律所与创业银行（名单确认后公布）",
+     "place": "场地待定",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "12:00",
+     "end": "13:30",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "午饭",
+     "en": "Lunch",
+     "detail": "自理",
+     "place": "场地周边",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "13:30",
+     "end": "14:00",
+     "type": "集合",
+     "type_en": "Meet-up",
+     "zh": "回场入座",
+     "en": "Back to your seats",
+     "detail": "13:45 前入座",
+     "place": "圆桌场地待定"
+    },
+    {
+     "start": "14:00",
+     "end": "15:15",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "华人创始人融资圆桌：嘉宾分享",
+     "en": "Chinese Founders Fundraising Roundtable: speakers",
+     "detail": "约 40 人；嘉宾每人 15 分钟，讲第一张美元支票怎么拿到",
+     "who": "3–4 位在美国融到钱的华人创始人",
+     "place": "圆桌场地待定",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "15:15",
+     "end": "16:00",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "华人创始人融资圆桌：Founder 提问",
+     "en": "Chinese Founders Fundraising Roundtable: founder Q&A",
+     "who": "3–4 位在美国融到钱的华人创始人",
+     "place": "圆桌场地待定",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "16:00",
+     "end": "16:30",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "华人创始人融资圆桌：自由交流",
+     "en": "Chinese Founders Fundraising Roundtable: mingling",
+     "detail": "茶歇",
+     "who": "3–4 位在美国融到钱的华人创始人",
+     "place": "圆桌场地待定",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "16:30",
+     "end": "17:45",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "回酒店拿电脑，休息",
+     "en": "Back to the hotel for laptops, rest",
+     "detail": "带电脑、充电器、转接头",
+     "place": "酒店"
+    },
+    {
+     "start": "17:45",
+     "end": "18:00",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "到 Build Night 场地",
+     "en": "Arrive at the Build Night venue",
+     "place": "旧金山，场地待定"
+    },
+    {
+     "start": "18:00",
+     "end": "18:30",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "春节 Build Night：签到，晚餐",
+     "en": "Lunar New Year Build Night: check-in and dinner",
+     "detail": "活动供餐，团费已含",
+     "who": "60–80 位中美 builder",
+     "place": "旧金山，场地待定",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "18:30",
+     "end": "19:00",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "春节 Build Night：命题和工具介绍",
+     "en": "Lunar New Year Build Night: brief and tooling intro",
+     "who": "湾区 AI 工程师与黑客松社区 builder（邀请中）",
+     "place": "旧金山，场地待定",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "19:00",
+     "end": "21:00",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "春节 Build Night：现场 build",
+     "en": "Lunar New Year Build Night: build",
+     "detail": "中美 builder 混编组队，做一个能跑的 Agent",
+     "who": "湾区 AI 工程师与黑客松社区 builder（邀请中）",
+     "place": "旧金山，场地待定",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "21:00",
+     "end": "22:00",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "春节 Build Night：现场 demo",
+     "en": "Lunar New Year Build Night: demos",
+     "detail": "每组 2 分钟",
+     "who": "湾区 AI 工程师与黑客松社区 builder（邀请中）",
+     "place": "旧金山，场地待定",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "22:00",
+     "end": "23:00",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "包车回酒店，休息",
+     "en": "Coach back to the hotel, rest",
+     "detail": "明早 09:45 大堂集合",
+     "place": "酒店"
+    }
+   ]
+  },
+  {
+   "day": "D6",
+   "date": "2027-02-14",
+   "weekday": "周日",
+   "lunar": "初九",
+   "zh": "Waymo · 湾区面基会",
+   "en": "Waymo and the Bay Area Meetup",
+   "stay": [
+    "旧金山",
+    "San Francisco"
+   ],
+   "items": [
+    {
+     "start": "07:30",
+     "end": "09:45",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "起床，早餐",
+     "en": "Wake up, breakfast",
+     "detail": "自理",
+     "place": "酒店或周边",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "09:45",
+     "end": "10:00",
+     "type": "集合",
+     "type_en": "Meet-up",
+     "zh": "酒店大堂集合，4 人一组",
+     "en": "Meet in the lobby, groups of four",
+     "detail": "每组确认一位装好 Waymo 的叫车人",
+     "place": "酒店大堂"
+    },
+    {
+     "start": "10:00",
+     "end": "11:30",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "Waymo 无人车",
+     "en": "Waymo driverless ride",
+     "detail": "4 人一车，沿 Embarcadero 到 Mission Bay，再回 Ferry Building；下雨改室内活动",
+     "who": "同车 3 位 Founder",
+     "place": "旧金山市区",
+     "status": [
+      "已含",
+      "Included",
+      "ok"
+     ]
+    },
+    {
+     "start": "11:30",
+     "end": "12:00",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "Ferry Building 自由逛",
+     "en": "Free time at the Ferry Building",
+     "place": "Ferry Building"
+    },
+    {
+     "start": "12:00",
+     "end": "13:15",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "Ferry Building 午饭",
+     "en": "Lunch at the Ferry Building",
+     "detail": "自理",
+     "place": "Ferry Building",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "13:15",
+     "end": "13:30",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "去面基会场地",
+     "en": "Head to the meetup venue",
+     "detail": "场地待定",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "13:30",
+     "end": "13:50",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "湾区面基会：开场",
+     "en": "Bay Area Meetup: opening",
+     "detail": "来宾每人 1 分钟自我介绍",
+     "who": "湾区 AI 工程师、华人创始人和工程师（邀请中）",
+     "place": "场地待定",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "13:50",
+     "end": "14:30",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "湾区面基会：分桌第一轮",
+     "en": "Bay Area Meetup: tables, round 1",
+     "detail": "每桌 1 位湾区来宾配 4–5 位 Founder；话题：Agent 工程、模型用法、找第一批用户",
+     "who": "湾区 AI 工程师、华人创始人和工程师（邀请中）",
+     "place": "场地待定",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "14:30",
+     "end": "15:10",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "湾区面基会：分桌第二轮",
+     "en": "Bay Area Meetup: tables, round 2",
+     "detail": "Founder 换桌",
+     "who": "湾区 AI 工程师、华人创始人和工程师（邀请中）",
+     "place": "场地待定",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "15:10",
+     "end": "15:30",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "湾区面基会：自由交流",
+     "en": "Bay Area Meetup: mingling",
+     "detail": "加联系方式",
+     "who": "湾区 AI 工程师、华人创始人和工程师（邀请中）",
+     "place": "场地待定",
+     "status": [
+      "筹备中",
+      "In planning",
+      "tbc"
+     ]
+    },
+    {
+     "start": "15:30",
+     "end": "16:00",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "茶歇，休息",
+     "en": "Tea break",
+     "place": "场地待定"
+    },
+    {
+     "start": "16:00",
+     "end": "17:00",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "speedrun 拆解会",
+     "en": "speedrun teardown",
+     "detail": "a16z speedrun 的条款、12 周怎么过、第 9 期申请时间线和材料",
+     "who": "带队同事主讲",
+     "place": "场地待定",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "17:00",
+     "end": "22:30",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "自由活动",
+     "en": "Free evening",
+     "detail": "晚饭自理；唐人街春节街景；申请到的去周末黑客松",
+     "who": "黑客松 builder（按场申请）",
+     "place": "旧金山",
+     "status": [
+      "按场申请",
+      "By application",
+      "tbc"
+     ]
+    }
+   ]
+  },
+  {
+   "day": "D7",
+   "date": "2027-02-15",
+   "weekday": "周一",
+   "lunar": "初十",
+   "zh": "融资复盘 · 结营晚宴",
+   "en": "Debrief and the Closing Dinner",
+   "stay": [
+    "旧金山",
+    "San Francisco"
+   ],
+   "items": [
+    {
+     "start": "07:30",
+     "end": "09:30",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "起床，早餐",
+     "en": "Wake up, breakfast",
+     "detail": "自理",
+     "place": "酒店",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "09:30",
+     "end": "10:00",
+     "type": "集合",
+     "type_en": "Meet-up",
+     "zh": "酒店大堂集合，包车出发",
+     "en": "Meet in the lobby, coach departs",
+     "place": "酒店大堂"
+    },
+    {
+     "start": "10:00",
+     "end": "14:00",
+     "type": "见人",
+     "type_en": "Meeting",
+     "zh": "社区活动或自由活动",
+     "en": "Community events or free time",
+     "detail": "当天是 Presidents' Day，美国公共假日。1 月下旬看当天有没有社区场次，没有就自由活动；午饭自理",
+     "who": "湾区 builder 社区",
+     "place": "旧金山",
+     "status": [
+      "按场申请",
+      "By application",
+      "tbc"
+     ]
+    },
+    {
+     "start": "14:00",
+     "end": "15:00",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "包车回酒店，休息",
+     "en": "Coach back to the hotel, rest",
+     "place": "酒店"
+    },
+    {
+     "start": "15:00",
+     "end": "16:00",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "融资复盘：每人 2 分钟",
+     "en": "Fundraising debrief: two minutes each",
+     "detail": "见了谁，谁有意向，下一步是什么",
+     "who": "带队团队，融资线负责人",
+     "place": "酒店会议室",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "16:00",
+     "end": "17:00",
+     "type": "活动",
+     "type_en": "Activity",
+     "zh": "融资复盘：整理跟进清单",
+     "en": "Fundraising debrief: build the follow-up list",
+     "detail": "定好回国后谁跟谁、哪天发跟进邮件",
+     "who": "带队团队，融资线负责人",
+     "place": "酒店会议室",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "17:00",
+     "end": "18:00",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "休息，去晚宴",
+     "en": "Rest, head to dinner",
+     "place": "晚宴场地待定"
+    },
+    {
+     "start": "18:00",
+     "end": "21:00",
+     "type": "吃饭",
+     "type_en": "Meal",
+     "zh": "结营晚宴",
+     "en": "Closing dinner",
+     "detail": "团餐，团费已含；每人一句话总结这 9 天",
+     "who": "湾区面基的朋友（邀请中）",
+     "place": "场地待定",
+     "status": [
+      "自办",
+      "Hosted by us",
+      "ok"
+     ]
+    },
+    {
+     "start": "21:00",
+     "end": "22:30",
+     "type": "休息",
+     "type_en": "Rest",
+     "zh": "回酒店，收行李",
+     "en": "Back to the hotel, pack",
+     "detail": "按自己的航班定闹钟",
+     "place": "酒店"
+    }
+   ]
+  },
+  {
+   "day": "D8",
+   "date": "2027-02-16",
+   "weekday": "周二",
+   "lunar": "十一",
+   "zh": "返程",
+   "en": "Departure",
+   "stay": [
+    "返程",
+    "Flying home"
+   ],
+   "items": [
+    {
+     "start": "06:00",
+     "end": "09:10",
+     "type": "交通",
+     "type_en": "Travel",
+     "zh": "退房，按航班自己去 SFO",
+     "en": "Check out and make your own way to SFO",
+     "detail": "BART 约 30 分钟，路上留 45 分钟；提前 3 小时到机场。最晚离开酒店：北京 07:00，香港 07:40，上海 09:10",
+     "place": "旧金山酒店 → SFO",
+     "status": [
+      "自理",
+      "On your own",
+      "self"
+     ]
+    },
+    {
+     "start": "10:45",
+     "end": "10:45",
+     "type": "返程",
+     "type_en": "Departure",
+     "zh": "北京：美联航 UA888 起飞",
+     "en": "Beijing: United UA888 departs",
+     "detail": "2/17 17:25 到北京首都",
+     "place": "SFO",
+     "status": [
+      "机票自订",
+      "Book your own",
+      "self"
+     ]
+    },
+    {
+     "start": "11:25",
+     "end": "11:25",
+     "type": "返程",
+     "type_en": "Departure",
+     "zh": "香港：国泰 CX879 起飞",
+     "en": "Hong Kong: Cathay CX879 departs",
+     "detail": "2/17 18:55 到香港",
+     "place": "SFO",
+     "status": [
+      "机票自订",
+      "Book your own",
+      "self"
+     ]
+    },
+    {
+     "start": "12:55",
+     "end": "12:55",
+     "type": "返程",
+     "type_en": "Departure",
+     "zh": "上海：美联航 UA857 起飞",
+     "en": "Shanghai: United UA857 departs",
+     "detail": "2/17 18:45 到上海浦东",
+     "place": "SFO",
+     "status": [
+      "机票自订",
+      "Book your own",
+      "self"
+     ]
+    },
+    {
+     "start": "22:55",
+     "end": "22:55",
+     "type": "返程",
+     "type_en": "Departure",
+     "zh": "香港夜班：国泰 CX873 起飞",
+     "en": "Hong Kong late flight: Cathay CX873 departs",
+     "detail": "2/18 06:20 到香港；19:10 前离开酒店",
+     "place": "SFO",
+     "status": [
+      "机票自订",
+      "Book your own",
+      "self"
+     ]
+    }
+   ]
+  }
+ ]
+}
