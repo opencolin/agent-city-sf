@@ -320,6 +320,10 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
 .accel .when.soon { background: var(--ink); color: var(--paper); }
 .accel-src { font-family: var(--sans); font-size: 12px; color: var(--mute); margin-top: 12px; }
 .accel-src a { color: inherit; text-decoration: underline; }
+.accel.repos .terms b { font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+.accel.repos .terms a { color: var(--accent); text-decoration: none; }
+.accel.repos .terms a:hover { text-decoration: underline; }
+.accel.repos .terms .rel { display: block; margin-top: 4px; font-size: 14px; }
 @media (max-width: 800px) { .accel .prog { grid-template-columns: 1fr auto; gap: 6px 14px; } .accel .prog .check, .accel .prog .terms { grid-column: 1 / -1; } .accel .prog .when { grid-row: 1; grid-column: 2; } }
 .flyer-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0 24px; border-top: 1px solid var(--hair); }
 .flyer-grid .story { border-bottom: 1px solid var(--hair); }
@@ -449,6 +453,7 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
     <a href="#venues">Where to Work</a>
     <a href="#weather">Weather</a>
     <a href="#news">Tech News</a>
+    <a href="#opensource">Open Source</a>
     <a href="#listings">Next 10 Days</a>
     <a href="#style">Style</a>
     <a href="#brunch">Brunch</a>
@@ -552,6 +557,14 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
           <div id="noonList"></div>
         </div>
       </div>
+    </section>
+
+    <section class="band" id="opensource" hidden>
+      <div class="kicker">Open Source · Free Software</div>
+      <h2 class="banner">The Source Is Open</h2>
+      <p class="lede">The free and open-source projects builders here are running, forking and shipping on, with star counts and each one's latest release. Checked every morning.</p>
+      <div class="accel repos" id="repoList"></div>
+      <p class="accel-src" id="repoSrc"></p>
     </section>
 
     <section class="band rv" id="credits">
@@ -1133,6 +1146,25 @@ function renderAccelerators() {
   </div>`).join("");
 }
 renderAccelerators();
+// ── Open source: popular FOSS repos and their latest release (public/repos.json, refreshed by scripts/fetch_repos.py) ──
+fetch("repos.json").then(r => r.ok ? r.json() : null).then(d => {
+  if (!d?.repos?.length) return;
+  const gh = u => /^https:\/\/github\.com\//.test(u || "") ? u : "";
+  const stars = n => n >= 1e3 ? (n / 1e3).toFixed(n >= 1e5 ? 0 : 1).replace(/\.0$/, "") + "k" : String(n);
+  const ago = t => { const days = Math.floor((Date.now() - new Date(t)) / 864e5); return days <= 0 ? "Today" : days === 1 ? "Yesterday" : days < 14 ? `${days} days ago` : new Date(t).toLocaleDateString("en-US", { month: "short", day: "numeric" }); };
+  $("#repoList").innerHTML = d.repos.filter(r => gh(r.url)).map(r => {
+    const l = r.latest, at = l?.at || r.pushed_at, fresh = at && Date.now() - new Date(at) < 3 * 864e5;
+    const what = l ? `${l.kind === "release" ? "Released" : "Latest commit"} <b>${esc(l.label)}</b>${l.title ? ` · ${esc(l.title)}` : ""}` : "";
+    const rel = !l ? "" : `<span class="rel">${gh(l.url) ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${what}</a>` : what}</span>`;
+    return `<div class="prog">
+    <h3><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)} ↗</a><span class="where">${esc(r.repo)}${r.language ? ` · ${esc(r.language)}` : ""}${r.license && r.license !== "NOASSERTION" ? ` · ${esc(r.license)}` : ""}</span></h3>
+    <div class="check">★ ${stars(r.stars)}</div>
+    <div class="terms">${esc(r.description)}${rel}</div>
+    <div class="when${fresh ? " soon" : ""}">${at ? ago(at) : ""}</div></div>`;
+  }).join("");
+  $("#repoSrc").innerHTML = `Stars and releases from <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>, as of ${new Date(d.updated_at).toLocaleDateString("en-US", { month: "short", day: "numeric" })}.`;
+  $("#opensource").hidden = false;
+}).catch(() => {});
 // ── Markets tape: NVIDIA, AMD, Meta, SpaceX and friends ──
 async function loadTickers() {
   let quotes = [];
@@ -1157,7 +1189,7 @@ fetch("agent.json").then(r => r.ok ? r.json() : null).then(a => {
 }).catch(() => {});
 // ── Page button: current page and section, with a menu of all sections ──
 (function () {
-  const PAGES = [["front", "Front Page"], ["weather", "Weather"], ["todayBand", "Today"], ["tonightBand", "Tonight"], ["news", "Tech News"], ["credits", "Free Credits"], ["accelerators", "Accelerators"],
+  const PAGES = [["front", "Front Page"], ["weather", "Weather"], ["todayBand", "Today"], ["tonightBand", "Tonight"], ["news", "Tech News"], ["opensource", "Open Source"], ["credits", "Free Credits"], ["accelerators", "Accelerators"],
     ["personas", "Sign Up"], ["venues", "Where to Work"], ["listings", "Next 10 Days"], ["style", "Style"], ["demos", "Demo Days"], ["society", "Society"], ["brunch", "Brunch"], ["artifacts", "#buildweek"]]
     .filter(([id]) => document.getElementById(id)).map(([id, name], i) => ({ id, name, n: "A" + (i + 1), el: document.getElementById(id) }));
   const box = $("#pager"), btn = box.querySelector("button"), menu = $("#pagerMenu");
