@@ -1,0 +1,23 @@
+public/springrun.html
+  s_5223872918bdc2::t_113188ec286686 1-268
+public/springrun.json
+  s_5223872918bdc2::t_faa72608036fe5 1-1605
+vercel.json
+  s_5223872918bdc2::t_a2993e894fa1c9 45-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7fa53bc6bbce0c0bd7b68c39043e8f6ce77ab611",
+  "prompts": {},
+  "sessions": {
+    "s_5223872918bdc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3804b475-5484-43ec-8ccd-cc9c939c5c25",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
