@@ -176,6 +176,7 @@ footer { border-top: 3px solid var(--rule); margin: 56px 0 0; padding: 16px 0 48
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const safeUrl = u => { try { const p = new URL(u, location.origin); return /^https?:$/.test(p.protocol) ? p.href : "#"; } catch (e) { return "#"; } };  // listings are scraped
 const md = iso => { const [, m, d] = iso.split("-").map(Number); return `${m}/${d}`; };
 const EN_DAY = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const enDay = iso => { const [y, m, d] = iso.split("-").map(Number); return EN_DAY[new Date(y, m - 1, d).getDay()]; };
@@ -253,7 +254,7 @@ function render(trip) {
 function renderAlso(events, { start, end }) {
   const es = events.filter(e => e.date >= start && e.date <= end).sort((a, b) => (a.date + (a.time || "")).localeCompare(b.date + (b.time || "")));
   $("#also").innerHTML = es.length
-    ? es.slice(0, 40).map(e => `<a href="${esc(e.link)}" target="_blank" rel="noopener"><span class="w">${md(e.date)} ${enDay(e.date)}<br>${esc(e.time || "")}</span>
+    ? es.slice(0, 40).map(e => `<a href="${esc(safeUrl(e.link))}" target="_blank" rel="noopener"><span class="w">${md(e.date)} ${enDay(e.date)}<br>${esc(e.time || "")}</span>
         <span class="n">${esc(e.name)}<small>${esc(e.venue || e.location || "")}</small></span></a>`).join("")
     : `<p class="empty">Build Week 只收录未来 30 天的活动，这一周的黑客松、demo night 和聚会会在 1 月中旬起陆续出现在这里。
         <span>Build Week lists events up to 30 days out. Hackathons, demo nights and parties for this week will start appearing here from mid-January.</span></p>`;

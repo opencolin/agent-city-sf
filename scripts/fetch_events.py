@@ -50,7 +50,7 @@ def main():
             continue
         n = 0
         for e in j.get("events", []):
-            if not BAY.search(e.get("location") or ""):
+            if not BAY.search(e.get("location") or "") or not re.match(r"https?://", e.get("link") or ""):
                 continue
             if e["link"] not in events and is_dupe(e, events):  # already listed from a host calendar
                 continue
