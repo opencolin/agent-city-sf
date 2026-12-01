@@ -385,7 +385,7 @@
      "zh": "社区 demo night",
      "en": "Community demo night",
      "detail": "1 月下旬锁定场次；没申请到的自由活动",
-     "who": "湾区 builder 社区",
+     "who": "AI Tinkerers、Cerebral Valley 或 Frontier Tower 的 builder",
      "place": "旧金山",
      "status": [
       "按场申请",
@@ -1107,7 +1107,7 @@
      "type_en": "Travel",
      "zh": "到 Build Night 场地",
      "en": "Arrive at the Build Night venue",
-     "place": "旧金山，场地待定"
+     "place": "Frontier Tower 或 SHACK15"
     },
     {
      "start": "18:00",
@@ -1118,7 +1118,7 @@
      "en": "Lunar New Year Build Night: check-in and dinner",
      "detail": "活动供餐，团费已含",
      "who": "60–80 位中美 builder",
-     "place": "旧金山，场地待定",
+     "place": "Frontier Tower 或 SHACK15",
      "status": [
       "自办",
       "Hosted by us",
@@ -1133,7 +1133,7 @@
      "zh": "春节 Build Night：命题和工具介绍",
      "en": "Lunar New Year Build Night: brief and tooling intro",
      "who": "湾区 AI 工程师与黑客松社区 builder（邀请中）",
-     "place": "旧金山，场地待定",
+     "place": "Frontier Tower 或 SHACK15",
      "status": [
       "筹备中",
       "In planning",
@@ -1149,7 +1149,7 @@
      "en": "Lunar New Year Build Night: build",
      "detail": "中美 builder 混编组队，做一个能跑的 Agent",
      "who": "湾区 AI 工程师与黑客松社区 builder（邀请中）",
-     "place": "旧金山，场地待定",
+     "place": "Frontier Tower 或 SHACK15",
      "status": [
       "自办",
       "Hosted by us",
@@ -1165,7 +1165,7 @@
      "en": "Lunar New Year Build Night: demos",
      "detail": "每组 2 分钟",
      "who": "湾区 AI 工程师与黑客松社区 builder（邀请中）",
-     "place": "旧金山，场地待定",
+     "place": "Frontier Tower 或 SHACK15",
      "status": [
       "自办",
       "Hosted by us",
@@ -1228,7 +1228,7 @@
      "type_en": "Activity",
      "zh": "Waymo 无人车",
      "en": "Waymo driverless ride",
-     "detail": "4 人一车，沿 Embarcadero 到 Mission Bay，再回 Ferry Building；下雨改室内活动",
+     "detail": "4 人一车，沿 Embarcadero 到 Mission Bay，再回 Ferry Building；下雨改去 Frontier Tower",
      "who": "同车 3 位 Founder",
      "place": "旧金山市区",
      "status": [
@@ -1371,7 +1371,7 @@
      "type_en": "Rest",
      "zh": "自由活动",
      "en": "Free evening",
-     "detail": "晚饭自理；唐人街春节街景；申请到的去周末黑客松",
+     "detail": "晚饭自理；唐人街春节街景；申请到的去 AGI House、Cerebral Valley 周末黑客松",
      "who": "黑客松 builder（按场申请）",
      "place": "旧金山",
      "status": [
@@ -1425,8 +1425,8 @@
      "type_en": "Meeting",
      "zh": "社区活动或自由活动",
      "en": "Community events or free time",
-     "detail": "当天是 Presidents' Day，美国公共假日。1 月下旬看当天有没有社区场次，没有就自由活动；午饭自理",
-     "who": "湾区 builder 社区",
+     "detail": "当天是 Presidents' Day，美国公共假日。1 月下旬看 AGI House、Cerebral Valley、Frontier Tower 当天有没有场次，没有就自由活动；午饭自理",
+     "who": "湾区黑客松社区的 builder",
      "place": "旧金山",
      "status": [
       "按场申请",
