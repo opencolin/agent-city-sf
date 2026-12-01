@@ -243,7 +243,9 @@ function render(trip) {
     if (!en.isIntersecting) return;
     links.forEach(a => a.classList.toggle("on", a.dataset.day === en.target.id));
     const a = links.find(a => a.dataset.day === en.target.id);
-    a && a.scrollIntoView({ block: "nearest", inline: "center" });
+    // Centre the chip by scrolling the strip only. scrollIntoView here also scrolled the page and fought the reader's scroll.
+    const box = a && a.closest(".in");
+    if (box) box.scrollLeft += a.getBoundingClientRect().left - box.getBoundingClientRect().left - (box.clientWidth - a.offsetWidth) / 2;
   }), { rootMargin: "-30% 0px -65% 0px" });
   document.querySelectorAll(".day").forEach(s => io.observe(s));
   if (!location.hash && days.some(d => d.date === today)) document.getElementById(days.find(d => d.date === today).day).scrollIntoView();
