@@ -3,8 +3,11 @@
 // It runs on every request and gates anything whose path mentions springrun, however the path is spelled.
 const gated = url => {
   let p = new URL(url).pathname;
-  try { p = decodeURIComponent(p); } catch (e) { return true; }  // unreadable path: treat as gated
-  return p.toLowerCase().includes("springrun");
+  try {
+    for (let i = 0; i < 5 && p.includes("%"); i++) p = decodeURIComponent(p);  // undo layered encoding
+  } catch (e) { return true; }  // unreadable path: treat as gated
+  if (p.includes("%")) return true;  // still encoded after five passes: treat as gated
+  return p.toLowerCase().replace(/[^a-z]/g, "").includes("springrun");
 };
 const pass = extra => new Response(null, { headers: { "x-middleware-next": "1", ...extra } });
 
