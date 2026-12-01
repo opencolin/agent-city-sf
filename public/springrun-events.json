@@ -1,0 +1,10 @@
+[
+ {"date": "2027-02-11", "time": "2:30 PM", "name": "DeveloperWeek Hackathon: Top 5 Teams Demo", "zh": "DeveloperWeek 黑客松决赛：前五名团队上台演示",
+  "venue": "Santa Clara Convention Center · with a DeveloperWeek badge", "link": "https://www.developerweek.com/agenda"},
+ {"date": "2027-02-12", "end": "2027-02-14", "name": "TreeHacks 2027", "zh": "TreeHacks 2027：斯坦福 36 小时黑客松，千名学生参赛",
+  "venue": "Stanford University · hacking is for enrolled students only", "link": "https://www.treehacks.com"},
+ {"date": "2027-02-12", "time": "10:00 AM", "name": "UC AI and Health Conference", "zh": "加州大学 AI 与健康大会",
+  "venue": "Mission Bay Conference Center at UCSF, San Francisco · free, register ahead", "link": "https://ai.universityofcalifornia.edu/ai-conference-series/ai-for-health-conference.html"},
+ {"date": "2027-02-14", "end": "2027-02-18", "name": "ISSCC 2027: IEEE International Solid-State Circuits Conference", "zh": "ISSCC 2027：IEEE 国际固态电路会议，芯片设计顶会",
+  "venue": "San Francisco Marriott Marquis · paid registration", "link": "https://www.isscc.org"}
+]

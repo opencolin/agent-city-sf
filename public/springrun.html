@@ -256,15 +256,21 @@ function render(trip) {
 function renderAlso(events, { start, end }) {
   const es = events.filter(e => e.date >= start && e.date <= end).sort((a, b) => (a.date + (a.time || "")).localeCompare(b.date + (b.time || "")));
   $("#also").innerHTML = es.length
-    ? es.slice(0, 40).map(e => `<a href="${esc(safeUrl(e.link))}" target="_blank" rel="noopener"><span class="w">${md(e.date)} ${enDay(e.date)}<br>${esc(e.time || "")}</span>
-        <span class="n">${esc(e.name)}<small>${esc(e.venue || e.location || "")}</small></span></a>`).join("")
+    ? es.slice(0, 40).map(e => `<a href="${esc(safeUrl(e.link))}" target="_blank" rel="noopener"><span class="w">${md(e.date)} ${enDay(e.date)}<br>${esc(e.end ? "– " + md(e.end) + " " + enDay(e.end) : e.time || "")}</span>
+        <span class="n">${esc(e.name)}${e.zh ? `<small>${esc(e.zh)}</small>` : ""}<small>${esc(e.venue || e.location || "")}</small></span></a>`).join("") + `<p class="empty">更多黑客松、demo night 和聚会通常提前两到六周才发布，1 月中旬起会陆续出现在这里。
+        <span>Most hackathons, demo nights and parties are only posted two to six weeks ahead; more will appear here from mid-January.</span></p>`
     : `<p class="empty">Build Week 只收录未来 30 天的活动，这一周的黑客松、demo night 和聚会会在 1 月中旬起陆续出现在这里。
         <span>Build Week lists events up to 30 days out. Hackathons, demo nights and parties for this week will start appearing here from mid-January.</span></p>`;
 }
 
 fetch("springrun.json").then(r => r.json()).then(trip => {
   const range = render(trip);
-  return fetch("events.json").then(r => r.json()).then(ev => renderAlso(ev, range)).catch(() => renderAlso([], range));
+  // Site listings plus the hand-checked events for this trip (springrun-events.json); either may fail on its own.
+  const load = u => fetch(u).then(r => r.ok ? r.json() : []).catch(() => []);
+  return Promise.all([load("springrun-events.json"), load("events.json")]).then(([mine, site]) => {
+    const seen = new Set(mine.map(e => e.link));
+    renderAlso([...mine, ...site.filter(e => !seen.has(e.link))], range);
+  });
 });
 </script>
 </body>
