@@ -1,0 +1,21 @@
+public/springrun.html
+  s_5223872918bdc2::t_4da1dae4a37ee2 259-261,268-273
+public/springrun-events.json
+  s_5223872918bdc2::t_4da1dae4a37ee2 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "405f3c93ed4c4bac949ff770552a0888ff828660",
+  "prompts": {},
+  "sessions": {
+    "s_5223872918bdc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3804b475-5484-43ec-8ccd-cc9c939c5c25",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
