@@ -1,0 +1,19 @@
+public/springrun.json
+  s_5223872918bdc2::t_31b09275314d92 388,1110,1121,1136,1152,1168,1231,1374,1428-1429
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cc3168c04bbc8b546fbf4ee575ca384b74bdde85",
+  "prompts": {},
+  "sessions": {
+    "s_5223872918bdc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3804b475-5484-43ec-8ccd-cc9c939c5c25",
+        "model": "unknown"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
