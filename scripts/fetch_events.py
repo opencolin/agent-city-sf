@@ -9,7 +9,7 @@ import re
 import urllib.error
 import urllib.request
 
-from fetch_calendars import is_dupe, kind_of
+from fetch_calendars import is_dupe, kind_of, web_link
 
 OUT = pathlib.Path(__file__).resolve().parent.parent / "public" / "events.json"
 API = "https://eventhunt.ai/api/ask/public"
@@ -50,7 +50,7 @@ def main():
             continue
         n = 0
         for e in j.get("events", []):
-            if not BAY.search(e.get("location") or "") or not re.match(r"https?://", e.get("link") or ""):
+            if not BAY.search(e.get("location") or "") or not web_link(e.get("link")):
                 continue
             if e["link"] not in events and is_dupe(e, events):  # already listed from a host calendar
                 continue
@@ -67,7 +67,7 @@ def main():
                 "kind": "social" if social else events.get(e["link"], {}).get("kind", "talk" if kind == "social" else kind),
             }
         print(f"  {n:3d} Bay Area events for {q!r}")
-    rows = sorted(events.values(), key=lambda e: (e["date"], e["time"] or ""))
+    rows = sorted((e for e in events.values() if web_link(e["link"])), key=lambda e: (e["date"], e["time"] or ""))
     OUT.write_text(json.dumps(rows, indent=1, ensure_ascii=False))
     print(f"{len(rows)} events -> {OUT}")
 

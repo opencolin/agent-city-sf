@@ -93,6 +93,12 @@ AIC_QUERY = {"upcoming": True, "isOnline": False, "withinMiles": 50, "latitude":
 CITY_FIX = {"Stanford": "Palo Alto"}
 
 
+def web_link(url):
+    """True for a plain http(s) address. Every script that writes events.json filters on this."""
+    u = urllib.parse.urlsplit(url or "")
+    return u.scheme.lower() in ("http", "https") and bool(u.netloc)
+
+
 def link_of(url):
     return re.sub(r"^https?://(www\.)?lu\.ma/", "https://luma.com/", url.split("?")[0])
 
@@ -191,7 +197,7 @@ def main():
             seen.add(key)
             n += 1
         print(f"  {n:3d} new events from {source} ({proc})")
-    rows = sorted(events.values(), key=lambda e: (e["date"], e.get("time") or ""))
+    rows = sorted((e for e in events.values() if web_link(e["link"])), key=lambda e: (e["date"], e.get("time") or ""))
     OUT.write_text(json.dumps(rows, indent=1, ensure_ascii=False))
     print(f"{len(rows)} events -> {OUT}")
 

@@ -34,7 +34,7 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from fetch_calendars import BAY, PT, UA, is_dupe, kind_of, row  # noqa: E402
+from fetch_calendars import BAY, PT, UA, is_dupe, kind_of, row, web_link  # noqa: E402
 
 EVENTS = ROOT / "public" / "events.json"
 SOCIAL = ROOT / "public" / "social.json"
@@ -346,7 +346,7 @@ def main():
     candidates, tweets = discover()
     events, added = add_events(candidates)
     keep_from = (TODAY - dt.timedelta(days=1)).isoformat()
-    rows = sorted((e for e in events.values() if e["date"] >= keep_from), key=lambda e: (e["date"], e.get("time") or ""))
+    rows = sorted((e for e in events.values() if e["date"] >= keep_from and web_link(e["link"])), key=lambda e: (e["date"], e.get("time") or ""))
     dropped = len(events) - len(rows)
     social, social_added = merge_social(pick_posts(tweets))
     say(f"{len(added)} events added, {dropped} past events dropped, {len(rows)} on the site; {len(social_added)} new posts, {len(social)} in social.json")
