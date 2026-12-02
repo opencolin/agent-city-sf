@@ -1,77 +1,49 @@
 {
- "ran_at": "2026-12-01T04:40-08:00",
- "events": 129,
+ "ran_at": "2026-12-02T04:40-08:00",
+ "events": 128,
  "added": [
   {
-   "name": "MomenTUM Hackathon",
-   "date": "2026-12-05",
-   "link": "https://luma.com/0qlwf7ti",
-   "source": "TUM.ai"
-  },
-  {
-   "name": "Co-working afternoon + photoshoot at LUMA",
-   "date": "2026-12-02",
-   "link": "https://luma.com/hhg4xswi",
-   "source": "Lamoom: Meet people in SF"
-  },
-  {
-   "name": "Neurotech@Berkeley Symposium & Happy Hour",
-   "date": "2026-12-07",
-   "link": "https://luma.com/neurotechberkeley-showcase",
-   "source": "Frontier Tower SF"
-  },
-  {
-   "name": "Dating Profile Hackathon",
-   "date": "2026-12-05",
-   "link": "https://luma.com/lpo2uxd0",
-   "source": "Lamoom: Meet people in SF"
-  },
-  {
-   "name": "Enactus Berkeley Demo Day",
-   "date": "2026-12-03",
-   "link": "https://luma.com/v1dylv06",
+   "name": "Anthropic x Sim Hackathon",
+   "date": "2026-12-09",
+   "link": "https://luma.com/wkbxlawk",
    "source": "Personal"
   },
   {
-   "name": "Investor Connect: Pitch & Deal Flow Night | San Francisco",
-   "date": "2026-12-23",
-   "link": "https://eventbrite.com/e/investor-connect-pitch-deal-flow-night-san-francisco-tickets-2004494251265",
-   "source": "Ascent Valley"
+   "name": "Hedge West SF December 2026 Meetup",
+   "date": "2026-12-08",
+   "link": "https://meetup.com/hedge-west-sf-quant-data-and-ai/events/316558391",
+   "source": "Hedge West SF - Quant, Data, and AI"
   }
  ],
- "dropped": 6,
+ "dropped": 3,
  "posts_added": 0,
  "log": [
-  "Build Week agent, Tue Dec 1 2026 4:40 AM PT",
-  "fetch_events.py:    27 Bay Area events for 'Tech parties, mixers and happy hours in San Francisco in the next two weeks'",
+  "Build Week agent, Wed Dec 2 2026 4:40 AM PT",
+  "fetch_events.py:    26 Bay Area events for 'Tech parties, mixers and happy hours in San Francisco in the next two weeks'",
   "  fetch_events.py failed: /agent-city-sf/scripts/fetch_events.py\", line 70, in <lambda>\n    rows = sorted((e for e in events.values() if web_link(e[\"link\"])), key=lambda e: (e[\"date\"], e[\"time\"] or \"\"))\n                                                                                                 ~^^^^^^^^\nKeyError: 'time'",
   "fetch_calendars.py: 129 events -> /home/tenki/actions-runner/_work/agent-city-sf/agent-city-sf/public/events.json",
-  "tavily 'AI hackathon San Francisco December 2026': 15 results, 5 event links",
-  "tavily 'hackathon Bay Area this weekend December 2026': 15 results, 1 event links",
-  "tavily 'demo day San Francisco December 2026 startups': 15 results, 4 event links",
-  "tavily 'pitch night San Francisco December 2026': 15 results, 2 event links",
-  "tavily 'AI meetup San Francisco this week December 2026': 15 results, 1 event links",
-  "tavily 'builder events SoMa San Francisco December 2026 luma': 15 results, 5 event links",
-  "tavily 'agents hackathon Palo Alto OR Berkeley OR Oakland December 2026': 15 results, 0 event links",
+  "tavily 'AI hackathon San Francisco December 2026': 15 results, 2 event links",
+  "tavily 'hackathon Bay Area this weekend December 2026': 15 results, 2 event links",
+  "tavily 'demo day San Francisco December 2026 startups': 15 results, 2 event links",
+  "tavily 'pitch night San Francisco December 2026': 15 results, 3 event links",
+  "tavily 'AI meetup San Francisco this week December 2026': 15 results, 6 event links",
+  "tavily 'builder events SoMa San Francisco December 2026 luma': 15 results, 8 event links",
+  "tavily 'agents hackathon Palo Alto OR Berkeley OR Oakland December 2026': 15 results, 1 event links",
   "tavily '#buildweek San Francisco': 15 results, 0 event links",
-  "tavily 'Cafe Compute San Francisco luma': 15 results, 4 event links",
-  "tavily 'Cursor Cafe San Francisco': 15 results, 0 event links",
-  "tavily 'founder brunch OR builders breakfast San Francisco December 2026': 15 results, 3 event links",
-  "tavily 'tech happy hour OR mixer San Francisco December 2026 luma': 15 results, 9 event links",
-  "tavily 'startup holiday party OR afterparty San Francisco December 2026': 15 results, 2 event links",
+  "tavily 'Cafe Compute San Francisco luma': 15 results, 5 event links",
+  "tavily 'Cursor Cafe San Francisco': 14 results, 0 event links",
+  "tavily 'founder brunch OR builders breakfast San Francisco December 2026': 15 results, 4 event links",
+  "tavily 'tech happy hour OR mixer San Francisco December 2026 luma': 15 results, 6 event links",
+  "tavily 'startup holiday party OR afterparty San Francisco December 2026': 15 results, 8 event links",
   "aisa '#buildweek': 20 posts, 0 event links",
-  "aisa '#buildswag': 0 posts, 0 event links",
+  "aisa '#buildswag': 1 posts, 0 event links",
   "aisa '#brunchlife (hackathon OR builders OR founders)': 1 posts, 0 event links",
   "aisa '(hackathon OR \"demo day\" OR \"pitch night\") (\"San Francisco\" OR SF) (url:lu.ma OR url:luma.com) -filter:replies': 20 posts, 44 event links",
   "aisa '(\"AI meetup\" OR \"builders dinner\" OR hackathon) \"Bay Area\" (url:lu.ma OR url:luma.com OR url:partiful.com) -filter:replies': 20 posts, 22 event links",
-  "102 event links found, 97 not on the site yet",
-  "  78 Luma links -> 62 Bay Area events; 19 other pages -> 9 events; 57 outside the next 30 days, 8 already listed under another link",
-  "  + 2026-12-05 MomenTUM Hackathon (https://luma.com/0qlwf7ti)",
-  "  + 2026-12-02 Co-working afternoon + photoshoot at LUMA (https://luma.com/hhg4xswi)",
-  "  + 2026-12-07 Neurotech@Berkeley Symposium & Happy Hour (https://luma.com/neurotechberkeley-showcase)",
-  "  + 2026-12-05 Dating Profile Hackathon (https://luma.com/lpo2uxd0)",
-  "  + 2026-12-03 Enactus Berkeley Demo Day (https://luma.com/v1dylv06)",
-  "  + 2026-12-23 Investor Connect: Pitch & Deal Flow Night | San Francisco (https://eventbrite.com/e/investor-connect-pitch-deal-flow-night-san-francisco-tickets-2004494251265)",
-  "6 events added, 6 past events dropped, 129 on the site; 0 new posts, 0 in social.json"
+  "113 event links found, 106 not on the site yet",
+  "  78 Luma links -> 58 Bay Area events; 28 other pages -> 10 events; 57 outside the next 30 days, 9 already listed under another link",
+  "  + 2026-12-09 Anthropic x Sim Hackathon (https://luma.com/wkbxlawk)",
+  "  + 2026-12-08 Hedge West SF December 2026 Meetup (https://meetup.com/hedge-west-sf-quant-data-and-ai/events/316558391)",
+  "2 events added, 3 past events dropped, 128 on the site; 0 new posts, 0 in social.json"
  ]
 }

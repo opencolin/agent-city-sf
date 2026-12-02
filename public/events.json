@@ -1,63 +1,5 @@
 [
  {
-  "name": "Richard Socher | Why AI is Key to Unlocking New Era of Scientific Discovery",
-  "date": "2026-11-30",
-  "time": "12:00 PM",
-  "location": "Palo Alto, CA",
-  "hosts": [],
-  "link": "https://www.eventbrite.com/e/tickets-2002760508594",
-  "source": "aicollective.com",
-  "score": 0,
-  "kind": "talk",
-  "city": "Palo Alto",
-  "venue": "Gates Computer Science",
-  "lat": 37.424107,
-  "lng": -122.16608,
-  "venue_visibility": "public",
-  "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197364869%252F2697843955261%252F1%252Foriginal.20261105-175905%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.754%26fp-y%3D0.876%26s%3D63a3885ef294b0cfadb420dd427491a9&w=940&q=75"
- },
- {
-  "name": "SF Startups, Investors and Professionals Pitch and Networking Event",
-  "date": "2026-11-30",
-  "time": "7:00 PM",
-  "location": "San Francisco, CA",
-  "hosts": [],
-  "link": "https://www.meetup.com/sanfrancisco-startup-pitch-and-networking/events/317299984/",
-  "source": "aicollective.com",
-  "score": 0,
-  "kind": "demo",
-  "city": "San Francisco",
-  "venue": "Fahy's Fog & Barrel",
-  "lat": 37.79418,
-  "lng": -122.404396,
-  "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/c/3/7/0/600_532010032.jpeg"
- },
- {
-  "name": "Quantum Ternary Computing for Lean – Hanah Rahman",
-  "date": "2026-11-30",
-  "time": "7:00 PM",
-  "location": "San Francisco, CA",
-  "hosts": [
-   "Adi Baradwaj",
-   "Alok Singh"
-  ],
-  "link": "https://luma.com/djqpgaqm",
-  "source": "Bond AI SF",
-  "score": 0,
-  "kind": "talk",
-  "venue": "Mox",
-  "address": "Mox, 1680 Mission St, San Francisco, CA 94103, USA",
-  "short_address": "1680 Mission St, San Francisco",
-  "neighborhood": "SoMa",
-  "city": "San Francisco",
-  "place_id": "ChIJEbtMRAB_j4AR1jC5yTVTqqs",
-  "lat": 37.7708552,
-  "lng": -122.4199593,
-  "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/07/192ac3d6-5319-42ed-ab22-b206ec872fba.png"
- },
- {
   "name": "Local AI Drinks with Ivan Fioravanti",
   "date": "2026-12-01",
   "time": "5:00 PM",
@@ -404,6 +346,28 @@
   "image": "https://images.lumacdn.com/uploads/76/aff4177f-9e87-4170-af35-fb2aa5a109c0.png"
  },
  {
+  "name": "Anyone can post-train: a RL demo night",
+  "date": "2026-12-02",
+  "time": "5:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Amy Ru",
+   "Mathurah Ravigulan",
+   "Amanda Huang",
+   "Arjun Karanam"
+  ],
+  "link": "https://luma.com/wyzapnna",
+  "source": "Bond AI SF",
+  "score": 0,
+  "kind": "demo",
+  "neighborhood": "Jackson Square",
+  "city": "San Francisco",
+  "lat": 37.79785417815611,
+  "lng": -122.40473167279913,
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/w3/04cddb03-5f47-4d22-9831-88b6f94babe9.png"
+ },
+ {
   "name": "UXNight: How Teams Design AI Tools",
   "date": "2026-12-02",
   "time": "5:15 PM",
@@ -506,28 +470,6 @@
   "image": "https://images.lumacdn.com/uploads/hf/24db63f5-c160-4a02-a347-c8410c78dc6f.png"
  },
  {
-  "name": "Anyone can post-train: a RL demo night",
-  "date": "2026-12-02",
-  "time": "5:30 PM",
-  "location": "San Francisco, CA",
-  "hosts": [
-   "Amy Ru",
-   "Mathurah Ravigulan",
-   "Amanda Huang",
-   "Arjun Karanam"
-  ],
-  "link": "https://luma.com/wyzapnna",
-  "source": "Bond AI SF",
-  "score": 0,
-  "kind": "demo",
-  "neighborhood": "Jackson Square",
-  "city": "San Francisco",
-  "lat": 37.79785417815611,
-  "lng": -122.40473167279913,
-  "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/w3/04cddb03-5f47-4d22-9831-88b6f94babe9.png"
- },
- {
   "name": "SF AI Startup Showcase in Dec",
   "date": "2026-12-02",
   "time": "6:00 PM",
@@ -602,14 +544,14 @@
   "source": "Bond AI SF",
   "score": 0,
   "kind": "talk",
-  "venue": "Comal",
-  "address": "Comal, 2020 Shattuck Ave., Berkeley, CA 94704, USA",
-  "short_address": "2020 Shattuck Ave., Berkeley",
+  "venue": "Jupiter",
+  "address": "Jupiter, 2181 Shattuck Ave., Berkeley, CA 94704, USA",
+  "short_address": "2181 Shattuck Ave., Berkeley",
   "neighborhood": "Downtown Berkeley",
   "city": "Berkeley",
-  "place_id": "ChIJw3k8iZ5-hYARJSkLTdSXbls",
-  "lat": 37.871580699999996,
-  "lng": -122.2686336,
+  "place_id": "ChIJNwUiuJ1-hYARlmMobInl1SI",
+  "lat": 37.8697958,
+  "lng": -122.26758199999999,
   "venue_visibility": "public",
   "image": "https://images.lumacdn.com/uploads/al/abb6b22b-2996-4ea7-83c0-9c48ee143438.png"
  },
@@ -909,7 +851,7 @@
   "lat": 37.79873789649693,
   "lng": -122.40022377315432,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/5y/557669a2-32da-4121-8aed-5f84be074477.png"
+  "image": "https://images.lumacdn.com/uploads/cv/fa15c4c0-416d-4288-a201-d9dca66a1a8e.jpg"
  },
  {
   "name": "Enactus Berkeley Demo Day",
@@ -936,7 +878,7 @@
   "found_by": "agent"
  },
  {
-  "name": "YC Demo Day Afterparty 🕺",
+  "name": "YC End-of-Year Party 🕺",
   "date": "2026-12-03",
   "time": "7:00 PM",
   "location": "San Francisco, CA",
@@ -1352,13 +1294,14 @@
   "image": "https://secure.meetupstatic.com/photos/event/3/3/c/d/600_508573261.jpeg"
  },
  {
-  "name": "SPC Post Training Forum: Fireside w/ Harvey CRO, Adam Sadovsky",
+  "name": "SPC Post Training Forum: Harvey",
   "date": "2026-12-08",
   "time": "2:30 PM",
   "location": "San Francisco, CA",
   "hosts": [
    "South Park Commons",
-   "Nick Mecklenburg"
+   "Nick Mecklenburg",
+   "Jake Kang"
   ],
   "link": "https://luma.com/spc-post-training-harvey",
   "source": "South Park Commons",
@@ -1369,33 +1312,7 @@
   "lat": 37.780202746925774,
   "lng": -122.39560020468342,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/ai/d2df8577-f5c1-4ea6-a2dc-9d0179ab613f.png"
- },
- {
-  "name": "AI Builders Holiday Party + BOTOPIA Finale | Afore x Cognition",
-  "date": "2026-12-08",
-  "time": "5:00 PM",
-  "location": "San Francisco, CA",
-  "hosts": [
-   "Yulia U",
-   "Afore Capital",
-   "Alex Starr",
-   "Cognition"
-  ],
-  "link": "https://luma.com/e2wotq5j",
-  "source": "Bond AI SF",
-  "score": 0,
-  "kind": "talk",
-  "venue": "680 2nd St",
-  "address": "680 2nd St, San Francisco, CA 94107, USA",
-  "short_address": "680 2nd St, San Francisco",
-  "neighborhood": "South Beach",
-  "city": "San Francisco",
-  "place_id": "ChIJD9CJCniAhYARmEr6gEuk3Ho",
-  "lat": 37.7806831,
-  "lng": -122.3913735,
-  "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/lg/8917f814-f436-439d-9f87-7bcc8e9ef15e.png"
+  "image": "https://images.lumacdn.com/uploads/dq/9c8b22b7-1302-4e99-a4f2-fb407b42c640.png"
  },
  {
   "name": "Agentic AI Year in Review",
@@ -1465,6 +1382,32 @@
   "image": "https://images.lumacdn.com/uploads/rx/c268c695-de78-4789-ab16-2a8919e13a22.png"
  },
  {
+  "name": "AI Builders Holiday Party + BOTOPIA Finale | Afore x Cognition",
+  "date": "2026-12-08",
+  "time": "5:30 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Yulia U",
+   "Afore Capital",
+   "Alex Starr",
+   "Cognition"
+  ],
+  "link": "https://luma.com/e2wotq5j",
+  "source": "Bond AI SF",
+  "score": 0,
+  "kind": "talk",
+  "venue": "680 2nd St",
+  "address": "680 2nd St, San Francisco, CA 94107, USA",
+  "short_address": "680 2nd St, San Francisco",
+  "neighborhood": "South Beach",
+  "city": "San Francisco",
+  "place_id": "ChIJD9CJCniAhYARmEr6gEuk3Ho",
+  "lat": 37.7806831,
+  "lng": -122.3913735,
+  "venue_visibility": "public",
+  "image": "https://images.lumacdn.com/uploads/ux/ce1efd93-728e-4e5b-bf1f-e411d6bdd82b.jpg"
+ },
+ {
   "name": "Daytona AI Builders - SF, December 2026",
   "date": "2026-12-08",
   "time": "5:30 PM",
@@ -1504,7 +1447,7 @@
   "lat": 37.797436399999995,
   "lng": -122.4123181,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/t8/5b6ad824-a27e-4398-aacd-f97bc9fd1cfa.png"
+  "image": "https://images.lumacdn.com/uploads/k1/85bbba26-6d62-45fd-8714-43781d96cbc9.png"
  },
  {
   "name": "Level Up Your Phone Agent",
@@ -1617,6 +1560,24 @@
   "image": "https://images.lumacdn.com/uploads/i8/f0f73b7e-842f-48c5-ba1d-85f5c032a0e6.png"
  },
  {
+  "name": "Hedge West SF December 2026 Meetup",
+  "date": "2026-12-08",
+  "time": "6:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Hedge West SF - Quant, Data, and AI"
+  ],
+  "link": "https://meetup.com/hedge-west-sf-quant-data-and-ai/events/316558391",
+  "source": "Hedge West SF - Quant, Data, and AI",
+  "score": 0,
+  "kind": "talk",
+  "venue": "House of AI",
+  "city": "San Francisco",
+  "venue_visibility": "public",
+  "found_by": "agent",
+  "image": "https://secure.meetupstatic.com/photos/event/d/2/d/e/600_533993982.jpeg"
+ },
+ {
   "name": "OpenOakland - Civic Tech for the Community December Meeting",
   "date": "2026-12-08",
   "time": "6:30 PM",
@@ -1687,6 +1648,27 @@
   "lng": -122.40040456022085,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/uploads/31/5016e8b4-b717-4cec-8f7d-d23e15ba5d58.png"
+ },
+ {
+  "name": "Anthropic x Sim Hackathon",
+  "date": "2026-12-09",
+  "time": "4:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Andrew Caslow",
+   "Emir Karabeg"
+  ],
+  "link": "https://luma.com/wkbxlawk",
+  "source": "Personal",
+  "score": 0,
+  "kind": "hackathon",
+  "neighborhood": "SoMa",
+  "city": "San Francisco",
+  "lat": 37.777793952001794,
+  "lng": -122.40991733899372,
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/r6/77f0218a-dba8-46bd-bb6e-74fc8c7da12a.png",
+  "found_by": "agent"
  },
  {
   "name": "Design Chat with John Bai, SpaceXSI",
@@ -1828,7 +1810,7 @@
   "lat": 37.786980299999996,
   "lng": -122.39447709999999,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/t1/1652a9f7-7e1b-4cce-a079-600608a6f0bc.png"
+  "image": "https://images.lumacdn.com/uploads/1x/eef60d39-32d3-49d3-bbf8-3548d61c145e.png"
  },
  {
   "name": "🧙🏼Build & Chill Project Jam🧙🏾‍♂️:Bring Your Project, Ideas, or Advice🧙🏻‍♂️",
@@ -2311,7 +2293,7 @@
   "lat": 37.7822672,
   "lng": -122.4099607,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/kw/16a7c8e7-86b5-4f60-b12a-992a792a175f.jpg"
+  "image": "https://images.lumacdn.com/uploads/0a/ecd65271-9579-4243-af94-ca60b4376bb1.jpg"
  },
  {
   "name": "AI Hackathon: Sales Copilot AI",
@@ -2546,9 +2528,9 @@
   "location": "San Francisco, CA",
   "hosts": [
    "Finch ai",
+   "Fetch.ai Innovation Lab",
    "Xiao",
-   "Glasser",
-   "Lenka Huang"
+   "Glasser"
   ],
   "link": "https://luma.com/finch-yeg0",
   "source": "Bond AI SF",

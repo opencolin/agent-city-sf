@@ -1,21 +1,21 @@
 {
- "updated_at": "2026-12-01T12:48:29+00:00",
+ "updated_at": "2026-12-02T12:44:30+00:00",
  "repos": [
   {
    "name": "OpenClaw",
    "repo": "openclaw/openclaw",
    "url": "https://github.com/openclaw/openclaw",
    "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-   "stars": 395500,
+   "stars": 395566,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-01T12:44:53Z",
+   "pushed_at": "2026-12-02T12:43:47Z",
    "latest": {
     "kind": "release",
-    "label": "v2026.11.13",
-    "title": "openclaw 2026.11.13",
-    "at": "2026-12-01T01:34:06Z",
-    "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.13"
+    "label": "v2026.12.1",
+    "title": "openclaw 2026.12.1",
+    "at": "2026-12-02T05:55:13Z",
+    "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1"
    }
   },
   {
@@ -23,16 +23,16 @@
    "repo": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "description": "The agent that grows with you",
-   "stars": 267423,
+   "stars": 267678,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-01T12:48:18Z",
+   "pushed_at": "2026-12-02T12:05:51Z",
    "latest": {
     "kind": "release",
-    "label": "v0.23.5",
-    "title": "Hermes Agent v0.23.5",
-    "at": "2026-11-28T03:20:13Z",
-    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5"
+    "label": "v0.23.6",
+    "title": "Hermes Agent v0.23.6",
+    "at": "2026-12-02T05:35:59Z",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6"
    }
   },
   {
@@ -40,10 +40,10 @@
    "repo": "paperclipai/paperclip",
    "url": "https://github.com/paperclipai/paperclip",
    "description": "The open-source app everyone uses to manage agents at work",
-   "stars": 118607,
+   "stars": 118844,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-01T12:46:20Z",
+   "pushed_at": "2026-12-02T12:13:29Z",
    "latest": {
     "kind": "release",
     "label": "v2026.1117.0",
@@ -57,10 +57,10 @@
    "repo": "nexu-io/open-design",
    "url": "https://github.com/nexu-io/open-design",
    "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your te…",
-   "stars": 110519,
+   "stars": 110690,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-01T07:44:39Z",
+   "pushed_at": "2026-12-02T01:20:55Z",
    "latest": {
     "kind": "release",
     "label": "open-design-v0.27.2",
@@ -74,16 +74,16 @@
    "repo": "tt-a1i/archify",
    "url": "https://github.com/tt-a1i/archify",
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Clau…",
-   "stars": 102019,
+   "stars": 102351,
    "language": "JavaScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-01T03:18:14Z",
+   "pushed_at": "2026-12-01T15:08:30Z",
    "latest": {
     "kind": "release",
-    "label": "v3.3.3",
+    "label": "v3.3.4",
     "title": "",
-    "at": "2026-11-30T16:29:24Z",
-    "url": "https://github.com/tt-a1i/archify/releases/tag/v3.3.3"
+    "at": "2026-12-01T14:45:10Z",
+    "url": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4"
    }
   },
   {
@@ -91,10 +91,10 @@
    "repo": "coollabsio/coolify",
    "url": "https://github.com/coollabsio/coolify",
    "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services…",
-   "stars": 67416,
+   "stars": 67498,
    "language": "PHP",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-01T12:33:00Z",
+   "pushed_at": "2026-12-02T10:44:55Z",
    "latest": {
     "kind": "release",
     "label": "v4.7.10",
@@ -108,7 +108,7 @@
    "repo": "AgriciDaniel/claude-seo",
    "url": "https://github.com/AgriciDaniel/claude-seo",
    "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt…",
-   "stars": 33795,
+   "stars": 34113,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-12-01T02:24:56Z",
