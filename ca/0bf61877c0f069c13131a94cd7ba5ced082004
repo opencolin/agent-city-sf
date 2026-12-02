@@ -1,0 +1,20 @@
+public/index.html
+  s_5223872918bdc2::t_f1a6622cdd2a26 771
+  s_5223872918bdc2::t_b288e4dbb1d7f0 772-773,778-779
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ca0bf61877c0f069c13131a94cd7ba5ced082004",
+  "prompts": {},
+  "sessions": {
+    "s_5223872918bdc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3804b475-5484-43ec-8ccd-cc9c939c5c25",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
