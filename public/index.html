@@ -307,7 +307,7 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
 .batch { display: inline-block; font-family: var(--sans); font-size: 10px; font-weight: 800; letter-spacing: .06em; background: #f26522; color: #fff; padding: 2px 5px; border-radius: 2px; margin-left: 6px; vertical-align: 2px; }
 .wire .story .hl { font-size: 17px; }
 
-/* Galleries: #buildswag and #brunchlife */
+/* Gallery: #brunchlife */
 .accel { border-top: 2px solid var(--ink); text-align: left; }
 .accel .prog { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .7fr) minmax(0, 2.4fr) 132px; gap: 18px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--hair); }
 .accel .prog h3 { font-family: var(--head); font-size: 21px; line-height: 1.15; margin: 0; }
@@ -342,11 +342,6 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
 .gallery .tile .cap { font-family: var(--head); font-weight: 700; font-size: 18px; line-height: 1.15; }
 .gallery .tile:first-child .cap { font-size: 26px; }
 .gallery .tile .by { font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; opacity: .85; margin-top: 4px; }
-.g-swag .tile:nth-child(6n+1) { background: linear-gradient(135deg, #1b1b1b, #4b2c6f); }
-.g-swag .tile:nth-child(6n+2) { background: linear-gradient(135deg, #b3261e, #ef8354); }
-.g-swag .tile:nth-child(6n+3) { background: linear-gradient(135deg, #1d4a6e, #4fa3d1); }
-.g-swag .tile:nth-child(6n+4) { background: linear-gradient(135deg, #2f5d3a, #a3c76d); }
-.g-swag .tile:nth-child(6n+5) { background: linear-gradient(135deg, #3a3a3a, #9a9a9a); }
 .g-brunch .tile:nth-child(6n+1) { background: linear-gradient(135deg, #f4a259, #e76f51); }
 .g-brunch .tile:nth-child(6n+2) { background: linear-gradient(135deg, #f6d365, #fda085); }
 .g-brunch .tile:nth-child(6n+3) { background: linear-gradient(135deg, #84a98c, #354f52); }
@@ -455,7 +450,6 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
     <a href="#news">Tech News</a>
     <a href="#opensource">Open Source</a>
     <a href="#listings">Next 10 Days</a>
-    <a href="#style">Style</a>
     <a href="#brunch">Brunch</a>
     <a href="#artifacts">#buildweek</a>
     <a href="map.html">The Map</a>
@@ -640,14 +634,6 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
       <p class="lede" id="listLede"></p>
       <div class="filters" id="filters" role="group" aria-label="Filter by type"></div>
       <div class="listings" id="listings-body"></div>
-    </section>
-
-    <section class="band" id="style">
-      <div class="kicker">Style · #buildswag</div>
-      <h2 class="banner">On the Street: Hackathon Swag</h2>
-      <p class="lede">The hoodies, tees, stickers and tote bags of Build Week, as worn by the people who earned them.</p>
-      <div class="gallery g-swag" id="swagGallery"></div>
-      <div class="tag-cta"><span>Wearing something good? Post a photo with <b>#buildswag</b> and it shows up here.</span><a class="btn" href="#artifacts">Submit a fit</a></div>
     </section>
 
     <section class="band" id="demos">
@@ -1023,7 +1009,7 @@ async function loadNews() {
     </article>`).join("") || `<div class="meta" style="padding-top:10px">HackerNoon stories load on the live site.</div>`;
 }
 
-// ── #buildswag / #brunchlife galleries (public/social.json, filled by a scraper) ──
+// ── #brunchlife gallery (public/social.json, filled by a scraper) ──
 // Cafés for builders, picked from ComputeCafe's SF venue guide (computecafe.com/san-francisco).
 const CC = "https://www.computecafe.com";
 const CAFES = [
@@ -1039,21 +1025,8 @@ const CAFES = [
 const PINNED_FOOD = ["https://luma.com/rryq4yo7"];  // shown first in the front-page Brunch column
 const FOOD = /brunch|breakfast|coffee|caf[eé]|bagel|pancake|matcha|espresso|dinner|lunch|supper|pizza|taco|dumpling|bbq|picnic|friendsgiving|potluck|cafe compute|cursor cafe/i;
 const OPEN_SLOTS = {
-  swag: [["🧥", "The hoodie you won at the boat hackathon"], ["🧢", "Sponsor caps, ranked"], ["👟", "Conference-floor sneakers"], ["🎒", "The tote bag stack"], ["🕶️", "Demo-day sunglasses"]],
   brunch: [["🥞", "The Saturday table before the hackathon"], ["☕", "The coffee that shipped the demo"], ["🥑", "Avocado toast with a pitch deck"], ["🍳", "Hackathon breakfast spreads"], ["🥐", "Croissants at the co-working space"]],
 };
-// Swag photographed by Build Week, plus openly licensed photos from Wikimedia Commons (credited per license).
-const COMMONS = f => `https://commons.wikimedia.org/wiki/File:${f}`;
-const SWAG_PHOTOS = [
-  { image: "swag/let-them-cook.webp", caption: "Let Them Cook", author: "Build Week", tags: ["buildswag"] },
-  { image: "swag/builderstage.webp", caption: "The BuilderStage tie-dye", author: "Build Week", tags: ["buildswag"] },
-  { image: "swag/laptop-stickers.webp", caption: "A laptop lid, fully stickered", author: "Photo: Mind Booster Noori, CC0", url: COMMONS("Laptop_full_of_stickers.jpg"), tags: ["buildswag"] },
-  { image: "swag/pudgy-tee.webp", caption: "The Pudgy Penguins tee", author: "Build Week", tags: ["buildswag"] },
-  { image: "swag/hack-tee.webp", caption: "hack(), hack(), haveFun()", author: "Photo: Benoît Prieur, CC0", url: COMMONS("T-shirt_hackathon_2015.jpg"), tags: ["buildswag"] },
-  { image: "swag/swag-table.webp", caption: "The swag table, before the rush", author: "Photo: Ainali, CC BY 4.0", url: COMMONS("Swag_table_2025_NL_mini_hackathon.jpg"), tags: ["buildswag"] },
-  { image: "swag/dang-cap.webp", caption: "The Dang cap", author: "Build Week", tags: ["buildswag"] },
-  { image: "swag/laptop-stickers-2.webp", caption: "Stickers from every stack", author: "Photo: Prtksxna, CC BY-SA 4.0", url: COMMONS("Laptop_with_stickers.jpg"), tags: ["buildswag"] },
-];
 function renderGallery(el, items, slots, tag, max = 5) {
   // No real posts yet: show nothing rather than placeholder tiles (the CTA below the gallery stays).
   const head = el.previousElementSibling?.matches("h3.sec-title") ? el.previousElementSibling : null;
@@ -1073,7 +1046,6 @@ async function loadSocial() {
   let posts = [];
   try { posts = await (await fetch("social.json")).json(); } catch (e) {}
   const has = (p, t) => (p.tags || []).map(x => x.toLowerCase()).includes(t);
-  renderGallery($("#swagGallery"), [...posts.filter(p => has(p, "buildswag")), ...SWAG_PHOTOS], OPEN_SLOTS.swag, "#buildswag", 8);
   renderGallery($("#brunchGallery"), posts.filter(p => has(p, "brunchlife") || (has(p, "buildweek") && has(p, "brunch"))), OPEN_SLOTS.brunch, "#brunchlife");
 }
 
@@ -1190,7 +1162,7 @@ fetch("agent.json").then(r => r.ok ? r.json() : null).then(a => {
 // ── Page button: current page and section, with a menu of all sections ──
 (function () {
   const PAGES = [["front", "Front Page"], ["weather", "Weather"], ["todayBand", "Today"], ["tonightBand", "Tonight"], ["news", "Tech News"], ["opensource", "Open Source"], ["credits", "Free Credits"], ["accelerators", "Accelerators"],
-    ["personas", "Sign Up"], ["venues", "Where to Work"], ["listings", "Next 10 Days"], ["style", "Style"], ["demos", "Demo Days"], ["society", "Society"], ["brunch", "Brunch"], ["artifacts", "#buildweek"]]
+    ["personas", "Sign Up"], ["venues", "Where to Work"], ["listings", "Next 10 Days"], ["demos", "Demo Days"], ["society", "Society"], ["brunch", "Brunch"], ["artifacts", "#buildweek"]]
     .filter(([id]) => document.getElementById(id)).map(([id, name], i) => ({ id, name, n: "A" + (i + 1), el: document.getElementById(id) }));
   const box = $("#pager"), btn = box.querySelector("button"), menu = $("#pagerMenu");
   menu.innerHTML = PAGES.map(p => `<li><a href="#${p.id}" data-id="${p.id}"><span class="n">${p.n}</span>${esc(p.name)}</a></li>`).join("")
