@@ -768,16 +768,15 @@ function render() {
   const founder = [...up].filter(e => e.k !== "hack" && !broke.includes(e)).sort((a, b) => (b.score || 0) - (a.score || 0) || a.date.localeCompare(b.date)).slice(0, 8);
   $("#founderList").innerHTML = founder.map(miniHtml).join("");
 
-  // Venues
-  $("#venueGrid").innerHTML = VENUES.map(v => `<article class="venue">
+  // Venues: only the ones with something on the calendar
+  $("#venueGrid").innerHTML = VENUES.map(v => ({ v, evs: up.filter(e => v.match.test([e.venue, e.address, e.name, e.source, ...(e.hosts || [])].join(" "))) }))
+    .filter(x => x.evs.length).map(({ v, evs }) => `<article class="venue">
     <div class="kicker">${esc(v.where)}</div>
     ${v.url ? `<a href="${esc(v.url)}" target="_blank" rel="noopener"><h3 class="hl">${esc(v.name)} ↗</h3></a>` : `<h3 class="hl">${esc(v.name)}</h3>`}
     <p class="dek">${esc(v.note)}</p>
     <div class="tags">${v.tags.map(t => `<span>${esc(t)}</span>`).join("")}</div>
-    ${(() => { const evs = up.filter(e => v.match.test([e.venue, e.address, e.name, e.source, ...(e.hosts || [])].join(" "))); return evs.length
-      ? `<ul class="mini">${evs.slice(0, 3).map(miniHtml).join("")}</ul><div class="byline">${evs.length} upcoming event${evs.length > 1 ? "s" : ""} here</div>`
-      : `<div class="byline">No events on the calendar here yet</div>`; })()}
-  </article>`).join("");
+    <ul class="mini">${evs.slice(0, 3).map(miniHtml).join("")}</ul><div class="byline">${evs.length} upcoming event${evs.length > 1 ? "s" : ""} here</div>
+  </article>`).join("") || `<p class="empty">No events at these spaces on the calendar yet.</p>`;
 
 
   // Brunch: food events and cafés
