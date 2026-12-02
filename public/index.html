@@ -307,7 +307,6 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
 .batch { display: inline-block; font-family: var(--sans); font-size: 10px; font-weight: 800; letter-spacing: .06em; background: #f26522; color: #fff; padding: 2px 5px; border-radius: 2px; margin-left: 6px; vertical-align: 2px; }
 .wire .story .hl { font-size: 17px; }
 
-/* Gallery: #brunchlife */
 .accel { border-top: 2px solid var(--ink); text-align: left; }
 .accel .prog { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .7fr) minmax(0, 2.4fr) 132px; gap: 18px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--hair); }
 .accel .prog h3 { font-family: var(--head); font-size: 21px; line-height: 1.15; margin: 0; }
@@ -342,11 +341,6 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
 .gallery .tile .cap { font-family: var(--head); font-weight: 700; font-size: 18px; line-height: 1.15; }
 .gallery .tile:first-child .cap { font-size: 26px; }
 .gallery .tile .by { font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; opacity: .85; margin-top: 4px; }
-.g-brunch .tile:nth-child(6n+1) { background: linear-gradient(135deg, #f4a259, #e76f51); }
-.g-brunch .tile:nth-child(6n+2) { background: linear-gradient(135deg, #f6d365, #fda085); }
-.g-brunch .tile:nth-child(6n+3) { background: linear-gradient(135deg, #84a98c, #354f52); }
-.g-brunch .tile:nth-child(6n+4) { background: linear-gradient(135deg, #e9c46a, #a26769); }
-.g-brunch .tile:nth-child(6n+5) { background: linear-gradient(135deg, #cdb4db, #6d597a); }
 .tag-cta { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 14px; font-family: var(--sans); font-size: 13px; color: var(--ink-2); }
 .tag-cta b { font-family: var(--head); font-size: 18px; color: var(--ink); }
 
@@ -450,7 +444,6 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
     <a href="#news">Tech News</a>
     <a href="#opensource">Open Source</a>
     <a href="#listings">Next 10 Days</a>
-    <a href="#brunch">Brunch</a>
     <a href="#artifacts">#buildweek</a>
     <a href="map.html">The Map</a>
   </nav>
@@ -491,7 +484,7 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
       </section>
 
       <section id="brunchCol">
-        <h2 class="sec-title">Brunch <a href="#brunch">Cafés →</a></h2>
+        <h2 class="sec-title">Brunch</h2>
         <div id="brunchList"></div>
         <aside class="ad" id="sponsor">
           <div class="tag">Advertisement</div>
@@ -650,16 +643,6 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
       <div class="flyer-grid" id="socialList"></div>
     </section>
 
-    <section class="band" id="brunch">
-      <div class="kicker">Food · #brunchlife</div>
-      <h2 class="banner">Brunch Is a Business Meeting</h2>
-      <p class="lede">Weekend tables, hackathon breakfasts, and the coffee that fueled the demo. The cafés builders work from and host in, picked from <a href="https://www.computecafe.com/san-francisco/" target="_blank" rel="noopener" style="text-decoration:underline">ComputeCafe</a>, with the week's food events up on the front&nbsp;page.</p>
-      <div class="venues cafes" id="cafeGrid"></div>
-      <h3 class="sec-title" style="margin-top:28px">#brunchlife</h3>
-      <div class="gallery g-brunch" id="brunchGallery"></div>
-      <div class="tag-cta"><span>Post with <b>#brunchlife</b> and <b>#buildweek</b> to get your table in the paper.</span><a class="btn" href="#artifacts">Submit a brunch</a></div>
-    </section>
-
     <section class="band rv" id="artifacts">
       <div class="kicker">Letters · #buildweek</div>
       <h2 class="banner">Shipped Something? Show the City.</h2>
@@ -802,15 +785,6 @@ function render() {
   const pin = e => PINNED_FOOD.includes(e.link) ? 0 : 1;
   const food = up.filter(e => FOOD.test([e.name, e.venue].join(" ")) || atCafe(e) || PINNED_FOOD.includes(e.link)).sort((a, b) => pin(a) - pin(b)).slice(0, 3);
   $("#brunchList").innerHTML = food.length ? food.map(storyHtml).join("") : `<p class="empty">No food events on the calendar yet.</p>`;
-  $("#cafeGrid").innerHTML = CAFES.map(c => { const evs = up.filter(e => c.match.test([e.venue, e.address, e.name, ...(e.hosts || [])].join(" "))); return `<article class="venue">
-    <div class="kicker">${esc(c.where)}</div>
-    <a href="${esc(c.url)}" target="_blank" rel="noopener"><h3 class="hl">${esc(c.name)} ↗</h3></a>
-    <div class="addr">${esc(c.addr)}</div>
-    ${c.img ? `<img class="ph" src="${esc(c.img)}" alt="${esc(c.name)}" loading="lazy" onerror="this.remove()">` : ""}
-    <p class="dek">${esc(c.note)}</p>
-    <div class="tags">${c.tags.map(t => `<span>${esc(t)}</span>`).join("")}</div>
-    ${evs.length ? `<ul class="mini">${evs.slice(0, 2).map(miniHtml).join("")}</ul>` : ""}
-  </article>`; }).join("");
 
   // Credits chips: most frequent named hosts/companies
   const counts = {};
@@ -1009,9 +983,7 @@ async function loadNews() {
     </article>`).join("") || `<div class="meta" style="padding-top:10px">HackerNoon stories load on the live site.</div>`;
 }
 
-// ── #brunchlife gallery (public/social.json, filled by a scraper) ──
 // Cafés for builders, picked from ComputeCafe's SF venue guide (computecafe.com/san-francisco).
-const CC = "https://www.computecafe.com";
 const CAFES = [
   { name: "SOHN", where: "Dogpatch", addr: "2535 3rd St", url: "https://www.sohnsf.com/privateevents", match: /\bsohn\b|2535 3rd/i, tags: ["Late-night cowork", "Up to 160"], note: "Deuki Hong's Korean-American café, made for late-night coworking and full buyouts. Where Cafe Compute and Cursor Cafe nights pour coffee till late." },
   { name: "Corgi Cafe", where: "FiDi", addr: "9 Claude Ln", url: "https://www.corgicafe.com/host", match: /corgi caf|claude ln/i, tags: ["Open 24/7", "Free to host"], note: "SF's first 24/7 café, built for founders. No venue fee: guests buy coffee, or you set a food budget." },
@@ -1024,30 +996,6 @@ const CAFES = [
 ];
 const PINNED_FOOD = ["https://luma.com/rryq4yo7"];  // shown first in the front-page Brunch column
 const FOOD = /brunch|breakfast|coffee|caf[eé]|bagel|pancake|matcha|espresso|dinner|lunch|supper|pizza|taco|dumpling|bbq|picnic|friendsgiving|potluck|cafe compute|cursor cafe/i;
-const OPEN_SLOTS = {
-  brunch: [["🥞", "The Saturday table before the hackathon"], ["☕", "The coffee that shipped the demo"], ["🥑", "Avocado toast with a pitch deck"], ["🍳", "Hackathon breakfast spreads"], ["🥐", "Croissants at the co-working space"]],
-};
-function renderGallery(el, items, slots, tag, max = 5) {
-  // No real posts yet: show nothing rather than placeholder tiles (the CTA below the gallery stays).
-  const head = el.previousElementSibling?.matches("h3.sec-title") ? el.previousElementSibling : null;
-  el.hidden = !items.length; if (head) head.hidden = !items.length;
-  if (!items.length) { el.innerHTML = ""; return; }
-  slots = [];
-  const tiles = items.slice(0, max).map(p => `<a class="tile" href="${esc(p.url || p.image)}" target="_blank" rel="noopener">
-      ${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.caption || tag)}" loading="lazy">` : ""}
-      <span class="cap">${esc(p.caption || "")}</span><span class="by">${esc(p.author || "")} · ${esc(tag)}</span></a>`);
-  for (const [emo, cap] of slots.slice(tiles.length)) {
-    tiles.push(`<a class="tile" href="#artifacts"><span class="emoji" aria-hidden="true">${emo}</span>
-      <span class="cap">${esc(cap)}</span><span class="by">Open slot · post with ${esc(tag)}</span></a>`);
-  }
-  el.innerHTML = tiles.slice(0, max).join("");
-}
-async function loadSocial() {
-  let posts = [];
-  try { posts = await (await fetch("social.json")).json(); } catch (e) {}
-  const has = (p, t) => (p.tags || []).map(x => x.toLowerCase()).includes(t);
-  renderGallery($("#brunchGallery"), posts.filter(p => has(p, "brunchlife") || (has(p, "buildweek") && has(p, "brunch"))), OPEN_SLOTS.brunch, "#brunchlife");
-}
 
 // ── Theme: light / dark / system ──
 function applyTheme(mode) {
@@ -1083,7 +1031,6 @@ fetch("events.json").then(r => r.json()).then(rows => {
   renderToday();
 }).catch(() => { $("#leadDek").textContent = "Events are loading slowly. Refresh in a moment."; })
   .finally(loadWeather);
-loadSocial();
 loadNews();
 loadTickers();
 // Accelerators and residencies taking applications now (terms as each program states them, Nov 2026).
@@ -1162,7 +1109,7 @@ fetch("agent.json").then(r => r.ok ? r.json() : null).then(a => {
 // ── Page button: current page and section, with a menu of all sections ──
 (function () {
   const PAGES = [["front", "Front Page"], ["weather", "Weather"], ["todayBand", "Today"], ["tonightBand", "Tonight"], ["news", "Tech News"], ["opensource", "Open Source"], ["credits", "Free Credits"], ["accelerators", "Accelerators"],
-    ["personas", "Sign Up"], ["venues", "Where to Work"], ["listings", "Next 10 Days"], ["demos", "Demo Days"], ["society", "Society"], ["brunch", "Brunch"], ["artifacts", "#buildweek"]]
+    ["personas", "Sign Up"], ["venues", "Where to Work"], ["listings", "Next 10 Days"], ["demos", "Demo Days"], ["society", "Society"], ["artifacts", "#buildweek"]]
     .filter(([id]) => document.getElementById(id)).map(([id, name], i) => ({ id, name, n: "A" + (i + 1), el: document.getElementById(id) }));
   const box = $("#pager"), btn = box.querySelector("button"), menu = $("#pagerMenu");
   menu.innerHTML = PAGES.map(p => `<li><a href="#${p.id}" data-id="${p.id}"><span class="n">${p.n}</span>${esc(p.name)}</a></li>`).join("")
