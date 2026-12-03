@@ -1,49 +1,57 @@
 {
- "ran_at": "2026-12-02T04:40-08:00",
- "events": 128,
+ "ran_at": "2026-12-03T04:41-08:00",
+ "events": 129,
  "added": [
   {
-   "name": "Anthropic x Sim Hackathon",
-   "date": "2026-12-09",
-   "link": "https://luma.com/wkbxlawk",
-   "source": "Personal"
+   "name": "Anthropic x Microsoft x Durable Intelligence: Swarm Engineering Hackathon",
+   "date": "2026-12-12",
+   "link": "https://luma.com/FrontierSwarms",
+   "source": "Durable Intelligence"
   },
   {
-   "name": "Hedge West SF December 2026 Meetup",
-   "date": "2026-12-08",
-   "link": "https://meetup.com/hedge-west-sf-quant-data-and-ai/events/316558391",
-   "source": "Hedge West SF - Quant, Data, and AI"
+   "name": "Startup & Business Networking in San Francisco",
+   "date": "2026-12-23",
+   "link": "https://eventbrite.com/e/startup-business-networking-in-san-francisco-tickets-2004494256280",
+   "source": "Startup Ascent"
+  },
+  {
+   "name": "Startup Pitch Events in San Francisco: 5 Founders on Stage",
+   "date": "2026-12-23",
+   "link": "https://eventbrite.com/e/startup-pitch-events-in-san-francisco-5-founders-on-stage-tickets-2004494253271",
+   "source": "Ascent Valley"
   }
  ],
- "dropped": 3,
+ "dropped": 10,
  "posts_added": 0,
  "log": [
-  "Build Week agent, Wed Dec 2 2026 4:40 AM PT",
-  "fetch_events.py:    26 Bay Area events for 'Tech parties, mixers and happy hours in San Francisco in the next two weeks'",
+  "Build Week agent, Thu Dec 3 2026 4:41 AM PT",
+  "fetch_events.py:    39 Bay Area events for 'Tech parties, mixers and happy hours in San Francisco in the next two weeks'",
   "  fetch_events.py failed: /agent-city-sf/scripts/fetch_events.py\", line 70, in <lambda>\n    rows = sorted((e for e in events.values() if web_link(e[\"link\"])), key=lambda e: (e[\"date\"], e[\"time\"] or \"\"))\n                                                                                                 ~^^^^^^^^\nKeyError: 'time'",
-  "fetch_calendars.py: 129 events -> /home/tenki/actions-runner/_work/agent-city-sf/agent-city-sf/public/events.json",
-  "tavily 'AI hackathon San Francisco December 2026': 15 results, 2 event links",
-  "tavily 'hackathon Bay Area this weekend December 2026': 15 results, 2 event links",
-  "tavily 'demo day San Francisco December 2026 startups': 15 results, 2 event links",
+  "fetch_calendars.py: 136 events -> /home/tenki/actions-runner/_work/agent-city-sf/agent-city-sf/public/events.json",
+  "tavily 'AI hackathon San Francisco December 2026': 15 results, 3 event links",
+  "tavily 'hackathon Bay Area this weekend December 2026': 15 results, 3 event links",
+  "tavily 'demo day San Francisco December 2026 startups': 15 results, 8 event links",
   "tavily 'pitch night San Francisco December 2026': 15 results, 3 event links",
   "tavily 'AI meetup San Francisco this week December 2026': 15 results, 6 event links",
-  "tavily 'builder events SoMa San Francisco December 2026 luma': 15 results, 8 event links",
-  "tavily 'agents hackathon Palo Alto OR Berkeley OR Oakland December 2026': 15 results, 1 event links",
+  "tavily 'builder events SoMa San Francisco December 2026 luma': 15 results, 10 event links",
+  "tavily 'agents hackathon Palo Alto OR Berkeley OR Oakland December 2026': 15 results, 2 event links",
   "tavily '#buildweek San Francisco': 15 results, 0 event links",
-  "tavily 'Cafe Compute San Francisco luma': 15 results, 5 event links",
-  "tavily 'Cursor Cafe San Francisco': 14 results, 0 event links",
-  "tavily 'founder brunch OR builders breakfast San Francisco December 2026': 15 results, 4 event links",
-  "tavily 'tech happy hour OR mixer San Francisco December 2026 luma': 15 results, 6 event links",
+  "tavily 'Cafe Compute San Francisco luma': 15 results, 3 event links",
+  "tavily 'Cursor Cafe San Francisco': 15 results, 0 event links",
+  "tavily 'founder brunch OR builders breakfast San Francisco December 2026': 15 results, 1 event links",
+  "tavily 'tech happy hour OR mixer San Francisco December 2026 luma': 15 results, 2 event links",
   "tavily 'startup holiday party OR afterparty San Francisco December 2026': 15 results, 8 event links",
   "aisa '#buildweek': 20 posts, 0 event links",
-  "aisa '#buildswag': 1 posts, 0 event links",
+  "aisa '#buildswag': 0 posts, 0 event links",
   "aisa '#brunchlife (hackathon OR builders OR founders)': 1 posts, 0 event links",
   "aisa '(hackathon OR \"demo day\" OR \"pitch night\") (\"San Francisco\" OR SF) (url:lu.ma OR url:luma.com) -filter:replies': 20 posts, 44 event links",
   "aisa '(\"AI meetup\" OR \"builders dinner\" OR hackathon) \"Bay Area\" (url:lu.ma OR url:luma.com OR url:partiful.com) -filter:replies': 20 posts, 22 event links",
-  "113 event links found, 106 not on the site yet",
-  "  78 Luma links -> 58 Bay Area events; 28 other pages -> 10 events; 57 outside the next 30 days, 9 already listed under another link",
-  "  + 2026-12-09 Anthropic x Sim Hackathon (https://luma.com/wkbxlawk)",
-  "  + 2026-12-08 Hedge West SF December 2026 Meetup (https://meetup.com/hedge-west-sf-quant-data-and-ai/events/316558391)",
-  "2 events added, 3 past events dropped, 128 on the site; 0 new posts, 0 in social.json"
+  "115 event links found, 103 not on the site yet",
+  "  69 Luma links -> 55 Bay Area events; 34 other pages -> 12 events; 54 outside the next 30 days, 10 already listed under another link",
+  "  + 2026-12-12 Anthropic x Microsoft x Durable Intelligence: Swarm Engineering Hackat (https://luma.com/FrontierSwarms)",
+  "  + 2026-12-23 Startup & Business Networking in San Francisco (https://eventbrite.com/e/startup-business-networking-in-san-francisco-tickets-2004494256280)",
+  "  + 2026-12-23 Startup Pitch Events in San Francisco: 5 Founders on Stage (https://eventbrite.com/e/startup-pitch-events-in-san-francisco-5-founders-on-stage-tickets-2004494253271)",
+  "3 events added, 10 past events dropped, 129 on the site; 0 new posts, 0 in social.json",
+  "topics: tagged 51 of 51 events that had none"
  ]
 }

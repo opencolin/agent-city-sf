@@ -1,253 +1,5 @@
 [
  {
-  "name": "Local AI Drinks with Ivan Fioravanti",
-  "date": "2026-12-01",
-  "time": "5:00 PM",
-  "location": "San Francisco, CA",
-  "hosts": [
-   "Ronald Mannak",
-   "Ray Fernando",
-   "Ivan Fioravanti"
-  ],
-  "link": "https://luma.com/l8auetn4",
-  "source": "Bond AI SF",
-  "score": 0,
-  "kind": "social",
-  "neighborhood": "SoMa",
-  "city": "San Francisco",
-  "lat": 37.79011320843423,
-  "lng": -122.39977149604951,
-  "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-26.png",
-  "topics": [
-   "AI"
-  ]
- },
- {
-  "name": "Agentics Foundation Meetup - San Francisco",
-  "date": "2026-12-01",
-  "time": "5:30 PM",
-  "location": "San Francisco, CA",
-  "hosts": [],
-  "link": "https://www.meetup.com/san-francisco-agentics-foundation-meetups/events/317300969/",
-  "source": "aicollective.com",
-  "score": 0,
-  "kind": "talk",
-  "city": "San Francisco",
-  "venue": "199 Museum Way",
-  "lat": 37.764133,
-  "lng": -122.43835,
-  "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/c/a/b/9/600_536991897.jpeg",
-  "topics": [
-   "AI"
-  ]
- },
- {
-  "name": "Learning Layer Paper Reading Club - Week 42 - World Models and Latent Memory",
-  "date": "2026-12-01",
-  "time": "5:30 PM",
-  "location": "San Francisco, CA",
-  "hosts": [
-   "Thomas",
-   "Devinder Sodhi (LLL)",
-   "Mat Allen",
-   "Amitabh Das"
-  ],
-  "link": "https://luma.com/edmv1qq3",
-  "source": "Bond AI SF",
-  "score": 0,
-  "kind": "talk",
-  "venue": "Homebrew Club",
-  "address": "Homebrew Club, 111 Maiden Ln #540, San Francisco, CA 94108, USA",
-  "short_address": "111 Maiden Ln #540, San Francisco",
-  "neighborhood": "Union Square",
-  "city": "San Francisco",
-  "place_id": "ChIJZ3q4aax_j4ARCs4ZhSqr5R4",
-  "lat": 37.788126399999996,
-  "lng": -122.40537769999999,
-  "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/api-uploads/yt/7bf46cb0-7d24-4032-acbc-9ee3d423c390.png",
-  "topics": [
-   "AI"
-  ]
- },
- {
-  "name": "How to train LLMs to beat frontier models",
-  "date": "2026-12-01",
-  "time": "6:00 PM",
-  "location": "San Francisco, CA",
-  "hosts": [
-   "Wahaj Ahmed",
-   "AWS Builder Loft",
-   "Sahar Mor (Bond AI)"
-  ],
-  "link": "https://luma.com/skwlv4im",
-  "source": "Bond AI SF",
-  "score": 0,
-  "kind": "talk",
-  "venue": "AWS Builder Loft",
-  "address": "AWS Builder Loft, First Market Tower, 525 Market St Entrance, San Francisco, CA 94105, USA",
-  "short_address": "First Market Tower, 525 Market St Entrance, San Francisco",
-  "neighborhood": "Financial District",
-  "city": "San Francisco",
-  "place_id": "ChIJYU1rSACBhYAR8gX_suu-tiA",
-  "lat": 37.7904122,
-  "lng": -122.39934480000001,
-  "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/gf/a792af97-a6b9-4f26-8957-04047ec2e7a4.png",
-  "topics": [
-   "AI",
-   "Engineering"
-  ]
- },
- {
-  "name": "Open Mic: Demo Night with Deepgram",
-  "date": "2026-12-01",
-  "time": "6:00 PM",
-  "location": "San Francisco, CA",
-  "hosts": [
-   "dana",
-   "Sahar Mor (Bond AI)",
-   "Deepgram Events"
-  ],
-  "link": "https://luma.com/rknv0ow1",
-  "source": "Bond AI SF",
-  "score": 0,
-  "kind": "demo",
-  "venue": "505 Howard St",
-  "address": "505 Howard St, San Francisco, CA 94105, USA",
-  "short_address": "505 Howard St, San Francisco",
-  "neighborhood": "SoMa",
-  "city": "San Francisco",
-  "place_id": "ChIJKaK-s2OAhYARFRfYhG5JE3o",
-  "lat": 37.7882676,
-  "lng": -122.3961811,
-  "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/u5/d70ad87f-5b6f-420b-80a7-922db347c6b8.png",
-  "topics": [
-   "AI",
-   "Engineering"
-  ]
- },
- {
-  "name": "Voice AI Agent Workshop for Business Owners",
-  "date": "2026-12-01",
-  "time": "6:00 PM",
-  "location": "Novato, CA",
-  "hosts": [
-   "Martijn Lancee"
-  ],
-  "link": "https://luma.com/c36wli5a",
-  "source": "Bond AI SF",
-  "score": 0,
-  "kind": "talk",
-  "venue": "Kitsch + Sync",
-  "address": "Kitsch + Sync, 1757 Grant Ave, Novato, CA 94945, USA",
-  "short_address": "1757 Grant Ave, Novato",
-  "city": "Novato",
-  "place_id": "ChIJmzXOkkm7hYARZYWGEt5A6ZY",
-  "lat": 38.108254099999996,
-  "lng": -122.5801354,
-  "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/uf/543935ef-5166-4266-ae09-cdaef82cb9b1.png",
-  "topics": [
-   "AI",
-   "B2B"
-  ]
- },
- {
-  "name": "Out of Distribution: A Humanoids Summit Side Event",
-  "date": "2026-12-01",
-  "time": "6:00 PM",
-  "location": "San Carlos, CA",
-  "hosts": [
-   "Invent Data",
-   "Alan Curtis",
-   "Megan Eldridge",
-   "Luke Grapentine"
-  ],
-  "link": "https://luma.com/hvxpljbw",
-  "source": "Bond AI SF",
-  "score": 0,
-  "kind": "talk",
-  "city": "San Carlos",
-  "lat": 37.5059586508616,
-  "lng": -122.26066841092229,
-  "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/fc/609764bc-d499-4277-9d03-749974573ff0.png",
-  "topics": [
-   "Hardware",
-   "AI"
-  ]
- },
- {
-  "name": "OpenOakland - Civic Tech for the Community December Meeting!",
-  "date": "2026-12-01",
-  "time": "6:30 PM",
-  "location": "Oakland, CA",
-  "hosts": [],
-  "link": "https://www.meetup.com/openoakland/events/317377564/",
-  "source": "aicollective.com",
-  "score": 0,
-  "kind": "talk",
-  "city": "Oakland",
-  "venue": "City Hall, Hearing Room 3",
-  "lat": 37.80532,
-  "lng": -122.272545,
-  "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/6/1/9/b/600_525984987.jpeg",
-  "topics": [
-   "Other"
-  ]
- },
- {
-  "name": "San Francisco HealthTech Connect: Networking for Startups, Investors, Innovators",
-  "date": "2026-12-01",
-  "time": "7:00 PM",
-  "location": "San Francisco, CA",
-  "hosts": [],
-  "link": "https://www.meetup.com/sanfrancisco-startup-pitch-and-networking/events/317300022/",
-  "source": "aicollective.com",
-  "score": 0,
-  "kind": "talk",
-  "city": "San Francisco",
-  "venue": "Hawthorn SF Nightclub and Lounge",
-  "lat": 37.78799,
-  "lng": -122.4043,
-  "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/c/8/9/5/600_536991349.jpeg",
-  "topics": [
-   "Healthcare / Healthtech",
-   "Fundraising / Investing"
-  ]
- },
- {
-  "name": "Hardware Hack Night & Fixit Clinic",
-  "date": "2026-12-01",
-  "time": "7:30 PM",
-  "location": "Oakland, CA",
-  "hosts": [],
-  "link": "https://luma.com/xchlkve3",
-  "source": "HackList SF",
-  "score": 0,
-  "kind": "hackathon",
-  "venue": "sudoroom",
-  "address": "sudoroom, 549 48th St, Oakland, CA 94609, USA",
-  "short_address": "549 48th St, Oakland",
-  "neighborhood": "Temescal",
-  "city": "Oakland",
-  "place_id": "ChIJNazAD62Aj4ARs1yRjm9-RKg",
-  "lat": 37.8350548,
-  "lng": -122.2642563,
-  "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/aw/2e444af2-fb79-488b-8825-4d8be94b658f.jpg",
-  "topics": [
-   "Hardware",
-   "Engineering"
-  ]
- },
- {
   "name": "Tech Founders & Investors: Pitch & Connect I San Francisco",
   "date": "2026-12-02",
   "location": "San Francisco, CA",
@@ -799,9 +551,10 @@
   "source": "Bond AI SF",
   "score": 0,
   "kind": "talk",
+  "neighborhood": "SoMa",
   "city": "San Francisco",
-  "lat": 37.773955063619745,
-  "lng": -122.41814785621658,
+  "lat": 37.791164365562636,
+  "lng": -122.39201525722078,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/uploads/14/aec18bb6-eaf0-46f2-8290-006912a904e5.png",
   "topics": [
@@ -1038,18 +791,23 @@
   "date": "2026-12-03",
   "time": "7:00 PM",
   "location": "San Francisco, CA",
-  "hosts": [],
+  "hosts": [
+   "Andrea Pinto",
+   "Meg Hildreth",
+   "Sahar Mor (Bond AI)"
+  ],
   "link": "https://luma.com/or7e3ihp",
   "source": "Bond AI SF",
   "score": 50,
   "kind": "social",
-  "neighborhood": "Union Square",
+  "neighborhood": "Mission District",
   "city": "San Francisco",
-  "lat": 37.788902124436106,
-  "lng": -122.40601781532138,
+  "lat": 37.76054172343163,
+  "lng": -122.41216944387092,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/uploads/ys/3100f65e-95a4-4b61-8656-beae8d2c830b.gif",
   "topics": [
+   "Fundraising / Investing",
    "Other"
   ]
  },
@@ -1099,11 +857,12 @@
   "image": "https://images.lumacdn.com/gallery-images/iz/715dd128-cc88-40e7-bf7d-6fb8f7242007",
   "topics": [
    "AI",
-   "B2B"
+   "B2B",
+   "Engineering"
   ]
  },
  {
-  "name": "Good Evals for Naughty Agents w/ Ratel, AWS, Xulux (YC) and Freestyle Cloud (YC)",
+  "name": "Good Evals for Naughty Agents w/ Ratel, AWS, Apify, Xulux (YC) and Freestyle Cloud (YC)",
   "date": "2026-12-04",
   "time": "11:30 AM",
   "location": "San Francisco, CA",
@@ -1126,7 +885,7 @@
   "lat": 37.7904122,
   "lng": -122.39934480000001,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/no/85b11513-9949-4452-a31b-ae81f127d94c.png",
+  "image": "https://images.lumacdn.com/uploads/st/284d07d9-9226-4c0c-a003-c73c1e45e810.png",
   "topics": [
    "AI",
    "Engineering"
@@ -1184,7 +943,8 @@
   "hosts": [
    "Adam Svec",
    "Sahar Mor (Bond AI)",
-   "Annie Liao"
+   "Annie Liao",
+   "Michael Gritzbach"
   ],
   "link": "https://luma.com/p2cjmz2s",
   "source": "Bond AI SF",
@@ -1201,7 +961,8 @@
   "venue_visibility": "public",
   "image": "https://images.lumacdn.com/uploads/oh/e3c5bac8-1651-4613-a3d9-6c2315293185.png",
   "topics": [
-   "Engineering"
+   "Engineering",
+   "AI"
   ]
  },
  {
@@ -1328,7 +1089,8 @@
   "venue_visibility": "public",
   "image": "https://images.lumacdn.com/uploads/b3/b0cb29f9-f1dc-480d-809e-4a9812bd607e.png",
   "topics": [
-   "Engineering"
+   "Engineering",
+   "Other"
   ]
  },
  {
@@ -1442,6 +1204,7 @@
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png",
   "topics": [
+   "Fundraising / Investing",
    "Other"
   ]
  },
@@ -1528,7 +1291,7 @@
    "Jake Kang"
   ],
   "link": "https://luma.com/spc-post-training-harvey",
-  "source": "South Park Commons",
+  "source": "Bond AI SF",
   "score": 0,
   "kind": "talk",
   "neighborhood": "South Beach",
@@ -1613,10 +1376,39 @@
   "lat": 37.7816889,
   "lng": -122.3908867,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/rx/c268c695-de78-4789-ab16-2a8919e13a22.png",
+  "image": "https://images.lumacdn.com/uploads/46/9af334fb-e216-437f-b741-ce0a5f776462.png",
   "topics": [
    "AI",
    "Engineering"
+  ]
+ },
+ {
+  "name": "Beyond Words: Building Voice AI People Can Trust",
+  "date": "2026-12-08",
+  "time": "5:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Maya",
+   "Nir Naamani",
+   "Caitlin Stuewe",
+   "Sahar Mor (Bond AI)"
+  ],
+  "link": "https://luma.com/0haja86q",
+  "source": "Bond AI SF",
+  "score": 0,
+  "kind": "talk",
+  "venue": "Tesla San Francisco - Van Ness",
+  "address": "Tesla San Francisco - Van Ness, 999 Van Ness Ave, San Francisco, CA 94109, USA",
+  "short_address": "999 Van Ness Ave, San Francisco",
+  "neighborhood": "Cathedral Hill",
+  "city": "San Francisco",
+  "place_id": "ChIJpe4oXpaAhYARewOnYh7b2Wc",
+  "lat": 37.784563899999995,
+  "lng": -122.42145660000001,
+  "venue_visibility": "public",
+  "image": "https://images.lumacdn.com/api-uploads/0n/919feed9-b03b-4d3c-ab20-e81ce0055d6a.png",
+  "topics": [
+   "AI"
   ]
  },
  {
@@ -1655,7 +1447,8 @@
   "time": "5:30 PM",
   "location": "San Francisco, CA",
   "hosts": [
-   "Daytona"
+   "Daytona",
+   "Chris DN"
   ],
   "link": "https://luma.com/ai-builders-sf-dec",
   "source": "Bond AI SF",
@@ -1669,7 +1462,8 @@
   "image": "https://images.lumacdn.com/uploads/py/e7cdd722-9e90-463c-8391-d4e3a3effbc2.png",
   "topics": [
    "AI",
-   "Infrastructure"
+   "Infrastructure",
+   "Engineering"
   ]
  },
  {
@@ -1695,7 +1489,8 @@
   "venue_visibility": "public",
   "image": "https://images.lumacdn.com/uploads/k1/85bbba26-6d62-45fd-8714-43781d96cbc9.png",
   "topics": [
-   "AI"
+   "AI",
+   "Infrastructure"
   ]
  },
  {
@@ -1751,15 +1546,17 @@
   "image": "https://images.lumacdn.com/uploads/hk/50bad26d-8f71-4c83-9a41-c4241ee94255.jpg",
   "topics": [
    "AI",
-   "Infrastructure"
+   "Engineering"
   ]
  },
  {
-  "name": "LangChain Presents: Engineering Persistent Agents at the Exploratorium",
+  "name": "LangChain Presents: Engineering Persistent Agents",
   "date": "2026-12-08",
   "time": "6:00 PM",
   "location": "San Francisco, CA",
-  "hosts": [],
+  "hosts": [
+   "Candy Moreno-Garcia"
+  ],
   "link": "https://luma.com/213ppkvj",
   "source": "Bond AI SF",
   "score": 0,
@@ -1791,13 +1588,14 @@
   "source": "Bond AI SF",
   "score": 0,
   "kind": "talk",
-  "venue": "Los Altos",
-  "address": "Los Altos, CA, USA",
-  "short_address": "Los Altos",
+  "venue": "199 1st St suite 200",
+  "address": "199 1st St suite 200, Los Altos, CA 94022, USA",
+  "short_address": "THE LOS ALTOS BUILDING, 199 1st St suite 200, Los Altos",
+  "neighborhood": "North Los Altos",
   "city": "Los Altos",
-  "place_id": "ChIJz0bVI-Gwj4AR_KZl1l0YBWU",
-  "lat": 37.3813639,
-  "lng": -122.11425779999999,
+  "place_id": "Ei4xOTkgMXN0IFN0IHN1aXRlIDIwMCwgTG9zIEFsdG9zLCBDQSA5NDAyMiwgVVNBIiUaIwoWChQKEgmDsg3Q8bCPgBFz9g-toVdhVhIJc3VpdGUgMjAw",
+  "lat": 37.37896190000001,
+  "lng": -122.1185185,
   "venue_visibility": "public",
   "image": "https://images.lumacdn.com/uploads/10/f9ebeb05-1915-4ec1-befb-90e63ffcdcf1.png",
   "topics": [
@@ -1850,6 +1648,47 @@
    "Fintech",
    "AI"
   ]
+ },
+ {
+  "name": "Artificial Analysis: Speech Symposium",
+  "date": "2026-12-08",
+  "time": "6:00 PM",
+  "location": "Bay Area",
+  "hosts": [
+   "Dina Hormuzdi",
+   "Sherrie Cao",
+   "Johnny Zhou",
+   "George Cameron"
+  ],
+  "link": "https://luma.com/artifi-tn62",
+  "source": "Bond AI SF",
+  "score": 0,
+  "kind": "talk",
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/t3/3c5c984e-8003-412c-b3e5-e560add1c248.png",
+  "topics": [
+   "AI"
+  ]
+ },
+ {
+  "name": "AI Tinkerers in Cybersecurity: Inaugural SF Meetup (Hosted by Casco)",
+  "date": "2026-12-08",
+  "time": "6:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [],
+  "link": "https://sf.aitinkerers.org/p/ai-tinkerers-in-cybersecurity-inaugural-sf-meetup-hosted-by-casco",
+  "source": "aicollective.com",
+  "score": 0,
+  "kind": "social",
+  "city": "San Francisco",
+  "lat": 37.77493,
+  "lng": -122.41942,
+  "venue_visibility": "guests-only",
+  "topics": [
+   "AI",
+   "Cybersecurity"
+  ],
+  "image": "https://images.aitinkerers.org/cdn-cgi/image/format=jpeg/blog_images/ai-tinkerers-speaker-banner-companies-sponsor-xcYR.png"
  },
  {
   "name": "OpenOakland - Civic Tech for the Community December Meeting",
@@ -1937,6 +1776,30 @@
   ]
  },
  {
+  "name": "Women Who Build Brunch & Fireside Chat: Plain x Vercel",
+  "date": "2026-12-08",
+  "time": "9:30 AM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Plain",
+   "Vercel Events"
+  ],
+  "link": "https://luma.com/plainxvercelwomen",
+  "source": "Bond AI SF",
+  "score": 0,
+  "kind": "talk",
+  "neighborhood": "SoMa",
+  "city": "San Francisco",
+  "lat": 37.770893627993125,
+  "lng": -122.41602362938791,
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/kp/aa09d1c3-d7f2-46c3-a9b6-184545e3d810.png",
+  "topics": [
+   "Women-focused",
+   "Engineering"
+  ]
+ },
+ {
   "name": "Anthropic x Sim Hackathon",
   "date": "2026-12-09",
   "time": "4:00 PM",
@@ -2013,7 +1876,8 @@
   "location": "San Francisco, CA",
   "hosts": [
    "Bonneville Labs",
-   "Ash Kumra"
+   "Ash Kumra",
+   "AWS Builder Loft"
   ],
   "link": "https://luma.com/dec9thaixbiopitch",
   "source": "Bond AI SF",
@@ -2032,7 +1896,7 @@
   "topics": [
    "AI",
    "Healthcare / Healthtech",
-   "Fundraising / Investing"
+   "Deep Tech"
   ]
  },
  {
@@ -2126,6 +1990,30 @@
   "topics": [
    "AI",
    "Engineering"
+  ]
+ },
+ {
+  "name": "AI for Education Demo Night @ Antler",
+  "date": "2026-12-09",
+  "time": "6:30 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Michael Raspuzzi",
+   "Dylan Holland"
+  ],
+  "link": "https://luma.com/n69oqvs8",
+  "source": "Bond AI SF",
+  "score": 0,
+  "kind": "demo",
+  "neighborhood": "China Basin",
+  "city": "San Francisco",
+  "lat": 37.78166480081415,
+  "lng": -122.39163856781752,
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/93/87442f2e-6191-4e18-a5e4-15bc54e1cb1b.png",
+  "topics": [
+   "AI",
+   "B2C / Consumer"
   ]
  },
  {
@@ -2288,7 +2176,8 @@
   "venue_visibility": "public",
   "image": "https://images.lumacdn.com/uploads/9w/f8dbbec2-c08d-4afb-b287-a0ca876f4e28.png",
   "topics": [
-   "AI"
+   "AI",
+   "Engineering"
   ]
  },
  {
@@ -2311,6 +2200,30 @@
   "topics": [
    "AI",
    "Infrastructure"
+  ]
+ },
+ {
+  "name": "Surreal Dinner Series: Safety & Mechanistic Interpretability with Goodfire's CEO",
+  "date": "2026-12-10",
+  "time": "5:15 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Mercedes Bent, Cofounder Premise",
+   "Vanessa Larco - Co-founder at Premise"
+  ],
+  "link": "https://luma.com/surreal-try3",
+  "source": "Bond AI SF",
+  "score": 0,
+  "kind": "talk",
+  "neighborhood": "Central Waterfront",
+  "city": "San Francisco",
+  "lat": 37.75261028707613,
+  "lng": -122.39227057434006,
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/3n/5fcf6968-3b20-42e3-bb12-3e7211d2538d.jpg",
+  "topics": [
+   "AI",
+   "Deep Tech"
   ]
  },
  {
@@ -2394,7 +2307,8 @@
   "venue_visibility": "public",
   "image": "https://images.lumacdn.com/uploads/zy/06e8cf9d-688b-4c31-9e0a-13a405e82ace.png",
   "topics": [
-   "AI"
+   "AI",
+   "Other"
   ]
  },
  {
@@ -2470,8 +2384,7 @@
   "image": "https://images.lumacdn.com/api-uploads/ya/f3241b15-b6d2-40a3-a6cc-0362886a2d23.png",
   "topics": [
    "Women-focused",
-   "Fundraising / Investing",
-   "AI"
+   "Fundraising / Investing"
   ]
  },
  {
@@ -2572,6 +2485,51 @@
   ]
  },
  {
+  "name": "Built for ChatGPT Hackathon",
+  "date": "2026-12-10",
+  "time": "9:00 AM",
+  "location": "San Francisco, CA",
+  "hosts": [],
+  "link": "https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon",
+  "source": "aicollective.com",
+  "score": 0,
+  "kind": "hackathon",
+  "city": "San Francisco",
+  "lat": 37.77493,
+  "lng": -122.41942,
+  "venue_visibility": "guests-only",
+  "topics": [
+   "AI",
+   "Engineering"
+  ],
+  "image": "https://cerebralvalley.ai/api/e/og/openai-built-for-chatgpt-sf-hackathon?v=1796260182873"
+ },
+ {
+  "name": "Vision Boards & Bites for Founders",
+  "date": "2026-12-11",
+  "time": "11:30 AM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Donna Te",
+   "Tim He (Flex)",
+   "Sarina",
+   "Meridian by Pilot"
+  ],
+  "link": "https://luma.com/e99ztbdx",
+  "source": "Bond AI SF",
+  "score": 0,
+  "kind": "talk",
+  "neighborhood": "Financial District",
+  "city": "San Francisco",
+  "lat": 37.794745407293334,
+  "lng": -122.40189578745013,
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/xp/658d155b-3191-4443-8f97-004ca79c7fac.png",
+  "topics": [
+   "Other"
+  ]
+ },
+ {
   "name": "The Great Business Bake Off: an AI Agent Hackathon",
   "date": "2026-12-11",
   "time": "1:00 PM",
@@ -2619,7 +2577,8 @@
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/uploads/41/ba21eda2-e1ef-4c75-b7ea-a63276bc8895.png",
   "topics": [
-   "B2B"
+   "B2B",
+   "Other"
   ]
  },
  {
@@ -2679,18 +2638,18 @@
   "source": "Accelr8",
   "score": 0,
   "kind": "social",
-  "venue": "Frontier Tower 🧑‍🚀",
-  "address": "Frontier Tower 🧑‍🚀, 995 Market St, San Francisco, CA 94103, USA",
-  "short_address": "Hewes Building, 995 Market St, San Francisco",
-  "neighborhood": "Mid-Market",
+  "venue": "San Francisco",
+  "address": "San Francisco, CA, USA",
+  "short_address": "San Francisco",
   "city": "San Francisco",
-  "place_id": "ChIJFwoupK-BhYARMWbdafFyOtc",
-  "lat": 37.7822672,
-  "lng": -122.4099607,
+  "place_id": "ChIJIQBpAG2ahYAR_6128GcTUEo",
+  "lat": 37.7749295,
+  "lng": -122.41941550000001,
   "venue_visibility": "public",
   "image": "https://images.lumacdn.com/uploads/0a/ecd65271-9579-4243-af94-ca60b4376bb1.jpg",
   "topics": [
-   "AI"
+   "AI",
+   "Engineering"
   ]
  },
  {
@@ -2735,7 +2694,8 @@
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/uploads/02/17897303-64ba-4c8e-ad8c-039a00481592.png",
   "topics": [
-   "AI"
+   "AI",
+   "Deep Tech"
   ]
  },
  {
@@ -2756,6 +2716,33 @@
   "topics": [
    "AI",
    "GTM"
+  ]
+ },
+ {
+  "name": "Anthropic x Microsoft x Durable Intelligence: Swarm Engineering Hackathon",
+  "date": "2026-12-12",
+  "time": "9:30 AM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Jacob Schoenberg",
+   "Conrad Sager",
+   "Shaloo",
+   "Karissa P."
+  ],
+  "link": "https://luma.com/FrontierSwarms",
+  "source": "Durable Intelligence",
+  "score": 0,
+  "kind": "hackathon",
+  "neighborhood": "SoMa",
+  "city": "San Francisco",
+  "lat": 37.77735375792398,
+  "lng": -122.41445326760926,
+  "venue_visibility": "guests-only",
+  "image": "https://images.lumacdn.com/uploads/gs/f9310df5-7ac5-4646-a0d8-11cdbef76ae5.jpg",
+  "found_by": "agent",
+  "topics": [
+   "AI",
+   "Engineering"
   ]
  },
  {
@@ -2806,7 +2793,7 @@
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png",
   "topics": [
-   "Fundraising / Investing"
+   "Other"
   ]
  },
  {
@@ -2898,7 +2885,8 @@
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/gallery-images/99/d28238b7-6c9e-4012-91ef-3d216f578203.png",
   "topics": [
-   "GTM"
+   "GTM",
+   "B2B"
   ]
  },
  {
@@ -3035,7 +3023,7 @@
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png",
   "topics": [
-   "Fundraising / Investing"
+   "Other"
   ]
  },
  {
@@ -3059,6 +3047,48 @@
   ]
  },
  {
+  "name": "Startup & Business Networking in San Francisco",
+  "date": "2026-12-23",
+  "time": "7:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Startup Ascent"
+  ],
+  "link": "https://eventbrite.com/e/startup-business-networking-in-san-francisco-tickets-2004494256280",
+  "source": "Startup Ascent",
+  "score": 0,
+  "kind": "social",
+  "venue": "Toy Soldier",
+  "city": "San Francisco",
+  "venue_visibility": "public",
+  "found_by": "agent",
+  "topics": [
+   "Other"
+  ],
+  "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197219979%252F2985960207467%252F1%252Foriginal.20261103-234722%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.015%26fp-y%3D0.457%26s%3D59ec686ea405bce294213b2038ead320&w=940&q=75"
+ },
+ {
+  "name": "Startup Pitch Events in San Francisco: 5 Founders on Stage",
+  "date": "2026-12-23",
+  "time": "7:00 PM",
+  "location": "San Francisco, CA",
+  "hosts": [
+   "Ascent Valley"
+  ],
+  "link": "https://eventbrite.com/e/startup-pitch-events-in-san-francisco-5-founders-on-stage-tickets-2004494253271",
+  "source": "Ascent Valley",
+  "score": 0,
+  "kind": "demo",
+  "venue": "Toy Soldier",
+  "city": "San Francisco",
+  "venue_visibility": "public",
+  "found_by": "agent",
+  "topics": [
+   "Fundraising / Investing"
+  ],
+  "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197223318%252F2985960207467%252F1%252Foriginal.20261104-004230%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.036%26fp-y%3D0.461%26s%3D313e8ac2671bef707d50c471d7d3059d&w=940&q=75"
+ },
+ {
   "name": "Accelr8 | Dinner + Demo Night",
   "date": "2026-12-27",
   "time": "7:00 PM",
@@ -3079,7 +3109,7 @@
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png",
   "topics": [
-   "Fundraising / Investing"
+   "Other"
   ]
  }
 ]

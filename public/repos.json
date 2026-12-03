@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-02T12:44:30+00:00",
+ "updated_at": "2026-12-03T12:44:24+00:00",
  "repos": [
   {
    "name": "OpenClaw",
    "repo": "openclaw/openclaw",
    "url": "https://github.com/openclaw/openclaw",
    "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-   "stars": 395566,
+   "stars": 395602,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-02T12:43:47Z",
+   "pushed_at": "2026-12-03T12:39:42Z",
    "latest": {
     "kind": "release",
     "label": "v2026.12.1",
@@ -23,10 +23,10 @@
    "repo": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "description": "The agent that grows with you",
-   "stars": 267678,
+   "stars": 267955,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-02T12:05:51Z",
+   "pushed_at": "2026-12-03T12:30:16Z",
    "latest": {
     "kind": "release",
     "label": "v0.23.6",
@@ -40,16 +40,16 @@
    "repo": "paperclipai/paperclip",
    "url": "https://github.com/paperclipai/paperclip",
    "description": "The open-source app everyone uses to manage agents at work",
-   "stars": 118844,
+   "stars": 119110,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-02T12:13:29Z",
+   "pushed_at": "2026-12-03T10:22:03Z",
    "latest": {
     "kind": "release",
-    "label": "v2026.1117.0",
+    "label": "v2026.1202.0",
     "title": "",
-    "at": "2026-11-18T22:20:29Z",
-    "url": "https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0"
+    "at": "2026-12-03T00:29:47Z",
+    "url": "https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0"
    }
   },
   {
@@ -57,16 +57,16 @@
    "repo": "nexu-io/open-design",
    "url": "https://github.com/nexu-io/open-design",
    "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your te…",
-   "stars": 110690,
+   "stars": 110837,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-02T01:20:55Z",
+   "pushed_at": "2026-12-03T09:59:46Z",
    "latest": {
     "kind": "release",
-    "label": "open-design-v0.27.2",
-    "title": "Open Design 0.27.2 — Clearer Quotas, Sharper Displays",
-    "at": "2026-11-19T10:59:48Z",
-    "url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.2"
+    "label": "open-design-v0.27.3",
+    "title": "Open Design 0.27.3 — More Cloud Models, Smoother Desktop",
+    "at": "2026-12-02T12:51:03Z",
+    "url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.3"
    }
   },
   {
@@ -74,7 +74,7 @@
    "repo": "tt-a1i/archify",
    "url": "https://github.com/tt-a1i/archify",
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Clau…",
-   "stars": 102351,
+   "stars": 102797,
    "language": "JavaScript",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-01T15:08:30Z",
@@ -91,10 +91,10 @@
    "repo": "coollabsio/coolify",
    "url": "https://github.com/coollabsio/coolify",
    "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services…",
-   "stars": 67498,
+   "stars": 67585,
    "language": "PHP",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-02T10:44:55Z",
+   "pushed_at": "2026-12-03T12:22:49Z",
    "latest": {
     "kind": "release",
     "label": "v4.7.10",
@@ -108,7 +108,7 @@
    "repo": "AgriciDaniel/claude-seo",
    "url": "https://github.com/AgriciDaniel/claude-seo",
    "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt…",
-   "stars": 34113,
+   "stars": 34393,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-12-01T02:24:56Z",
