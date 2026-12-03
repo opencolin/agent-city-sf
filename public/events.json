@@ -18,7 +18,10 @@
   "lat": 37.79011320843423,
   "lng": -122.39977149604951,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-26.png"
+  "image": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-26.png",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "Agentics Foundation Meetup - San Francisco",
@@ -35,7 +38,10 @@
   "lat": 37.764133,
   "lng": -122.43835,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/c/a/b/9/600_536991897.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/c/a/b/9/600_536991897.jpeg",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "Learning Layer Paper Reading Club - Week 42 - World Models and Latent Memory",
@@ -61,7 +67,10 @@
   "lat": 37.788126399999996,
   "lng": -122.40537769999999,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/api-uploads/yt/7bf46cb0-7d24-4032-acbc-9ee3d423c390.png"
+  "image": "https://images.lumacdn.com/api-uploads/yt/7bf46cb0-7d24-4032-acbc-9ee3d423c390.png",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "How to train LLMs to beat frontier models",
@@ -86,7 +95,11 @@
   "lat": 37.7904122,
   "lng": -122.39934480000001,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/gf/a792af97-a6b9-4f26-8957-04047ec2e7a4.png"
+  "image": "https://images.lumacdn.com/uploads/gf/a792af97-a6b9-4f26-8957-04047ec2e7a4.png",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Open Mic: Demo Night with Deepgram",
@@ -111,7 +124,11 @@
   "lat": 37.7882676,
   "lng": -122.3961811,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/u5/d70ad87f-5b6f-420b-80a7-922db347c6b8.png"
+  "image": "https://images.lumacdn.com/uploads/u5/d70ad87f-5b6f-420b-80a7-922db347c6b8.png",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Voice AI Agent Workshop for Business Owners",
@@ -133,7 +150,11 @@
   "lat": 38.108254099999996,
   "lng": -122.5801354,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/uf/543935ef-5166-4266-ae09-cdaef82cb9b1.png"
+  "image": "https://images.lumacdn.com/uploads/uf/543935ef-5166-4266-ae09-cdaef82cb9b1.png",
+  "topics": [
+   "AI",
+   "B2B"
+  ]
  },
  {
   "name": "Out of Distribution: A Humanoids Summit Side Event",
@@ -154,7 +175,11 @@
   "lat": 37.5059586508616,
   "lng": -122.26066841092229,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/fc/609764bc-d499-4277-9d03-749974573ff0.png"
+  "image": "https://images.lumacdn.com/uploads/fc/609764bc-d499-4277-9d03-749974573ff0.png",
+  "topics": [
+   "Hardware",
+   "AI"
+  ]
  },
  {
   "name": "OpenOakland - Civic Tech for the Community December Meeting!",
@@ -171,7 +196,10 @@
   "lat": 37.80532,
   "lng": -122.272545,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/6/1/9/b/600_525984987.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/6/1/9/b/600_525984987.jpeg",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "San Francisco HealthTech Connect: Networking for Startups, Investors, Innovators",
@@ -188,7 +216,11 @@
   "lat": 37.78799,
   "lng": -122.4043,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/c/8/9/5/600_536991349.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/c/8/9/5/600_536991349.jpeg",
+  "topics": [
+   "Healthcare / Healthtech",
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Hardware Hack Night & Fixit Clinic",
@@ -209,7 +241,11 @@
   "lat": 37.8350548,
   "lng": -122.2642563,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/aw/2e444af2-fb79-488b-8825-4d8be94b658f.jpg"
+  "image": "https://images.lumacdn.com/uploads/aw/2e444af2-fb79-488b-8825-4d8be94b658f.jpg",
+  "topics": [
+   "Hardware",
+   "Engineering"
+  ]
  },
  {
   "name": "Tech Founders & Investors: Pitch & Connect I San Francisco",
@@ -223,7 +259,10 @@
   "city": "San Francisco",
   "venue_visibility": "guests-only",
   "found_by": "agent",
-  "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1192321449%252F3001223644819%252F1%252Foriginal.20260831-224200%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26s%3D6086cd64102792c56b8013efaeeb7677&w=940&q=75"
+  "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1192321449%252F3001223644819%252F1%252Foriginal.20260831-224200%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26s%3D6086cd64102792c56b8013efaeeb7677&w=940&q=75",
+  "topics": [
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Co-working afternoon + photoshoot at LUMA",
@@ -243,7 +282,10 @@
   "lng": -122.39208556717097,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/uploads/8o/f585c073-ab0f-44df-bed5-48d1e12465d8.png",
-  "found_by": "agent"
+  "found_by": "agent",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "AI Tech & Startup Night — San Francisco",
@@ -260,7 +302,10 @@
   "lat": 37.77493,
   "lng": -122.41942,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/b/e/6/c/600_535188748.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/b/e/6/c/600_535188748.jpeg",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "Devin for Startups: Office Hours!",
@@ -279,7 +324,11 @@
   "lat": 37.77942043626082,
   "lng": -122.39715432381954,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/iw/708af19c-cbf2-4f4f-80e7-8a1f9904c23c.jpg"
+  "image": "https://images.lumacdn.com/uploads/iw/708af19c-cbf2-4f4f-80e7-8a1f9904c23c.jpg",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Batter Up San Francisco!",
@@ -298,7 +347,10 @@
   "lat": 37.76720645054898,
   "lng": -122.41807308168401,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/tx/01169f28-6f1b-44db-b0fe-af2a3f29dae9.png"
+  "image": "https://images.lumacdn.com/uploads/tx/01169f28-6f1b-44db-b0fe-af2a3f29dae9.png",
+  "topics": [
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Omarchy SF",
@@ -321,7 +373,10 @@
   "lat": 37.7803014,
   "lng": -122.39072150000001,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/58/46d7d209-338f-41d8-b00e-399924f9d6c9.jpg"
+  "image": "https://images.lumacdn.com/uploads/58/46d7d209-338f-41d8-b00e-399924f9d6c9.jpg",
+  "topics": [
+   "Engineering"
+  ]
  },
  {
   "name": "AI Infrastructure Night",
@@ -343,7 +398,11 @@
   "lat": 37.7930449216533,
   "lng": -122.4026463394553,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/76/aff4177f-9e87-4170-af35-fb2aa5a109c0.png"
+  "image": "https://images.lumacdn.com/uploads/76/aff4177f-9e87-4170-af35-fb2aa5a109c0.png",
+  "topics": [
+   "AI",
+   "Infrastructure"
+  ]
  },
  {
   "name": "Anyone can post-train: a RL demo night",
@@ -365,7 +424,11 @@
   "lat": 37.79785417815611,
   "lng": -122.40473167279913,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/w3/04cddb03-5f47-4d22-9831-88b6f94babe9.png"
+  "image": "https://images.lumacdn.com/uploads/w3/04cddb03-5f47-4d22-9831-88b6f94babe9.png",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "UXNight: How Teams Design AI Tools",
@@ -382,7 +445,11 @@
   "lat": 37.794685,
   "lng": -122.40171,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/7/d/5/5/600_536852085.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/7/d/5/5/600_536852085.jpeg",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Fund or Fold: How VCs Actually Decide",
@@ -404,7 +471,10 @@
   "lat": 37.79170495537573,
   "lng": -122.39802501722016,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/7g/46c05e87-ccd4-40b5-a1fa-fa9467dea2c3.png"
+  "image": "https://images.lumacdn.com/uploads/7g/46c05e87-ccd4-40b5-a1fa-fa9467dea2c3.png",
+  "topics": [
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Asymmetric SF: AI Leaders and Experts",
@@ -424,7 +494,10 @@
   "lat": 37.794161695049326,
   "lng": -122.39162887396786,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/api-uploads/ql/43969902-7865-4705-8b38-da505d83d416.png"
+  "image": "https://images.lumacdn.com/api-uploads/ql/43969902-7865-4705-8b38-da505d83d416.png",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "Why engineers should bet on healthcare AI in 2027 - What’s changed, what the work is actually like, and how to make the move",
@@ -446,7 +519,12 @@
   "lat": 37.796630121982076,
   "lng": -122.40449233011367,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/6n/4c51dad2-34cd-4c28-8c7c-5294fed31042.png"
+  "image": "https://images.lumacdn.com/uploads/6n/4c51dad2-34cd-4c28-8c7c-5294fed31042.png",
+  "topics": [
+   "AI",
+   "Healthcare / Healthtech",
+   "HR / Hiring"
+  ]
  },
  {
   "name": "Open House: AI engineering at Mainstay",
@@ -467,7 +545,12 @@
   "lat": 37.79070566978887,
   "lng": -122.4023424710504,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/hf/24db63f5-c160-4a02-a347-c8410c78dc6f.png"
+  "image": "https://images.lumacdn.com/uploads/hf/24db63f5-c160-4a02-a347-c8410c78dc6f.png",
+  "topics": [
+   "AI",
+   "Engineering",
+   "HR / Hiring"
+  ]
  },
  {
   "name": "SF AI Startup Showcase in Dec",
@@ -488,7 +571,11 @@
   "lng": -122.39780687351558,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/uploads/lc/bd36a7d1-e2e7-4f6d-a217-0b60ea8c0f9f.png",
-  "found_by": "agent"
+  "found_by": "agent",
+  "topics": [
+   "AI",
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Meet the Lab: Mistral",
@@ -508,7 +595,10 @@
   "lat": 37.77492469945851,
   "lng": -122.40477355190954,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/ai/9a32d468-cfa0-434b-a114-fc4865687959.jpg"
+  "image": "https://images.lumacdn.com/uploads/ai/9a32d468-cfa0-434b-a114-fc4865687959.jpg",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "Hardware Fireside Chat @ Flux | Make SF Better with Water, Energy, Waste Treatment, and Infra",
@@ -528,7 +618,12 @@
   "city": "San Francisco",
   "lat": 37.7833947582342,
   "lng": -122.39026901316488,
-  "venue_visibility": "guests-only"
+  "venue_visibility": "guests-only",
+  "topics": [
+   "Hardware",
+   "Climate",
+   "Infrastructure"
+  ]
  },
  {
   "name": "How Do We Scale Robot Evals for Physical AI? | SkyDeck Dinner Series",
@@ -553,7 +648,12 @@
   "lat": 37.8697958,
   "lng": -122.26758199999999,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/al/abb6b22b-2996-4ea7-83c0-9c48ee143438.png"
+  "image": "https://images.lumacdn.com/uploads/al/abb6b22b-2996-4ea7-83c0-9c48ee143438.png",
+  "topics": [
+   "AI",
+   "Hardware",
+   "Deep Tech"
+  ]
  },
  {
   "name": "You're Invited: Open House at Proception HQ!",
@@ -573,7 +673,11 @@
   "lat": 37.40587803683347,
   "lng": -122.07722868187074,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/5x/a6d5d39f-0d5d-44b6-8aac-33dcc700397f.png"
+  "image": "https://images.lumacdn.com/uploads/5x/a6d5d39f-0d5d-44b6-8aac-33dcc700397f.png",
+  "topics": [
+   "AI",
+   "HR / Hiring"
+  ]
  },
  {
   "name": "AI & Tech Networking Event in San Francisco by Ascent Valley",
@@ -590,7 +694,10 @@
   "lat": 37.79143,
   "lng": -122.4037,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/7/9/c/b/600_536971179.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/7/9/c/b/600_536971179.jpeg",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "Startup Pitch Events San Francisco: 5 Founders on Stage",
@@ -607,7 +714,10 @@
   "lat": 37.779285,
   "lng": -122.407394,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/7/9/d/7/600_536971191.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/7/9/d/7/600_536971191.jpeg",
+  "topics": [
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Startup & Business Networking in San Francisco",
@@ -624,7 +734,10 @@
   "lat": 37.779285,
   "lng": -122.407394,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/7/9/8/f/600_536971119.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/7/9/8/f/600_536971119.jpeg",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "TVOT SF 2026",
@@ -645,7 +758,10 @@
   "lat": 37.8008241,
   "lng": -122.45859870000001,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/xh/0c9cf128-2b95-4678-bbb4-ad21ac116f63.png"
+  "image": "https://images.lumacdn.com/uploads/xh/0c9cf128-2b95-4678-bbb4-ad21ac116f63.png",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "Odoo AI Academy - San Francisco, CA",
@@ -662,7 +778,12 @@
   "lat": 37.674225,
   "lng": -122.384834,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/6/9/a/c/600_536967052.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/6/9/a/c/600_536967052.jpeg",
+  "topics": [
+   "AI",
+   "SaaS",
+   "B2B"
+  ]
  },
  {
   "name": "Agent Builders Breakfast with Agent37",
@@ -682,7 +803,11 @@
   "lat": 37.773955063619745,
   "lng": -122.41814785621658,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/14/aec18bb6-eaf0-46f2-8290-006912a904e5.png"
+  "image": "https://images.lumacdn.com/uploads/14/aec18bb6-eaf0-46f2-8290-006912a904e5.png",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Blueprint II Demo Day",
@@ -704,7 +829,10 @@
   "city": "San Francisco",
   "lat": 37.809268387999104,
   "lng": -122.43291580084087,
-  "venue_visibility": "guests-only"
+  "venue_visibility": "guests-only",
+  "topics": [
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Fireside Chat with Richard Socher, Recursive",
@@ -724,7 +852,10 @@
   "lat": 37.782813012870776,
   "lng": -122.39487608128945,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/hz/4a6ce7b5-ca98-4e97-8ccb-32784e3f7ee7.png"
+  "image": "https://images.lumacdn.com/uploads/hz/4a6ce7b5-ca98-4e97-8ccb-32784e3f7ee7.png",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "Agentic tools & evals night with Alpic + Apify",
@@ -750,7 +881,11 @@
   "lat": 37.7819145,
   "lng": -122.39486069999998,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/aj/ef82b4eb-e509-452b-a823-7e0474f074ea.png"
+  "image": "https://images.lumacdn.com/uploads/aj/ef82b4eb-e509-452b-a823-7e0474f074ea.png",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Securing AI at Scale",
@@ -769,7 +904,11 @@
   "kind": "talk",
   "venue": "1740 Technology Dr (Room: 120-Cranium)",
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/fj/4c5ccea1-1071-459a-9f60-8d1cef7b2a88.jpg"
+  "image": "https://images.lumacdn.com/uploads/fj/4c5ccea1-1071-459a-9f60-8d1cef7b2a88.jpg",
+  "topics": [
+   "AI",
+   "Cybersecurity"
+  ]
  },
  {
   "name": "How to get press without a PR agency",
@@ -790,7 +929,11 @@
   "lat": 37.7871430412207,
   "lng": -122.40598066121045,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/u6/64d353b1-266a-41c3-b80e-750271414656.png"
+  "image": "https://images.lumacdn.com/uploads/u6/64d353b1-266a-41c3-b80e-750271414656.png",
+  "topics": [
+   "GTM",
+   "Media / Entertainment"
+  ]
  },
  {
   "name": "From AI Ideas to Impact: Stories, Growth & a Year-End Celebration (w/ The AI Collective)",
@@ -806,7 +949,10 @@
   "lat": 37.769089229895364,
   "lng": -121.9576844779481,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/gf/59bd0f7c-136c-4f39-ac30-28bfed9380de.png"
+  "image": "https://images.lumacdn.com/uploads/gf/59bd0f7c-136c-4f39-ac30-28bfed9380de.png",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "Un-Silent Night: A Goody Holiday Party",
@@ -829,7 +975,10 @@
   "lat": 37.7921815,
   "lng": -122.401463,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/aa/bc9ab509-a53a-4bdd-86b7-94db2968fa1b.png"
+  "image": "https://images.lumacdn.com/uploads/aa/bc9ab509-a53a-4bdd-86b7-94db2968fa1b.png",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "Scaling AI Products: AI-native growth with Kristin Fracchia (Gamma)",
@@ -851,7 +1000,11 @@
   "lat": 37.79873789649693,
   "lng": -122.40022377315432,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/cv/fa15c4c0-416d-4288-a201-d9dca66a1a8e.jpg"
+  "image": "https://images.lumacdn.com/uploads/cv/fa15c4c0-416d-4288-a201-d9dca66a1a8e.jpg",
+  "topics": [
+   "AI",
+   "GTM"
+  ]
  },
  {
   "name": "Enactus Berkeley Demo Day",
@@ -875,7 +1028,10 @@
   "lng": -122.39447000000001,
   "venue_visibility": "public",
   "image": "https://images.lumacdn.com/uploads/ui/b0d862b1-21eb-400d-a135-6f8931335402.jpg",
-  "found_by": "agent"
+  "found_by": "agent",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "YC End-of-Year Party 🕺",
@@ -892,7 +1048,10 @@
   "lat": 37.788902124436106,
   "lng": -122.40601781532138,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/ys/3100f65e-95a4-4b61-8656-beae8d2c830b.gif"
+  "image": "https://images.lumacdn.com/uploads/ys/3100f65e-95a4-4b61-8656-beae8d2c830b.gif",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "Draki Pink Hackathon",
@@ -912,7 +1071,10 @@
   "lat": 37.7749295,
   "lng": -122.41941550000001,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/44/7c5c8f41-75e7-4cda-bd02-022782a34a71.png"
+  "image": "https://images.lumacdn.com/uploads/44/7c5c8f41-75e7-4cda-bd02-022782a34a71.png",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "super{set} Hackathon: Making Agents Reliable in the Enterprise",
@@ -934,7 +1096,11 @@
   "lat": 37.786071284237615,
   "lng": -122.39773536915251,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/gallery-images/iz/715dd128-cc88-40e7-bf7d-6fb8f7242007"
+  "image": "https://images.lumacdn.com/gallery-images/iz/715dd128-cc88-40e7-bf7d-6fb8f7242007",
+  "topics": [
+   "AI",
+   "B2B"
+  ]
  },
  {
   "name": "Good Evals for Naughty Agents w/ Ratel, AWS, Xulux (YC) and Freestyle Cloud (YC)",
@@ -960,7 +1126,11 @@
   "lat": 37.7904122,
   "lng": -122.39934480000001,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/no/85b11513-9949-4452-a31b-ae81f127d94c.png"
+  "image": "https://images.lumacdn.com/uploads/no/85b11513-9949-4452-a31b-ae81f127d94c.png",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Human in the Loop: Creative Hackathon",
@@ -981,7 +1151,10 @@
   "lat": 37.4444693,
   "lng": -122.1627873,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/pl/e4abc81f-f17f-4568-9753-8bfdda483418.png"
+  "image": "https://images.lumacdn.com/uploads/pl/e4abc81f-f17f-4568-9753-8bfdda483418.png",
+  "topics": [
+   "Creators"
+  ]
  },
  {
   "name": "GTM Engineering Demo Night: December Edition",
@@ -997,7 +1170,11 @@
   "lat": 37.77493,
   "lng": -122.41942,
   "venue_visibility": "guests-only",
-  "image": "https://images.aitinkerers.org/cdn-cgi/image/format=jpeg/blog_images/option-official-logos-png-o-pR.png"
+  "image": "https://images.aitinkerers.org/cdn-cgi/image/format=jpeg/blog_images/option-official-logos-png-o-pR.png",
+  "topics": [
+   "GTM",
+   "Engineering"
+  ]
  },
  {
   "name": "ITCHATHON - Solve actual problems | Sponsored by Base44",
@@ -1022,7 +1199,10 @@
   "lat": 37.7819145,
   "lng": -122.39486069999998,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/oh/e3c5bac8-1651-4613-a3d9-6c2315293185.png"
+  "image": "https://images.lumacdn.com/uploads/oh/e3c5bac8-1651-4613-a3d9-6c2315293185.png",
+  "topics": [
+   "Engineering"
+  ]
  },
  {
   "name": "Bay Area AI War Room - Berkeley Edition - Saturday, 10:00 AM",
@@ -1039,7 +1219,10 @@
   "lat": 37.875175,
   "lng": -122.26846,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/9/2/d/8/600_526117592.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/9/2/d/8/600_526117592.jpeg",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "MomenTUM Hackathon",
@@ -1062,7 +1245,11 @@
   "lng": -122.39457253678304,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/uploads/70/824209be-3ead-4c58-857b-7052ebb4658f.png",
-  "found_by": "agent"
+  "found_by": "agent",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Dating Profile Hackathon",
@@ -1085,7 +1272,10 @@
   "lng": -122.40323307937798,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/uploads/0f/71742520-cf91-476e-8ddb-30487a64a804.png",
-  "found_by": "agent"
+  "found_by": "agent",
+  "topics": [
+   "B2C / Consumer"
+  ]
  },
  {
   "name": "San Francisco Claude Meetup | Physical AI for Science Demo Night",
@@ -1106,7 +1296,11 @@
   "lng": -122.41570036353973,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/uploads/3l/82864a08-1d30-41e2-9d92-aa84d3d96eda.png",
-  "found_by": "agent"
+  "found_by": "agent",
+  "topics": [
+   "AI",
+   "Deep Tech"
+  ]
  },
  {
   "name": "Constants x Party: Holiday Mixer & Build Night",
@@ -1132,7 +1326,10 @@
   "lat": 37.4862146,
   "lng": -122.23024410000001,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/b3/b0cb29f9-f1dc-480d-809e-4a9812bd607e.png"
+  "image": "https://images.lumacdn.com/uploads/b3/b0cb29f9-f1dc-480d-809e-4a9812bd607e.png",
+  "topics": [
+   "Engineering"
+  ]
  },
  {
   "name": "San Francisco | Claude Community x Release Before Ready",
@@ -1154,7 +1351,11 @@
   "lat": 37.788048637067696,
   "lng": -122.40625594873475,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/82/fcbcca91-8da0-4b55-b43d-8c6d6f747dc8.png"
+  "image": "https://images.lumacdn.com/uploads/82/fcbcca91-8da0-4b55-b43d-8c6d6f747dc8.png",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Sapiens: A hackathon for human intelligence",
@@ -1175,7 +1376,10 @@
   "lat": 37.7869785,
   "lng": -122.39447000000001,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/sh/60ac8aff-31a3-40e3-91de-5018f09dfa32.png"
+  "image": "https://images.lumacdn.com/uploads/sh/60ac8aff-31a3-40e3-91de-5018f09dfa32.png",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "NEX-T AI SUMMIT 2026 : Meet Global AI Leaders",
@@ -1192,7 +1396,10 @@
   "lat": 37.423943,
   "lng": -122.17192,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/1/b/f/f/600_451867167.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/1/b/f/f/600_451867167.jpeg",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "Founders Running Club :: Easy 5-10km Run + Talks",
@@ -1209,7 +1416,10 @@
   "lat": 37.764908,
   "lng": -122.508705,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/9/1/8/8/600_536977256.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/9/1/8/8/600_536977256.jpeg",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "Accelr8 | Dinner + Demo Night",
@@ -1230,7 +1440,10 @@
   "lat": 37.77851821937016,
   "lng": -122.43562412645355,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png"
+  "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "Neurotech@Berkeley Symposium & Happy Hour",
@@ -1250,7 +1463,11 @@
   "venue": "Frontier Tower @ Spaceship 995 Market Street, San Francisco",
   "venue_visibility": "public",
   "image": "https://images.lumacdn.com/uploads/od/650f5b65-18e4-4711-ad79-92e72a9524f0.png",
-  "found_by": "agent"
+  "found_by": "agent",
+  "topics": [
+   "Deep Tech",
+   "Healthcare / Healthtech"
+  ]
  },
  {
   "name": "Demo Night @ WorkOS (December)",
@@ -1274,7 +1491,11 @@
   "lat": 37.788385399999996,
   "lng": -122.4029183,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/3i/e07a8cb2-0d20-43cf-bff0-b1d0911a7656.png"
+  "image": "https://images.lumacdn.com/uploads/3i/e07a8cb2-0d20-43cf-bff0-b1d0911a7656.png",
+  "topics": [
+   "SaaS",
+   "B2B"
+  ]
  },
  {
   "name": "Meet your VCs, Meet your startup teams: entrepreneurs' networking coffee time",
@@ -1291,7 +1512,10 @@
   "lat": 37.799294,
   "lng": -122.44946,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/3/3/c/d/600_508573261.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/3/3/c/d/600_508573261.jpeg",
+  "topics": [
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "SPC Post Training Forum: Harvey",
@@ -1312,7 +1536,10 @@
   "lat": 37.780202746925774,
   "lng": -122.39560020468342,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/dq/9c8b22b7-1302-4e99-a4f2-fb407b42c640.png"
+  "image": "https://images.lumacdn.com/uploads/dq/9c8b22b7-1302-4e99-a4f2-fb407b42c640.png",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "Agentic AI Year in Review",
@@ -1335,7 +1562,10 @@
   "lat": 37.7822664,
   "lng": -122.39116439999998,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/fo/bb996252-1b06-4598-b468-c7bc668c58b4.png"
+  "image": "https://images.lumacdn.com/uploads/fo/bb996252-1b06-4598-b468-c7bc668c58b4.png",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "Claude Community x Apify | Claude Holiday Build Day",
@@ -1353,7 +1583,11 @@
   "lng": -122.42276705742744,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/uploads/mm/7cbd28c9-8a04-40b4-b648-3f6f59981e56.png",
-  "found_by": "agent"
+  "found_by": "agent",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Agentic AI in the Wild: Software Factory Engineering",
@@ -1379,7 +1613,11 @@
   "lat": 37.7816889,
   "lng": -122.3908867,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/rx/c268c695-de78-4789-ab16-2a8919e13a22.png"
+  "image": "https://images.lumacdn.com/uploads/rx/c268c695-de78-4789-ab16-2a8919e13a22.png",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "AI Builders Holiday Party + BOTOPIA Finale | Afore x Cognition",
@@ -1405,7 +1643,11 @@
   "lat": 37.7806831,
   "lng": -122.3913735,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/ux/ce1efd93-728e-4e5b-bf1f-e411d6bdd82b.jpg"
+  "image": "https://images.lumacdn.com/uploads/ux/ce1efd93-728e-4e5b-bf1f-e411d6bdd82b.jpg",
+  "topics": [
+   "AI",
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Daytona AI Builders - SF, December 2026",
@@ -1424,7 +1666,11 @@
   "lat": 37.78429286747508,
   "lng": -122.3914322330391,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/py/e7cdd722-9e90-463c-8391-d4e3a3effbc2.png"
+  "image": "https://images.lumacdn.com/uploads/py/e7cdd722-9e90-463c-8391-d4e3a3effbc2.png",
+  "topics": [
+   "AI",
+   "Infrastructure"
+  ]
  },
  {
   "name": "State of Models by OpenRouter",
@@ -1447,7 +1693,10 @@
   "lat": 37.797436399999995,
   "lng": -122.4123181,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/k1/85bbba26-6d62-45fd-8714-43781d96cbc9.png"
+  "image": "https://images.lumacdn.com/uploads/k1/85bbba26-6d62-45fd-8714-43781d96cbc9.png",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "Level Up Your Phone Agent",
@@ -1473,7 +1722,11 @@
   "lat": 37.7882676,
   "lng": -122.3961811,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/og/72b62217-4673-40fa-af6e-a5dbcd40edf7.png"
+  "image": "https://images.lumacdn.com/uploads/og/72b62217-4673-40fa-af6e-a5dbcd40edf7.png",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Durable AI Demo Night w/ Temporal and Corgi",
@@ -1495,7 +1748,11 @@
   "lat": 37.79140031779675,
   "lng": -122.40642840840728,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/hk/50bad26d-8f71-4c83-9a41-c4241ee94255.jpg"
+  "image": "https://images.lumacdn.com/uploads/hk/50bad26d-8f71-4c83-9a41-c4241ee94255.jpg",
+  "topics": [
+   "AI",
+   "Infrastructure"
+  ]
  },
  {
   "name": "LangChain Presents: Engineering Persistent Agents at the Exploratorium",
@@ -1516,7 +1773,11 @@
   "lat": 37.8016649,
   "lng": -122.397348,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/x5/cd1537ee-e279-42d0-83b1-3007e0d596c7.gif"
+  "image": "https://images.lumacdn.com/uploads/x5/cd1537ee-e279-42d0-83b1-3007e0d596c7.gif",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Modular Meetup: More Models, More Hardware",
@@ -1538,7 +1799,12 @@
   "lat": 37.3813639,
   "lng": -122.11425779999999,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/10/f9ebeb05-1915-4ec1-befb-90e63ffcdcf1.png"
+  "image": "https://images.lumacdn.com/uploads/10/f9ebeb05-1915-4ec1-befb-90e63ffcdcf1.png",
+  "topics": [
+   "AI",
+   "Hardware",
+   "Infrastructure"
+  ]
  },
  {
   "name": "GTM Series #05: Jason Lemkin, SaaStr AI",
@@ -1557,7 +1823,11 @@
   "lat": 37.782732663078086,
   "lng": -122.40121165916865,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/i8/f0f73b7e-842f-48c5-ba1d-85f5c032a0e6.png"
+  "image": "https://images.lumacdn.com/uploads/i8/f0f73b7e-842f-48c5-ba1d-85f5c032a0e6.png",
+  "topics": [
+   "GTM",
+   "SaaS"
+  ]
  },
  {
   "name": "Hedge West SF December 2026 Meetup",
@@ -1575,7 +1845,11 @@
   "city": "San Francisco",
   "venue_visibility": "public",
   "found_by": "agent",
-  "image": "https://secure.meetupstatic.com/photos/event/d/2/d/e/600_533993982.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/d/2/d/e/600_533993982.jpeg",
+  "topics": [
+   "Fintech",
+   "AI"
+  ]
  },
  {
   "name": "OpenOakland - Civic Tech for the Community December Meeting",
@@ -1592,7 +1866,10 @@
   "lat": 37.80532,
   "lng": -122.272545,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/6/1/9/b/600_525984987.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/6/1/9/b/600_525984987.jpeg",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "San Francisco AI & ML Professionals, Investors and Start-Ups Networking",
@@ -1609,7 +1886,11 @@
   "lat": 37.78799,
   "lng": -122.4043,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/d/9/d/2/600_530635762.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/d/9/d/2/600_530635762.jpeg",
+  "topics": [
+   "AI",
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Hardware Hack Night & Fixit Clinic",
@@ -1630,7 +1911,10 @@
   "lat": 37.8350548,
   "lng": -122.2642563,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/aw/2e444af2-fb79-488b-8825-4d8be94b658f.jpg"
+  "image": "https://images.lumacdn.com/uploads/aw/2e444af2-fb79-488b-8825-4d8be94b658f.jpg",
+  "topics": [
+   "Hardware"
+  ]
  },
  {
   "name": "HackwithBay 5.0",
@@ -1647,7 +1931,10 @@
   "lat": 37.79123509795109,
   "lng": -122.40040456022085,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/31/5016e8b4-b717-4cec-8f7d-d23e15ba5d58.png"
+  "image": "https://images.lumacdn.com/uploads/31/5016e8b4-b717-4cec-8f7d-d23e15ba5d58.png",
+  "topics": [
+   "Engineering"
+  ]
  },
  {
   "name": "Anthropic x Sim Hackathon",
@@ -1668,7 +1955,11 @@
   "lng": -122.40991733899372,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/uploads/r6/77f0218a-dba8-46bd-bb6e-74fc8c7da12a.png",
-  "found_by": "agent"
+  "found_by": "agent",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Design Chat with John Bai, SpaceXSI",
@@ -1688,7 +1979,10 @@
   "lat": 37.78120024712545,
   "lng": -122.39147513145556,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/un/bb0ec4ba-021e-4bdf-99f1-4a69d9b58ec4.png"
+  "image": "https://images.lumacdn.com/uploads/un/bb0ec4ba-021e-4bdf-99f1-4a69d9b58ec4.png",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "Llama Lounge 28: The AI Startup Event Series @ Adobe SF",
@@ -1707,7 +2001,10 @@
   "lat": 37.77180777785154,
   "lng": -122.40466325407111,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/z7/721ec8cd-de35-4c9b-be0e-837b8436bb06.png"
+  "image": "https://images.lumacdn.com/uploads/z7/721ec8cd-de35-4c9b-be0e-837b8436bb06.png",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "AI x Bio Pitch Contest",
@@ -1731,7 +2028,12 @@
   "lat": 37.7904122,
   "lng": -122.39934480000001,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/cy/f2138584-015e-4d96-88b5-51ae04c31296.jpg"
+  "image": "https://images.lumacdn.com/uploads/cy/f2138584-015e-4d96-88b5-51ae04c31296.jpg",
+  "topics": [
+   "AI",
+   "Healthcare / Healthtech",
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Codex Community Hack Night — Video Generation Jam",
@@ -1748,7 +2050,11 @@
   "lat": 37.78434552117716,
   "lng": -122.40211984116411,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/4w/4fc2916e-67c3-41ba-8ad3-81167fd867f8.jpg"
+  "image": "https://images.lumacdn.com/uploads/4w/4fc2916e-67c3-41ba-8ad3-81167fd867f8.jpg",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Founders Dinner Club: San Francisco Chapter Launch!!",
@@ -1767,7 +2073,10 @@
   "lng": -122.42151534929182,
   "venue_visibility": "guests-only",
   "image": "https://images.lumacdn.com/uploads/x3/de69be3b-2c7e-46b2-8b91-3b7f5c11eedb.png",
-  "found_by": "agent"
+  "found_by": "agent",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "December 9th SF Python @ Sentry",
@@ -1784,7 +2093,10 @@
   "lat": 37.791267,
   "lng": -122.397194,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/2/1/f/7/600_512108695.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/2/1/f/7/600_512108695.jpeg",
+  "topics": [
+   "Engineering"
+  ]
  },
  {
   "name": "How to build products agents want?",
@@ -1810,7 +2122,11 @@
   "lat": 37.786980299999996,
   "lng": -122.39447709999999,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/1x/eef60d39-32d3-49d3-bbf8-3548d61c145e.png"
+  "image": "https://images.lumacdn.com/uploads/1x/eef60d39-32d3-49d3-bbf8-3548d61c145e.png",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "🧙🏼Build & Chill Project Jam🧙🏾‍♂️:Bring Your Project, Ideas, or Advice🧙🏻‍♂️",
@@ -1827,7 +2143,10 @@
   "lat": 37.395817,
   "lng": -121.98579,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/3/d/7/9/600_530115737.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/3/d/7/9/600_530115737.jpeg",
+  "topics": [
+   "Engineering"
+  ]
  },
  {
   "name": "Assistant Benchmark Presents: Agent Wars",
@@ -1847,7 +2166,10 @@
   "lat": 37.774276765082305,
   "lng": -122.41214617052388,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/qq/ca9a4ec9-516b-4ea9-bf92-b2472e1823ca.png"
+  "image": "https://images.lumacdn.com/uploads/qq/ca9a4ec9-516b-4ea9-bf92-b2472e1823ca.png",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "AI INFRA SUMMIT 6",
@@ -1864,7 +2186,11 @@
   "lat": 37.77493,
   "lng": -122.41942,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/1/b/f/f/600_451867167.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/1/b/f/f/600_451867167.jpeg",
+  "topics": [
+   "AI",
+   "Infrastructure"
+  ]
  },
  {
   "name": "[SF] AI Builder Tour with Bluehost",
@@ -1881,7 +2207,11 @@
   "lat": 37.787903,
   "lng": -122.421036,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/c/f/8/2/600_537293122.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/c/f/8/2/600_537293122.jpeg",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Nordic Capitalism: Lessons for Silicon Valley and Beyond",
@@ -1904,7 +2234,11 @@
   "lat": 37.445501,
   "lng": -122.1627618,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/cz/5ee2d4ae-cb5a-4953-b944-eb607ac0f98f.png"
+  "image": "https://images.lumacdn.com/uploads/cz/5ee2d4ae-cb5a-4953-b944-eb607ac0f98f.png",
+  "topics": [
+   "Fundraising / Investing",
+   "International / Expansion"
+  ]
  },
  {
   "name": "Notion Market",
@@ -1924,7 +2258,10 @@
   "lat": 37.78733766462052,
   "lng": -122.40476664315727,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/yi/491fc96e-338f-498c-8a20-3044db07a3ba.png"
+  "image": "https://images.lumacdn.com/uploads/yi/491fc96e-338f-498c-8a20-3044db07a3ba.png",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "Agent37: Agent Builder Demo Night",
@@ -1949,7 +2286,10 @@
   "lat": 37.7749295,
   "lng": -122.41941550000001,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/9w/f8dbbec2-c08d-4afb-b287-a0ca876f4e28.png"
+  "image": "https://images.lumacdn.com/uploads/9w/f8dbbec2-c08d-4afb-b287-a0ca876f4e28.png",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "VentureBeat AI Impact Series - The Context Layer: Where Inference Gets Won or Lost in 2027",
@@ -1967,7 +2307,11 @@
   "lat": 37.48186238578523,
   "lng": -122.17538059129058,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/96/d63a4ccc-672c-495e-8423-684e638018e5.png"
+  "image": "https://images.lumacdn.com/uploads/96/d63a4ccc-672c-495e-8423-684e638018e5.png",
+  "topics": [
+   "AI",
+   "Infrastructure"
+  ]
  },
  {
   "name": "Web Data for Startups #02 — Search, Research & Intelligence",
@@ -1988,7 +2332,11 @@
   "lat": 37.7816889,
   "lng": -122.3908867,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/w5/5370b307-bdac-419c-85d4-55d560466e12.png"
+  "image": "https://images.lumacdn.com/uploads/w5/5370b307-bdac-419c-85d4-55d560466e12.png",
+  "topics": [
+   "Engineering",
+   "Infrastructure"
+  ]
  },
  {
   "name": "Extra Marshmallows: AgTech Alchemy's Musical Christmas Extravaganza",
@@ -2014,7 +2362,11 @@
   "lat": 37.7990822,
   "lng": -122.27808259999999,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/7l/b20e1a54-9d41-41d9-a1ae-7e1d8b40104b.jpg"
+  "image": "https://images.lumacdn.com/uploads/7l/b20e1a54-9d41-41d9-a1ae-7e1d8b40104b.jpg",
+  "topics": [
+   "Climate",
+   "Other"
+  ]
  },
  {
   "name": "✨AI Trivia Night- Holiday Edition!",
@@ -2040,7 +2392,10 @@
   "lat": 37.789524199999995,
   "lng": -122.40080299999998,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/zy/06e8cf9d-688b-4c31-9e0a-13a405e82ace.png"
+  "image": "https://images.lumacdn.com/uploads/zy/06e8cf9d-688b-4c31-9e0a-13a405e82ace.png",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "Enterprise AI Meetup (December)",
@@ -2057,7 +2412,11 @@
   "lat": 37.790413,
   "lng": -122.399345,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/4/6/2/0/600_533177952.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/4/6/2/0/600_533177952.jpeg",
+  "topics": [
+   "AI",
+   "B2B"
+  ]
  },
  {
   "name": "Supabase Builder Day: San Francisco",
@@ -2082,7 +2441,11 @@
   "lng": -122.4034015,
   "venue_visibility": "public",
   "image": "https://images.lumacdn.com/api-uploads/o8/7ca56947-8ef4-47b6-bec5-cb3c73c4fd7f.png",
-  "found_by": "agent"
+  "found_by": "agent",
+  "topics": [
+   "Engineering",
+   "Infrastructure"
+  ]
  },
  {
   "name": "Female Founders Demo Day and Holiday Mixer",
@@ -2104,7 +2467,12 @@
   "lat": 37.79570245936401,
   "lng": -122.40257968896434,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/api-uploads/ya/f3241b15-b6d2-40a3-a6cc-0362886a2d23.png"
+  "image": "https://images.lumacdn.com/api-uploads/ya/f3241b15-b6d2-40a3-a6cc-0362886a2d23.png",
+  "topics": [
+   "Women-focused",
+   "Fundraising / Investing",
+   "AI"
+  ]
  },
  {
   "name": "🚀 Startup Pitch Night SF | Builders for San Francisco",
@@ -2127,7 +2495,10 @@
   "lng": -122.41941550000001,
   "venue_visibility": "public",
   "image": "https://images.lumacdn.com/uploads/jf/14de466a-64f9-4b95-945d-403338f81d0c.png",
-  "found_by": "agent"
+  "found_by": "agent",
+  "topics": [
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "140th SF Hardware Meetup | Holiday Party @ Studio 45",
@@ -2149,7 +2520,10 @@
   "lat": 37.74264955553725,
   "lng": -122.41945080796845,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/g6/4c0476fd-34e5-428c-9745-422a0d57745d.png"
+  "image": "https://images.lumacdn.com/uploads/g6/4c0476fd-34e5-428c-9745-422a0d57745d.png",
+  "topics": [
+   "Hardware"
+  ]
  },
  {
   "name": "Devin Community Meetup",
@@ -2171,7 +2545,11 @@
   "lat": 37.79949721441686,
   "lng": -122.45823925702392,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/c8/a4a64c20-9925-4e71-b765-08f00401ea43.png"
+  "image": "https://images.lumacdn.com/uploads/c8/a4a64c20-9925-4e71-b765-08f00401ea43.png",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Swift Automation with Leo | Bay Area Swift",
@@ -2188,7 +2566,10 @@
   "lat": 37.791164,
   "lng": -122.39735,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/4/4/5/7/600_537077495.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/4/4/5/7/600_537077495.jpeg",
+  "topics": [
+   "Engineering"
+  ]
  },
  {
   "name": "The Great Business Bake Off: an AI Agent Hackathon",
@@ -2210,7 +2591,11 @@
   "lat": 37.78304666826011,
   "lng": -122.40864338360372,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/kc/a2841872-d08a-4ba5-bb5e-feac7947f63a.png"
+  "image": "https://images.lumacdn.com/uploads/kc/a2841872-d08a-4ba5-bb5e-feac7947f63a.png",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Poker Night for B2B Founders",
@@ -2232,7 +2617,10 @@
   "lat": 37.787881932563444,
   "lng": -122.39027597126874,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/41/ba21eda2-e1ef-4c75-b7ea-a63276bc8895.png"
+  "image": "https://images.lumacdn.com/uploads/41/ba21eda2-e1ef-4c75-b7ea-a63276bc8895.png",
+  "topics": [
+   "B2B"
+  ]
  },
  {
   "name": "Bootstrappers Breakfast for San Francisco Startups",
@@ -2249,7 +2637,10 @@
   "lat": 37.78887,
   "lng": -122.40032,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/b/7/1/600_526382929.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/b/7/1/600_526382929.jpeg",
+  "topics": [
+   "Other"
+  ]
  },
  {
   "name": "Durable Agents Hack Day: Agents That Won’t Quit",
@@ -2267,7 +2658,11 @@
   "venue": "AWS Builder Loft, 525 Market St, San Francisco, CA 94105",
   "venue_visibility": "public",
   "image": "https://images.lumacdn.com/uploads/z6/ef2bdc81-8f8d-41ce-a169-cbfedb9bfad0.png",
-  "found_by": "agent"
+  "found_by": "agent",
+  "topics": [
+   "AI",
+   "Engineering"
+  ]
  },
  {
   "name": "Merry Shipmas · San Francisco",
@@ -2293,7 +2688,10 @@
   "lat": 37.7822672,
   "lng": -122.4099607,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/0a/ecd65271-9579-4243-af94-ca60b4376bb1.jpg"
+  "image": "https://images.lumacdn.com/uploads/0a/ecd65271-9579-4243-af94-ca60b4376bb1.jpg",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "AI Hackathon: Sales Copilot AI",
@@ -2309,7 +2707,11 @@
   "lat": 37.77357054219519,
   "lng": -122.42138113648947,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/t8/12f44fbe-858f-4b43-9f09-43dcb7cc7ca9.png"
+  "image": "https://images.lumacdn.com/uploads/t8/12f44fbe-858f-4b43-9f09-43dcb7cc7ca9.png",
+  "topics": [
+   "AI",
+   "GTM"
+  ]
  },
  {
   "name": "Edge Cases by AGI, Inc. #005 with Shuo Yang @ UC Berkeley: FreeToken",
@@ -2331,7 +2733,10 @@
   "lat": 37.76001896075202,
   "lng": -122.43463767424862,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/02/17897303-64ba-4c8e-ad8c-039a00481592.png"
+  "image": "https://images.lumacdn.com/uploads/02/17897303-64ba-4c8e-ad8c-039a00481592.png",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "PondAI Growthathon",
@@ -2347,7 +2752,11 @@
   "lat": 37.773363597111135,
   "lng": -122.41905553370454,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/uploads/ba/315ab204-fb21-415c-8f3b-7f9a9a9fc499.png"
+  "image": "https://images.lumacdn.com/uploads/ba/315ab204-fb21-415c-8f3b-7f9a9a9fc499.png",
+  "topics": [
+   "AI",
+   "GTM"
+  ]
  },
  {
   "name": "Artist Talk: Mario Klingemann & Simon Hudson",
@@ -2370,7 +2779,11 @@
   "lat": 37.4444693,
   "lng": -122.1627873,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/dq/19c78968-d015-434a-8731-240066943b7f.png"
+  "image": "https://images.lumacdn.com/uploads/dq/19c78968-d015-434a-8731-240066943b7f.png",
+  "topics": [
+   "Media / Entertainment",
+   "AI"
+  ]
  },
  {
   "name": "Accelr8 | Dinner + Demo Night",
@@ -2391,7 +2804,10 @@
   "lat": 37.77858012250207,
   "lng": -122.43568039018699,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png"
+  "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png",
+  "topics": [
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Banff Mountain Film Festival World Tour - San Francisco",
@@ -2412,7 +2828,10 @@
   "lat": 37.8018942,
   "lng": -122.4483494,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/gq/041b5623-3912-4e86-a832-5edfc7afaf42.jpg"
+  "image": "https://images.lumacdn.com/uploads/gq/041b5623-3912-4e86-a832-5edfc7afaf42.jpg",
+  "topics": [
+   "Media / Entertainment"
+  ]
  },
  {
   "name": "Women in Tech, Fintech, AI, Startups, Networking Event & Elevator Pitch SF",
@@ -2429,7 +2848,12 @@
   "lat": 37.79418,
   "lng": -122.404396,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/7/5/3/7/600_532410007.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/7/5/3/7/600_532410007.jpeg",
+  "topics": [
+   "Women-focused",
+   "Fintech",
+   "AI"
+  ]
  },
  {
   "name": "Scaling Agentic AI in Drug Discovery",
@@ -2446,7 +2870,11 @@
   "lat": 37.65516,
   "lng": -122.39691,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/d/d/5/9/600_537236665.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/d/d/5/9/600_537236665.jpeg",
+  "topics": [
+   "AI",
+   "Healthcare / Healthtech"
+  ]
  },
  {
   "name": "Products Done. Where's Revenue? (GTM 101 Workshop for Founders)",
@@ -2468,7 +2896,10 @@
   "lat": 37.79455114341379,
   "lng": -122.39796213120884,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/gallery-images/99/d28238b7-6c9e-4012-91ef-3d216f578203.png"
+  "image": "https://images.lumacdn.com/gallery-images/99/d28238b7-6c9e-4012-91ef-3d216f578203.png",
+  "topics": [
+   "GTM"
+  ]
  },
  {
   "name": "AI & Tech Networking Event in San Francisco by Ascent Valley",
@@ -2485,7 +2916,11 @@
   "lat": 37.779285,
   "lng": -122.407394,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/7/9/c/b/600_536971179.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/7/9/c/b/600_536971179.jpeg",
+  "topics": [
+   "AI",
+   "Other"
+  ]
  },
  {
   "name": "Startup & Business Networking in San Francisco",
@@ -2502,7 +2937,11 @@
   "lat": 37.779285,
   "lng": -122.407394,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/7/9/8/f/600_536971119.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/7/9/8/f/600_536971119.jpeg",
+  "topics": [
+   "B2B",
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Startup Pitch Events San Francisco: 5 Founders on Stage",
@@ -2519,7 +2958,10 @@
   "lat": 37.779285,
   "lng": -122.407394,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/7/9/d/7/600_536971191.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/7/9/d/7/600_536971191.jpeg",
+  "topics": [
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Trading Agents Winterhack (Christmas Edition)",
@@ -2545,7 +2987,12 @@
   "lat": 37.7904122,
   "lng": -122.39934480000001,
   "venue_visibility": "public",
-  "image": "https://images.lumacdn.com/uploads/3n/ccb4c328-eb8b-4581-a207-372dc28ea2bb.png"
+  "image": "https://images.lumacdn.com/uploads/3n/ccb4c328-eb8b-4581-a207-372dc28ea2bb.png",
+  "topics": [
+   "AI",
+   "Fintech",
+   "Engineering"
+  ]
  },
  {
   "name": "Bay Area AI War Room - SF Edition - Saturday, 10:00 AM",
@@ -2562,7 +3009,10 @@
   "lat": 37.790485,
   "lng": -122.39953,
   "venue_visibility": "public",
-  "image": "https://secure.meetupstatic.com/photos/event/9/2/d/8/600_526117592.jpeg"
+  "image": "https://secure.meetupstatic.com/photos/event/9/2/d/8/600_526117592.jpeg",
+  "topics": [
+   "AI"
+  ]
  },
  {
   "name": "Accelr8 | Dinner + Demo Night",
@@ -2583,7 +3033,10 @@
   "lat": 37.77762618726071,
   "lng": -122.43522998330519,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png"
+  "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png",
+  "topics": [
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Investor Connect: Pitch & Deal Flow Night | San Francisco",
@@ -2600,7 +3053,10 @@
   "city": "San Francisco",
   "venue_visibility": "public",
   "found_by": "agent",
-  "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197448458%252F2985960207467%252F1%252Foriginal.20261106-184300%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.034%26fp-y%3D0.174%26s%3D3f69bf7a0c66f34b7eb47e697e8ab20f&w=940&q=75"
+  "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197448458%252F2985960207467%252F1%252Foriginal.20261106-184300%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.034%26fp-y%3D0.174%26s%3D3f69bf7a0c66f34b7eb47e697e8ab20f&w=940&q=75",
+  "topics": [
+   "Fundraising / Investing"
+  ]
  },
  {
   "name": "Accelr8 | Dinner + Demo Night",
@@ -2621,6 +3077,9 @@
   "lat": 37.77904491352019,
   "lng": -122.43633467930692,
   "venue_visibility": "guests-only",
-  "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png"
+  "image": "https://images.lumacdn.com/api-uploads/ju/da80de54-400a-4719-8f8b-794596efeb64.png",
+  "topics": [
+   "Fundraising / Investing"
+  ]
  }
 ]
