@@ -435,6 +435,8 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
     <a href="#society">Society</a>
     <a href="#credits">Free Credits</a>
     <a href="#accelerators">Accelerators</a>
+    <a href="#bounties">Bounties</a>
+    <a href="#jobs">Jobs</a>
     <a href="#venues">Where to Work</a>
     <a href="#weather">Weather</a>
     <a href="#news">Tech News</a>
@@ -555,6 +557,11 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
         </div>
         <div class="results" id="creditResults" aria-live="polite"></div>
       </div>
+      <div id="programBlock" hidden>
+        <h3 class="sec-title" style="margin-top:28px">Standing Offers: No Hackathon Required</h3>
+        <div class="accel" id="programList"></div>
+        <p class="accel-src" id="programSrc"></p>
+      </div>
     </section>
 
     <section class="band rv" id="accelerators">
@@ -563,6 +570,22 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
       <p class="lede">YC still takes late applications for two or three weeks after the deadline, and plenty of founder programs read applications all year. Here's who's open right now, and what they write the check&nbsp;for.</p>
       <div class="accel" id="accelList"></div>
       <p class="accel-src">Terms as each program states them; check the program's own page before you apply. List via <a href="https://x.com/AroraBhavyam/status/2121619824564752420" target="_blank" rel="noopener">Bhavyam Arora</a>.</p>
+    </section>
+
+    <section class="band rv" id="bounties" hidden>
+      <div class="kicker">Money · Bounties</div>
+      <h2 class="banner">Get Paid to Ship</h2>
+      <p class="lede">Paid tasks open right now: build it, write it or film it, and collect. Soonest deadline first.</p>
+      <div class="accel" id="bountyList"></div>
+      <p class="accel-src" id="bountySrc"></p>
+    </section>
+
+    <section class="band rv" id="jobs" hidden>
+      <div class="kicker">Classifieds · Help Wanted</div>
+      <h2 class="banner">Help Wanted</h2>
+      <p class="lede">The newest forward-deployed and applied-AI roles in the Bay Area, for when the hackathon project needs a salary.</p>
+      <div class="accel" id="jobList"></div>
+      <p class="accel-src" id="jobSrc"></p>
     </section>
 
     <section class="band rv" id="personas">
@@ -1051,6 +1074,50 @@ function renderAccelerators() {
   </div>`).join("");
 }
 renderAccelerators();
+// ── From colinslist.org: startup programs, bounties and jobs (public/colinslist.json, refreshed by scripts/fetch_colinslist.py) ──
+fetch("colinslist.json").then(r => r.ok ? r.json() : null).then(d => {
+  if (!d) return;
+  const site = "https://colinslist.org";
+  const ok = u => /^https:\/\//.test(u || "");
+  const day = t => new Date(t).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "America/Los_Angeles" });
+  const daysTo = t => Math.round((new Date(new Date(t).toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" })) - new Date(new Date().toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" }))) / 864e5);
+  const row = (url, name, where, check, terms, when, soon) => `<div class="prog">
+    <h3><a href="${esc(url)}" target="_blank" rel="noopener">${esc(name)} ↗</a><span class="where">${esc(where)}</span></h3>
+    <div class="check">${esc(check)}</div>
+    <div class="terms">${esc(terms)}</div>
+    ${when ? `<span class="when${soon ? " soon" : ""}">${esc(when)}</span>` : "<span></span>"}
+  </div>`;
+  const more = (path, label) => `<a href="${site}${path}" target="_blank" rel="noopener">${esc(label)} →</a>`;
+
+  const progs = (d.programs?.items || []).filter(p => ok(p.url));
+  if (progs.length) {
+    $("#programList").innerHTML = progs.map(p => row(p.url, p.name, p.category, "", p.offer + (p.who ? " " + p.who : ""), "", false)).join("");
+    $("#programSrc").innerHTML = `Offers as each company states them${d.programs.checked ? `, checked ${esc(d.programs.checked)}` : ""}; confirm the terms before you count on them. ${more("/startup-programs", `All ${d.programs.total} startup programs on colinslist`)}`;
+    $("#programBlock").hidden = false;
+  }
+
+  const open = (d.bounties?.items || []).filter(b => ok(b.url) && !(b.deadline && daysTo(b.deadline) < 0));
+  if (open.length) {
+    $("#bountyList").innerHTML = open.map(b => {
+      const left = b.deadline ? daysTo(b.deadline) : null;
+      const when = left === null ? "Open-ended" : left === 0 ? "Due today" : left === 1 ? "Due tomorrow" : `Due ${day(b.deadline)}`;
+      return row(b.url, b.title, b.sponsor, b.reward, `Via ${b.source}`, when, left !== null && left <= 7);
+    }).join("");
+    $("#bountySrc").innerHTML = `Listed by the sites that run them; rewards and deadlines are theirs. ${more("/bounties", `All ${d.bounties.total} open bounties on colinslist, ${d.bounties.bugs} of them bug bounties`)}`;
+    $("#bounties").hidden = false;
+  }
+
+  const roles = (d.jobs?.items || []).filter(j => ok(j.url));
+  if (roles.length) {
+    $("#jobList").innerHTML = roles.map(j => {
+      const ago = j.posted ? -daysTo(j.posted) : null;
+      const when = ago === null ? "" : ago <= 0 ? "Posted today" : ago === 1 ? "Yesterday" : `${ago} days ago`;
+      return row(j.url, j.title, j.company, (j.locations || [])[0] || "", [(j.locations || []).slice(1).join(", "), j.remote ? "Remote possible" : ""].filter(Boolean).join(" · "), when, ago !== null && ago <= 1);
+    }).join("");
+    $("#jobSrc").innerHTML = `${more("/jobs", `All ${d.jobs.bay} Bay Area roles, and ${d.jobs.total} in total, on colinslist`)}`;
+    $("#jobs").hidden = false;
+  }
+}).catch(() => {});
 // ── Markets tape: NVIDIA, AMD, Meta, SpaceX and friends ──
 async function loadTickers() {
   let quotes = [];
@@ -1075,7 +1142,7 @@ fetch("agent.json").then(r => r.ok ? r.json() : null).then(a => {
 }).catch(() => {});
 // ── Page button: current page and section, with a menu of all sections ──
 (function () {
-  const PAGES = [["front", "Front Page"], ["weather", "Weather"], ["todayBand", "Today"], ["tonightBand", "Tonight"], ["news", "Tech News"], ["credits", "Free Credits"], ["accelerators", "Accelerators"],
+  const PAGES = [["front", "Front Page"], ["weather", "Weather"], ["todayBand", "Today"], ["tonightBand", "Tonight"], ["news", "Tech News"], ["credits", "Free Credits"], ["accelerators", "Accelerators"], ["bounties", "Bounties"], ["jobs", "Jobs"],
     ["personas", "Sign Up"], ["venues", "Where to Work"], ["listings", "Next 10 Days"], ["demos", "Demo Days"], ["society", "Society"], ["artifacts", "#buildweek"]]
     .filter(([id]) => document.getElementById(id)).map(([id, name], i) => ({ id, name, n: "A" + (i + 1), el: document.getElementById(id) }));
   const box = $("#pager"), btn = box.querySelector("button"), menu = $("#pagerMenu");

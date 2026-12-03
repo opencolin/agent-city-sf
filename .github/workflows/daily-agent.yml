@@ -42,12 +42,16 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/fetch_repos.py
 
+      - name: Refresh the colinslist slices
+        continue-on-error: true   # colinslist being down must not block the events update
+        run: python3 scripts/fetch_colinslist.py
+
       - name: Commit and push
         if: ${{ !inputs.dry_run }}
         run: |
           git config user.name "buildweek-agent"
           git config user.email "buildweek-agent@users.noreply.github.com"
-          git add public/events.json public/social.json public/agent.json public/repos.json
+          git add public/events.json public/social.json public/agent.json public/repos.json public/colinslist.json
           if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
           added=$(python3 -c "import json;print(len(json.load(open('public/agent.json'))['added']))")
           git commit -m "Daily agent: $added new events ($(TZ=America/Los_Angeles date +%Y-%m-%d))"
