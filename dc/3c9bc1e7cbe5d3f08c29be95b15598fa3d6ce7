@@ -1,0 +1,27 @@
+.github/workflows/daily-agent.yml
+  s_5223872918bdc2::t_e769e084195c3d 45-48,54
+public/colinslist.json
+  s_5223872918bdc2::t_38d3b479e0aeed 1-68,76-276,278
+  s_5223872918bdc2::t_e769e084195c3d 69-75,277
+scripts/fetch_colinslist.py
+  s_5223872918bdc2::t_e769e084195c3d 62-69
+  s_5223872918bdc2::t_38d3b479e0aeed 1-61,70-112
+public/index.html
+  s_5223872918bdc2::t_e769e084195c3d 438-439,560-564,575-590,1077-1120,1145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dc3c9bc1e7cbe5d3f08c29be95b15598fa3d6ce7",
+  "prompts": {},
+  "sessions": {
+    "s_5223872918bdc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3804b475-5484-43ec-8ccd-cc9c939c5c25",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
