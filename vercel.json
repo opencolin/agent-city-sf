@@ -2,7 +2,28 @@
   "buildCommand": "",
   "outputDirectory": "public",
   "framework": null,
+  "functions": {
+    "api/data.js": {
+      "includeFiles": "public/fallback/**"
+    }
+  },
   "rewrites": [
+    {
+      "source": "/events.json",
+      "destination": "/api/data?file=events"
+    },
+    {
+      "source": "/colinslist.json",
+      "destination": "/api/data?file=colinslist"
+    },
+    {
+      "source": "/agent.json",
+      "destination": "/api/data?file=agent"
+    },
+    {
+      "source": "/social.json",
+      "destination": "/api/data?file=social"
+    },
     {
       "source": "/klamath",
       "destination": "/map.html"

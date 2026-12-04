@@ -1,4 +1,16 @@
 {
   "private": true,
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@trigger.dev/build": "^4.9.1",
+    "@trigger.dev/python": "^4.9.1",
+    "@trigger.dev/sdk": "^4.9.1",
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
 }

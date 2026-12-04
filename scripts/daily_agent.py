@@ -36,11 +36,12 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+from paths import DATA  # noqa: E402
 from fetch_calendars import BAY, PT, UA, is_dupe, kind_of, row, web_link  # noqa: E402
 
-EVENTS = ROOT / "public" / "events.json"
-SOCIAL = ROOT / "public" / "social.json"
-REPORT = ROOT / "public" / "agent.json"
+EVENTS = DATA / "events.json"
+SOCIAL = DATA / "social.json"
+REPORT = DATA / "agent.json"
 DAYS = 30
 DRY = "--dry-run" in sys.argv
 TODAY = dt.datetime.now(PT).date()

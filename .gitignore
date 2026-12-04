@@ -9,3 +9,5 @@ public/map.png
 public/labels.json
 .vercel
 .env*
+node_modules/
+.trigger/
