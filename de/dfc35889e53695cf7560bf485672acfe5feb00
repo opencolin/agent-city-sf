@@ -1,0 +1,63 @@
+pipeline/roundtrip.mjs
+  s_395e7686b1d2f1::t_5b9935b69ed6d6 1-10
+api/data.js
+  s_395e7686b1d2f1::t_0c1c0468264c46 1-42
+pipeline/compare.mjs
+  s_395e7686b1d2f1::t_a1b6cafcf5b2f7 1-9,11-12,15-46
+  s_395e7686b1d2f1::t_a78059fac847ea 10,13-14
+scripts/daily_agent.py
+  s_395e7686b1d2f1::t_78b3e7e69076f0 39,42-44
+pipeline/prove.mjs
+  s_395e7686b1d2f1::t_f492e492421054 1-32
+scripts/fetch_covers.py
+  s_395e7686b1d2f1::t_78b3e7e69076f0 17-19
+scripts/fetch_colinslist.py
+  s_395e7686b1d2f1::t_78b3e7e69076f0 12-14
+scripts/fetch_venues.py
+  s_395e7686b1d2f1::t_78b3e7e69076f0 14-16
+pipeline/store.mjs
+  s_395e7686b1d2f1::t_a1b6cafcf5b2f7 1-105
+scripts/fetch_calendars.py
+  s_395e7686b1d2f1::t_78b3e7e69076f0 19-21
+scripts/paths.py
+  s_395e7686b1d2f1::t_78b3e7e69076f0 1-5
+package.json
+  s_395e7686b1d2f1::t_77780f76c0ad4d 3-15
+scripts/fetch_events.py
+  s_395e7686b1d2f1::t_78b3e7e69076f0 14-16
+pipeline/local.mjs
+  s_395e7686b1d2f1::t_a1b6cafcf5b2f7 1-28
+.gitignore
+  s_395e7686b1d2f1::t_78b3e7e69076f0 12-13
+trigger/jobs.ts
+  s_395e7686b1d2f1::t_0c1c0468264c46 1-57,59-63
+  s_395e7686b1d2f1::t_cd4dd4a5936d48 58
+trigger.config.ts
+  s_395e7686b1d2f1::t_0c1c0468264c46 1-28
+tsconfig.json
+  s_395e7686b1d2f1::t_0c1c0468264c46 1
+pipeline/steps.mjs
+  s_395e7686b1d2f1::t_a1b6cafcf5b2f7 1-38
+package-lock.json
+  s_395e7686b1d2f1::t_be53ca886b4d36 1-2026
+pipeline/setup.mjs
+  s_395e7686b1d2f1::t_6aaa139399b8df 1-32
+pipeline/setup.sql
+  s_395e7686b1d2f1::t_7705e981005ed0 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dedfc35889e53695cf7560bf485672acfe5feb00",
+  "prompts": {},
+  "sessions": {
+    "s_395e7686b1d2f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "83bb902a-ed88-4913-999f-3beb434506e6",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
