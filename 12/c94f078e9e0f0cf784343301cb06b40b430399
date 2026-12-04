@@ -1,0 +1,19 @@
+pipeline/verify.mjs
+  s_395e7686b1d2f1::t_660927c3d1755f 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "12c94f078e9e0f0cf784343301cb06b40b430399",
+  "prompts": {},
+  "sessions": {
+    "s_395e7686b1d2f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "83bb902a-ed88-4913-999f-3beb434506e6",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
