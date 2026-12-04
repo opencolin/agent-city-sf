@@ -1,0 +1,25 @@
+api/data.js
+  s_395e7686b1d2f1::t_1ea024f0887d53 6-7,36-40,44
+pipeline/compare.mjs
+  s_395e7686b1d2f1::t_e5aafa3a117046 20-21
+pipeline/setup.mjs
+  s_395e7686b1d2f1::t_bef86016349085 32-34
+vercel.json
+  s_395e7686b1d2f1::t_995751cfe2baf9 5-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e16091cba3fdb3a57af122d2fbecd7d48190b833",
+  "prompts": {},
+  "sessions": {
+    "s_395e7686b1d2f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "83bb902a-ed88-4913-999f-3beb434506e6",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
