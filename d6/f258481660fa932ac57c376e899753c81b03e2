@@ -1,0 +1,47 @@
+scripts/fetch_events.py
+  s_395e7686b1d2f1::t_96b359cda4cad7 72
+trigger.config.ts
+  s_395e7686b1d2f1::t_a96f63acab14b3 6
+.github/workflows/daily-agent.yml
+  s_395e7686b1d2f1::t_f5223c20c4af7a 1-5,13,30-37,41-42
+pipeline/verify.mjs
+  s_395e7686b1d2f1::t_a96f63acab14b3 5,7-8,17
+pipeline/setup.mjs
+  s_395e7686b1d2f1::t_a96f63acab14b3 8,32-39
+pipeline/store.mjs
+  s_395e7686b1d2f1::t_a96f63acab14b3 10,100
+api/data.js
+  s_395e7686b1d2f1::t_a96f63acab14b3 1-5,34,36
+pipeline/local.mjs
+  s_395e7686b1d2f1::t_a96f63acab14b3 1-2,23
+pipeline/setup.sql
+  s_395e7686b1d2f1::t_a96f63acab14b3 40-45
+trigger/jobs.ts
+  s_395e7686b1d2f1::t_a96f63acab14b3 8-10,30-31,47-48,56
+pipeline/prove.mjs
+  s_395e7686b1d2f1::t_f5223c20c4af7a 20-31
+pipeline/compare.mjs
+  s_395e7686b1d2f1::t_a96f63acab14b3 1-4,6,10-12,14-15,17-21,28,35,37,47
+vercel.json
+  s_395e7686b1d2f1::t_a96f63acab14b3 6-21
+pipeline/README.md
+  s_395e7686b1d2f1::t_f5223c20c4af7a 1-36
+scripts/paths.py
+  s_395e7686b1d2f1::t_a96f63acab14b3 1,5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d6f258481660fa932ac57c376e899753c81b03e2",
+  "prompts": {},
+  "sessions": {
+    "s_395e7686b1d2f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "83bb902a-ed88-4913-999f-3beb434506e6",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
