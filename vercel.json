@@ -4,6 +4,22 @@
   "framework": null,
   "rewrites": [
     {
+      "source": "/events.json",
+      "destination": "/api/data?file=events"
+    },
+    {
+      "source": "/colinslist.json",
+      "destination": "/api/data?file=colinslist"
+    },
+    {
+      "source": "/agent.json",
+      "destination": "/api/data?file=agent"
+    },
+    {
+      "source": "/social.json",
+      "destination": "/api/data?file=social"
+    },
+    {
       "source": "/klamath",
       "destination": "/map.html"
     },

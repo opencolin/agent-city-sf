@@ -5,7 +5,7 @@ import { randomBytes } from "node:crypto";
 import fs from "node:fs";
 import pg from "pg";
 
-const ROLES = { bw_shadow: "BUILDWEEK_PIPELINE_DATABASE_URL", bw_reader: "BUILDWEEK_READ_DATABASE_URL" };
+const ROLES = { bw_shadow: "BUILDWEEK_PIPELINE_DATABASE_URL", bw_reader: "BUILDWEEK_READ_DATABASE_URL", bw_live: "BUILDWEEK_LIVE_DATABASE_URL" };
 const ENV = new URL("../.env.local", import.meta.url);
 const owner = process.env.OWNER_DATABASE_URL;
 if (!owner) throw new Error("OWNER_DATABASE_URL is not set");
@@ -29,4 +29,12 @@ for (const [role, name] of Object.entries(ROLES)) {
 fs.writeFileSync(ENV, lines.join("\n") + "\n", { mode: 0o600 });
 await db.query(fs.readFileSync(new URL("./setup.sql", import.meta.url), "utf8"));
 console.log("schemas and grants in place");
+// First switch-over only: start the live copy from the shadow copy, which has been checked.
+if ((await db.query("SELECT count(*)::int AS n FROM buildweek.files")).rows[0].n === 0) {
+  await db.query("BEGIN");
+  await db.query("INSERT INTO buildweek.files SELECT * FROM buildweek_shadow.files");
+  const n = (await db.query("INSERT INTO buildweek.rows SELECT * FROM buildweek_shadow.rows")).rowCount;
+  await db.query("COMMIT");
+  console.log(`live copy was empty: started it from the shadow copy (${n} rows)`);
+}
 await db.end();

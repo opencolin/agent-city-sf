@@ -3,7 +3,7 @@ import { pythonExtension } from "@trigger.dev/python/extension";
 import { defineConfig } from "@trigger.dev/sdk";
 
 // The one database address the tasks need. Everything else (API keys) is added by hand in the dashboard.
-const DATABASE = "BUILDWEEK_PIPELINE_DATABASE_URL";
+const DATABASE = "BUILDWEEK_LIVE_DATABASE_URL";
 
 export default defineConfig({
   project: "proj_opyrqmreihdmddfjqqzb",

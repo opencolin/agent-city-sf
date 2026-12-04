@@ -1,4 +1,5 @@
-// The same steps the Trigger.dev tasks run, on this computer, against the shadow copy:
+// The old pipeline: the same steps the Trigger.dev tasks run, started by the GitHub workflow (or by hand),
+// writing the shadow copy. It runs as bw_shadow, which cannot write the live data, and as nobody else.
 //   set -a; . ./.env.local; set +a; node pipeline/local.mjs [daily-agent] [colinslist] [compare]
 import { spawn } from "node:child_process";
 import { compare, print } from "./compare.mjs";
@@ -19,7 +20,7 @@ const wanted = process.argv.slice(2).length ? process.argv.slice(2) : [...Object
 const target = await connect(LOGIN);
 try {
   for (const name of wanted) {
-    if (name === "compare") { const r = await compare(target); print(r); if (r.problems.length) process.exitCode = 1; continue; }
+    if (name === "compare") { const r = await compare(target.db); print(r); if (r.problems.length) process.exitCode = 1; continue; }
     const t = Date.now();
     console.log(`\n== ${name}`);
     await runJob(name, target, runPython);

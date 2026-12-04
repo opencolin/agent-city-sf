@@ -37,3 +37,9 @@ GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA buildweek_shadow TO
 -- bw_reader: the website's login. Reads live, writes nothing.
 GRANT USAGE ON SCHEMA buildweek TO bw_reader;
 GRANT SELECT ON ALL TABLES IN SCHEMA buildweek TO bw_reader;
+
+-- bw_live: the live pipeline. Changes rows in the live copy; owns nothing, so it cannot drop or alter.
+-- It reads the shadow copy for the daily compare.
+GRANT USAGE ON SCHEMA buildweek, buildweek_shadow TO bw_live;
+GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA buildweek TO bw_live;
+GRANT SELECT ON ALL TABLES IN SCHEMA buildweek_shadow TO bw_live;

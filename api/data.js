@@ -1,8 +1,8 @@
-// Vercel function: GET /api/data?file=events
-// A data file (events, colinslist, agent, social) from the database, in the same shape as the committed
-// public/<file>.json. If the database isn't configured, is down, or has no copy, the committed file is
-// served instead, so the page never depends on the database being up. Cached at the edge for 5 minutes.
-// Set BUILDWEEK_DATA_FROM=file in Vercel to serve only the committed files (the undo switch).
+// Vercel function: GET /api/data?file=events, reached as /events.json (see the rewrites in vercel.json).
+// A data file (events, colinslist, agent, social) from the database, in the shape the page has always read.
+// If the database isn't configured, is down, or has no copy, the last committed copy in public/fallback/
+// is served instead, so the page never depends on the database being up. Cached at the edge for 5 minutes.
+// Set BUILDWEEK_DATA_FROM=file in Vercel to serve only the committed copies.
 import pg from "pg";
 import { FILES, join } from "../pipeline/store.mjs";
 
@@ -31,9 +31,9 @@ export default async function handler(req, res) {
     res.setHeader("Cache-Control", "public, s-maxage=300, stale-while-revalidate=3600");
     return res.status(200).json(data.json);
   }
-  // The committed copy, from this same deployment.
+  // The committed copy, from this same deployment. It stops changing once the database is the live copy.
   const host = req.headers["x-forwarded-host"] || req.headers.host;
-  const r = await fetch(`https://${host}/${file}.json`);
+  const r = await fetch(`https://${host}/fallback/${file}.json`);
   if (!r.ok) return res.status(502).json({ error: "no data" });
   res.setHeader("x-data-source", "file");
   res.setHeader("Cache-Control", "public, s-maxage=60, stale-while-revalidate=600");

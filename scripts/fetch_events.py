@@ -69,7 +69,7 @@ def main():
                 "kind": "social" if social else events.get(e["link"], {}).get("kind", "talk" if kind == "social" else kind),
             }
         print(f"  {n:3d} Bay Area events for {q!r}")
-    rows = sorted((e for e in events.values() if web_link(e["link"])), key=lambda e: (e["date"], e["time"] or ""))
+    rows = sorted((e for e in events.values() if web_link(e["link"])), key=lambda e: (e["date"], e.get("time") or ""))
     OUT.write_text(json.dumps(rows, indent=1, ensure_ascii=False))
     print(f"{len(rows)} events -> {OUT}")
 

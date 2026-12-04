@@ -17,6 +17,18 @@ for (const [name, tests] of Object.entries({
     ["read colinslist listings", "SELECT count(*) FROM public.listings"],
     ["read colinslist users", "SELECT count(*) FROM public.users"],
   ],
+  BUILDWEEK_LIVE_DATABASE_URL: [
+    ["read live", "SELECT count(*) FROM buildweek.rows"],
+    ["write live", "INSERT INTO buildweek.files (file, doc) VALUES ('proof', '{}')"],
+    ["clean up live", "DELETE FROM buildweek.files WHERE file = 'proof'"],
+    ["alter live table", "ALTER TABLE buildweek.rows ADD COLUMN x int"],
+    ["drop live table", "DROP TABLE buildweek.rows"],
+    ["truncate live table", "TRUNCATE buildweek.rows"],
+    ["create a table in live", "CREATE TABLE buildweek.t (x int)"],
+    ["read shadow", "SELECT count(*) FROM buildweek_shadow.rows"],
+    ["write shadow", "DELETE FROM buildweek_shadow.rows"],
+    ["read colinslist users", "SELECT count(*) FROM public.users"],
+  ],
   BUILDWEEK_READ_DATABASE_URL: [
     ["read live", "SELECT count(*) FROM buildweek.rows"],
     ["insert into live", "INSERT INTO buildweek.files (file, doc) VALUES ('proof', '{}')"],

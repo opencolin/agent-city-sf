@@ -1,19 +1,16 @@
-# The Build Week daily agent: refreshes events, finds missing ones with Tavily and AIsa,
-# and commits the changes, which redeploys buildweek.ai. Runs on a Tenki runner.
-name: Daily agent
+# The old pipeline, kept running beside the live one. It does the same work as the Trigger.dev tasks
+# (trigger/jobs.ts) but writes the shadow copy in the database (schema buildweek_shadow) and commits
+# nothing. Its login, bw_shadow, cannot write the live data, and the run refuses any other login.
+# The daily-compare task on Trigger.dev checks the live copy against what this writes.
+name: Daily agent (shadow)
 
 on:
   schedule:
     - cron: "20 12 * * *"   # 4:20 AM Pacific in winter (5:20 AM in summer); GitHub cron is UTC
   workflow_dispatch:
-    inputs:
-      dry_run:
-        description: "Discover and log only, commit nothing"
-        type: boolean
-        default: false
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: daily-agent
@@ -30,35 +27,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run the agent
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install the database client
+        run: npm ci --omit=dev
+
+      - name: Run the agent and the colinslist refresh into the shadow copy
         env:
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           AISA_API_KEY: ${{ secrets.AISA_API_KEY }}
-        run: python3 scripts/daily_agent.py ${{ inputs.dry_run && '--dry-run' || '' }}
-
-      - name: Refresh open-source repos
-        continue-on-error: true   # a GitHub API hiccup must not block the events update
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: python3 scripts/fetch_repos.py
-
-      - name: Refresh the colinslist slices
-        continue-on-error: true   # colinslist being down must not block the events update
-        run: python3 scripts/fetch_colinslist.py
-
-      - name: Commit and push
-        if: ${{ !inputs.dry_run }}
-        run: |
-          git config user.name "buildweek-agent"
-          git config user.email "buildweek-agent@users.noreply.github.com"
-          git add public/events.json public/social.json public/agent.json public/repos.json public/colinslist.json
-          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
-          added=$(python3 -c "import json;print(len(json.load(open('public/agent.json'))['added']))")
-          git commit -m "Daily agent: $added new events ($(TZ=America/Los_Angeles date +%Y-%m-%d))"
-          git pull --rebase origin main
-          git push origin HEAD:main
-
-      - name: Summary
-        if: always()
-        run: |
-          [ -f public/agent.json ] && python3 -c "import json;print('\n'.join(json.load(open('public/agent.json'))['log']))" >> "$GITHUB_STEP_SUMMARY" || true
+          BUILDWEEK_PIPELINE_DATABASE_URL: ${{ secrets.BUILDWEEK_PIPELINE_DATABASE_URL }}
+        run: node pipeline/local.mjs daily-agent colinslist

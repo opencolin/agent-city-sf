@@ -7,7 +7,7 @@ export const SITE = "https://buildweek.ai";
 // Which schema each login writes. A run names the login it expects and refuses to go on as any other.
 export const LOGINS = {
   bw_shadow: { schema: "buildweek_shadow", env: "BUILDWEEK_PIPELINE_DATABASE_URL" },
-  bw_live: { schema: "buildweek", env: "BUILDWEEK_LIVE_DATABASE_URL" },
+  bw_live: { schema: "buildweek", env: "BUILDWEEK_LIVE_DATABASE_URL" },  // changes rows; can't drop or alter
   bw_reader: { schema: "buildweek", env: "BUILDWEEK_READ_DATABASE_URL" },
 };
 
@@ -97,7 +97,7 @@ export async function writeFile({ db, schema }, file, json) {
   return rows.length;
 }
 
-/** A data file as the live site serves it today (the committed copy). */
+/** A data file as the live site serves it. */
 export async function siteFile(file) {
   const res = await fetch(`${SITE}/${file}.json`, { signal: AbortSignal.timeout(20000), redirect: "error" });
   if (!res.ok) throw new Error(`${SITE}/${file}.json answered ${res.status}`);
