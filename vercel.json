@@ -2,6 +2,11 @@
   "buildCommand": "",
   "outputDirectory": "public",
   "framework": null,
+  "functions": {
+    "api/data.js": {
+      "includeFiles": "public/fallback/**"
+    }
+  },
   "rewrites": [
     {
       "source": "/events.json",

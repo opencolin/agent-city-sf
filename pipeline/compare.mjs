@@ -17,7 +17,8 @@ export async function compare(db, { maxAgeHours = 36, maxDrift = 0.05 } = {}) {
     if (!live) { report.problems.push(`${file}: no live copy`); continue; }
     if (entry.new.ageHours > maxAgeHours) report.problems.push(`${file}: the live copy is ${entry.new.ageHours} h old (limit ${maxAgeHours})`);
     if (!old) { report.problems.push(`${file}: no copy from the old pipeline to compare with`); continue; }
-    if (entry.old.ageHours > maxAgeHours) report.notes.push(`${file}: the old pipeline's copy is ${entry.old.ageHours} h old, so the comparison is against stale data`);
+    // A stale baseline makes "no drift" meaningless, so it is a problem too, not a pass.
+    if (entry.old.ageHours > maxAgeHours) report.problems.push(`${file}: the old pipeline's copy is ${entry.old.ageHours} h old (limit ${maxAgeHours}), so there is nothing current to compare with`);
     const a = split(file, old.json).rows, b = split(file, live.json).rows;
     for (const section of FILES[file].sections) {
       const x = a.filter(r => r.section === section), y = b.filter(r => r.section === section);

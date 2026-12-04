@@ -29,8 +29,9 @@ for (const [role, name] of Object.entries(ROLES)) {
 fs.writeFileSync(ENV, lines.join("\n") + "\n", { mode: 0o600 });
 await db.query(fs.readFileSync(new URL("./setup.sql", import.meta.url), "utf8"));
 console.log("schemas and grants in place");
-// First switch-over only: start the live copy from the shadow copy, which has been checked.
-if ((await db.query("SELECT count(*)::int AS n FROM buildweek.files")).rows[0].n === 0) {
+// Only when asked (--seed-live), and only into an empty live copy: start it from the shadow copy.
+// Check the shadow copy first (node pipeline/verify.mjs); this was done once, at switch-over.
+if (process.argv.includes("--seed-live") && (await db.query("SELECT count(*)::int AS n FROM buildweek.files")).rows[0].n === 0) {
   await db.query("BEGIN");
   await db.query("INSERT INTO buildweek.files SELECT * FROM buildweek_shadow.files");
   const n = (await db.query("INSERT INTO buildweek.rows SELECT * FROM buildweek_shadow.rows")).rowCount;

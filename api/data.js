@@ -3,6 +3,8 @@
 // If the database isn't configured, is down, or has no copy, the last committed copy in public/fallback/
 // is served instead, so the page never depends on the database being up. Cached at the edge for 5 minutes.
 // Set BUILDWEEK_DATA_FROM=file in Vercel to serve only the committed copies.
+import fs from "node:fs/promises";
+import path from "node:path";
 import pg from "pg";
 import { FILES, join } from "../pipeline/store.mjs";
 
@@ -31,12 +33,13 @@ export default async function handler(req, res) {
     res.setHeader("Cache-Control", "public, s-maxage=300, stale-while-revalidate=3600");
     return res.status(200).json(data.json);
   }
-  // The committed copy, from this same deployment. It stops changing once the database is the live copy.
-  const host = req.headers["x-forwarded-host"] || req.headers.host;
-  const r = await fetch(`https://${host}/fallback/${file}.json`);
-  if (!r.ok) return res.status(502).json({ error: "no data" });
+  // The committed copy, read from this deployment's own files (bundled by "includeFiles" in vercel.json).
+  // Never fetched by address: the request's Host header is not something to build a URL from.
+  let text;
+  try { text = await fs.readFile(path.join(process.cwd(), "public", "fallback", `${file}.json`), "utf8"); }
+  catch (err) { return res.status(502).json({ error: "no data" }); }
   res.setHeader("x-data-source", "file");
   res.setHeader("Cache-Control", "public, s-maxage=60, stale-while-revalidate=600");
   res.setHeader("content-type", "application/json; charset=utf-8");
-  return res.status(200).send(await r.text());
+  return res.status(200).send(text);
 }
