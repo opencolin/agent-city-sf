@@ -11,7 +11,9 @@ import urllib.request
 
 from fetch_calendars import is_dupe, kind_of, web_link
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "public" / "events.json"
+from paths import DATA  # noqa: E402
+
+OUT = DATA / "events.json"
 API = "https://eventhunt.ai/api/ask/public"
 BAY = re.compile(r"San Francisco|Berkeley|Oakland|Palo Alto|Mountain View|Sunnyvale|San Jose|Menlo|Redwood|San Mateo", re.I)
 

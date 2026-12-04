@@ -9,7 +9,9 @@ import json, pathlib, re, sys, urllib.request
 from datetime import datetime, timezone
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OUT = ROOT / "public" / "colinslist.json"
+from paths import DATA  # noqa: E402
+
+OUT = DATA / "colinslist.json"
 SITE = "https://colinslist.org"
 PROGRAMS_SRC = ROOT.parent / "colinslist" / "client" / "src" / "data" / "startupPrograms.ts"
 MAX_BYTES = 8 * 1024 * 1024

@@ -16,7 +16,9 @@ import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "public" / "events.json"
+from paths import DATA  # noqa: E402
+
+OUT = DATA / "events.json"
 UA = {"user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"}
 PT = ZoneInfo("America/Los_Angeles")
 DAYS = 30

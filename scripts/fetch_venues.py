@@ -11,7 +11,9 @@ import sys
 import time
 import urllib.request
 
-EVENTS = pathlib.Path(__file__).resolve().parent.parent / "public" / "events.json"
+from paths import DATA  # noqa: E402
+
+EVENTS = DATA / "events.json"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
 
 

@@ -1,0 +1,42 @@
+// Vercel function: GET /api/data?file=events
+// A data file (events, colinslist, agent, social) from the database, in the same shape as the committed
+// public/<file>.json. If the database isn't configured, is down, or has no copy, the committed file is
+// served instead, so the page never depends on the database being up. Cached at the edge for 5 minutes.
+// Set BUILDWEEK_DATA_FROM=file in Vercel to serve only the committed files (the undo switch).
+import pg from "pg";
+import { FILES, join } from "../pipeline/store.mjs";
+
+const SCHEMA = "buildweek";
+
+async function fromDatabase(file) {
+  if (!process.env.BUILDWEEK_READ_DATABASE_URL || process.env.BUILDWEEK_DATA_FROM === "file") return null;
+  const db = new pg.Client({ connectionString: process.env.BUILDWEEK_READ_DATABASE_URL, connectionTimeoutMillis: 4000, statement_timeout: 4000 });
+  await db.connect();
+  try {
+    const head = (await db.query(`SELECT doc, refreshed_at FROM ${SCHEMA}.files WHERE file = $1`, [file])).rows[0];
+    if (!head) return null;
+    const rows = (await db.query(`SELECT section, position, data FROM ${SCHEMA}.rows WHERE file = $1`, [file])).rows;
+    return { json: join(file, head.doc, rows), at: head.refreshed_at };
+  } finally { await db.end(); }
+}
+
+export default async function handler(req, res) {
+  const file = String(req.query.file || "");
+  if (!Object.hasOwn(FILES, file)) return res.status(404).json({ error: "unknown file" });
+  let data = null;
+  try { data = await fromDatabase(file); } catch (err) { console.error(`data: database read failed for ${file}:`, err?.code || err?.name); }
+  if (data) {
+    res.setHeader("x-data-source", "database");
+    res.setHeader("x-data-refreshed", new Date(data.at).toISOString());
+    res.setHeader("Cache-Control", "public, s-maxage=300, stale-while-revalidate=3600");
+    return res.status(200).json(data.json);
+  }
+  // The committed copy, from this same deployment.
+  const host = req.headers["x-forwarded-host"] || req.headers.host;
+  const r = await fetch(`https://${host}/${file}.json`);
+  if (!r.ok) return res.status(502).json({ error: "no data" });
+  res.setHeader("x-data-source", "file");
+  res.setHeader("Cache-Control", "public, s-maxage=60, stale-while-revalidate=600");
+  res.setHeader("content-type", "application/json; charset=utf-8");
+  return res.status(200).send(await r.text());
+}
