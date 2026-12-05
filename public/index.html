@@ -154,6 +154,17 @@ nav.sections a:hover { text-decoration: underline; }
   #hackList, #brunchList { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
   #brunchCol .ad { margin-top: 18px; }
 }
+/* Featured event: a flyer beside its story, at the top of the lead column. Removed by date once it's over. */
+.feature { container-type: inline-size; padding-bottom: 18px; margin-bottom: 18px; border-bottom: 3px double var(--rule); }
+.feature-in { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 20px; align-items: center; }
+.feature .flyer { display: block; aspect-ratio: 1; overflow: hidden; background: #0d1414; }
+.feature .flyer img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.feature .hl { font-size: clamp(22px, 5cqi, 30px); font-weight: 800; line-height: 1.08; letter-spacing: -.01em; }
+.feature .dek { font-size: 16px; margin-top: 8px; }
+.feature .facts { font-family: var(--sans); font-size: 12px; color: var(--mute); margin-top: 8px; }
+.feature .acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+@container (max-width: 520px) { .feature-in { grid-template-columns: minmax(0, 150px) minmax(0, 1fr); gap: 14px; align-items: start; } .feature .dek { font-size: 15px; } }
+@container (max-width: 380px) { .feature-in { grid-template-columns: 1fr; } .feature .flyer { max-width: 260px; } }
 .lead .hl { font-size: clamp(30px, 3.6vw, 46px); font-weight: 800; letter-spacing: -.01em; line-height: 1.06; }
 .lead .dek { font-size: 18px; margin-top: 10px; }
 .figure { display: block; margin: 16px 0 6px; position: relative; overflow: hidden; background: #2e93dc; aspect-ratio: 16 / 9; }
@@ -455,6 +466,20 @@ footer .fm { font-family: var(--mast); font-weight: 400; font-size: 26px; color:
       </section>
 
       <section class="lead">
+        <!-- Featured event. data-until is the last day it shows (Pacific). -->
+        <article class="feature" id="feature" data-until="2026-12-19"><div class="feature-in">
+          <a class="flyer" href="https://luma.com/5623x3ae" target="_blank" rel="noopener"><img src="merry-shipmas.jpg" width="640" height="640" alt="Merry Shipmas flyer: a raven in a red jacket at a microphone. December 12 to 19, San Francisco kickoff Saturday December 12."></a>
+          <div>
+            <div class="kicker live">Featured Hackathon · Dec 12–19</div>
+            <a href="https://merryshipmas.com/" target="_blank" rel="noopener"><h2 class="hl">Merry Shipmas: Ship an App, Find Your First Users in 7 Days</h2></a>
+            <p class="dek">NERDCONF's Christmas hackathon runs a full week. It kicks off in San Francisco on Saturday, December 12, and carries on online and in New York, London, Bengaluru and Mar del Plata.</p>
+            <div class="facts">San Francisco kickoff: Sat, Dec 12 · 10 AM–6 PM · Hosted by NERDCONF</div>
+            <div class="acts">
+              <a class="btn solid" href="https://luma.com/5623x3ae" target="_blank" rel="noopener">RSVP for San Francisco</a>
+              <a class="btn" href="https://merryshipmas.com/" target="_blank" rel="noopener">merryshipmas.com</a>
+            </div>
+          </div>
+        </div></article>
         <div class="kicker live">This Week in San Francisco</div>
         <a href="#listings"><h2 class="hl" id="leadHl">San Francisco's Week, Ranked</h2></a>
         <p class="dek" id="leadDek"></p>
@@ -883,6 +908,9 @@ function sunTimes(day) {
   return { rise: toDate(Jt - w / 360), set: toDate(Jt + w / 360) };
 }
 
+// The featured event comes down by itself after its last day (Pacific time).
+{ const f = document.getElementById("feature");
+  if (f && new Date().toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" }) > f.dataset.until) f.remove(); }
 const withTimeout = (p, ms) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error("timeout")), ms))]);
 
 async function fromOpenMeteo() {
