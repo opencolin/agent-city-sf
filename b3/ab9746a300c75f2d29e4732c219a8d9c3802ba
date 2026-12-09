@@ -1,0 +1,21 @@
+scripts/daily_agent.py
+  s_5223872918bdc2::t_cbc018d49e9871 312-358,361,366-400
+  s_5223872918bdc2::t_f8a9a3c2fea938 359-360,363
+  s_5223872918bdc2::t_fbf8e6d1e1ca5b 11-12,290-311,362,364-365,401-408,524
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b3ab9746a300c75f2d29e4732c219a8d9c3802ba",
+  "prompts": {},
+  "sessions": {
+    "s_5223872918bdc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3804b475-5484-43ec-8ccd-cc9c939c5c25",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
