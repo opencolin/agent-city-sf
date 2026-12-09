@@ -8,6 +8,8 @@ which redeploys buildweek.ai. Steps:
      #buildweek and event links people are sharing.
   3. Read each new event link. Luma pages are parsed directly; other pages go to an LLM that
      pulls out the name, date, time and place. Only Bay Area events in the next 30 days are kept.
+     Then Hackathon Radar: its public list and its San Francisco page name the hackathons, and each
+     one's page there gives the date, the place and the organizer's own link.
   4. Pick the Bay Area posts tagged #buildweek, #buildswag or #brunchlife for public/social.json.
   5. Drop past events, tag each event with up to three topics, add venues and flyers, and write
      public/agent.json (what ran, what was added).
@@ -285,6 +287,125 @@ def add_events(candidates):
     return events, added
 
 
+# ── 3b. Hackathon Radar ──────────────────────────────────────────────────────
+
+RADAR = "https://www.hackathonradar.com"
+# The list they publish for reuse (live now or starting within a week, worldwide) and their San Francisco
+# page (further out). Their API is for key holders and robots.txt keeps crawlers off it, so it isn't used.
+RADAR_LIST = "https://raw.githubusercontent.com/Hackathon-Radar/hackathons/HEAD/README.md"
+RADAR_CITY = RADAR + "/discover/san-francisco"
+RADAR_PAGE = re.compile(r"hackathonradar\.com/database/hackathon/([a-z0-9-]{3,120})|\"/database/hackathon/([a-z0-9-]{3,120})\"")
+RADAR_UA = {"user-agent": "buildweek-events/1.0 (+https://buildweek.ai)"}
+RADAR_MAX = 60  # pages read per run
+
+
+def radar_slugs():
+    """The hackathons worth a look: in-person or hybrid rows of the list that name a Bay Area city, and
+    everything on the San Francisco page."""
+    slugs = []
+    try:
+        for line in http(RADAR_LIST, headers=RADAR_UA).splitlines():
+            if line.startswith("| [") and BAY.search(line) and "Online" not in line.split("|")[-3]:
+                slugs += [a or b for a, b in RADAR_PAGE.findall(line)][:1]
+    except Exception as err:
+        say(f"hackathon radar: could not read the list: {err}")
+    for url in dict.fromkeys([RADAR_CITY, f"{RADAR_CITY}/{UNTIL.year}"]):  # the year page reaches further ahead
+        try:
+            slugs += [a or b for a, b in RADAR_PAGE.findall(http(url, headers=RADAR_UA))]
+        except Exception as err:
+            say(f"hackathon radar: could not read {url}: {err}")
+    return list(dict.fromkeys(slugs))
+
+
+def radar_event(slug):
+    """One hackathon's page as an event row, or None when it is online, outside the Bay Area or unreadable."""
+    page = f"{RADAR}/database/hackathon/{slug}"
+    html = http(page, headers=RADAR_UA)
+    ev = None
+    for m in re.finditer(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', html, re.S):
+        try:
+            d = json.loads(m.group(1))
+        except ValueError:
+            continue
+        if isinstance(d, dict) and d.get("@type") == "Event" and d.get("startDate"):
+            ev = d
+    if not ev or "Online" in str(ev.get("eventAttendanceMode")) or "Cancelled" in str(ev.get("eventStatus")):
+        return None
+    place = ev.get("location") if isinstance(ev.get("location"), dict) else {}
+    addr = place.get("address") if isinstance(place.get("address"), dict) else {}
+    locality, street = str(addr.get("addressLocality") or place.get("name") or ""), str(addr.get("streetAddress") or "").strip()
+    hit = BAY.search(locality) or BAY.search(street)
+    if not hit:
+        return None
+    city = next((c for c in ("San Francisco", "Berkeley", "Oakland", "Palo Alto", "Mountain View", "Sunnyvale", "San Jose",
+                             "Menlo Park", "Redwood City", "San Mateo", "Cupertino", "Santa Clara", "Burlingame",
+                             "Los Altos", "Los Gatos", "Fremont", "Emeryville", "Alameda", "Saratoga", "Milpitas",
+                             "Foster City", "Hayward", "Walnut Creek") if c.lower() in (locality + " " + street).lower()),
+                "Palo Alto" if hit.group(0).lower() == "stanford" else hit.group(0).title())
+    start = dt.datetime.fromisoformat(ev["startDate"].replace("Z", "+00:00")).astimezone(PT)
+    # The page's own record follows its slug in the page data: the organizer's link and the map point.
+    data = html.replace('\\"', '"')
+    at = data.find(f'"slug":"{slug}"')
+    own = data[at:at + 8000] if at >= 0 else ""
+    # Where to sign up, else the event's own site; a bare home page says nothing about the event, so then our source's page.
+    urls = [u for key in ("registration_url", "website_url")
+            for u in re.findall(rf'"{key}":"(https?://[^"\\\s]{{4,400}})"', own)[:1] if web_link(u)]
+    link = next((event_link(u) or u.split("#")[0] for u in urls if urllib.parse.urlsplit(u).path.strip("/")), page)
+    spot = re.search(r'"lat":(-?\d+(?:\.\d+)?),"lng":(-?\d+(?:\.\d+)?)', own)
+    lat, lng = (float(spot.group(1)), float(spot.group(2))) if spot else (None, None)
+    if lat is not None and not (36.9 <= lat <= 38.6 and -123.2 <= lng <= -121.5):
+        lat = lng = None
+    venue = street.split(",")[0].strip() or None
+    name = re.sub(r"\s+", " ", str(ev.get("name") or "")).strip()[:200]
+    if venue and (name.startswith(venue) or (BAY.search(venue) and not re.search(r"\d", venue))):  # the title or just the city, not a place
+        venue = None
+    out = {
+        "name": name, "date": start.strftime("%Y-%m-%d"),
+        "time": start.strftime("%-I:%M %p"), "location": f"{city}, CA", "hosts": [], "link": link,
+        "source": "Hackathon Radar", "score": 0, "kind": "hackathon",
+        "venue": venue, "address": street if venue and "," in street else None, "city": city, "lat": lat, "lng": lng,
+        "venue_visibility": "public" if venue else "guests-only", "found_by": "agent",
+    }
+    return {k: v for k, v in out.items() if v is not None} if out["name"] else None
+
+
+def add_radar(events):
+    """Add Hackathon Radar's Bay Area hackathons that aren't on the site yet. Changes `events`; returns what it added."""
+    slugs = radar_slugs()
+    added, read, far, listed = [], 0, 0, 0
+    for slug in slugs[:RADAR_MAX]:
+        try:
+            r = radar_event(slug)
+            read += 1
+        except Exception as err:
+            say(f"  hackathon radar: could not read {slug}: {err}")
+            continue
+        finally:
+            time.sleep(0.5)
+        if not r or not (TODAY.isoformat() <= r["date"] <= UNTIL.isoformat()):
+            far += 1
+            continue
+        if r["link"] in events or is_dupe(r, events):
+            listed += 1
+            continue
+        if "luma.com/" in r["link"]:  # the organizer's Luma page has the venue, hosts and flyer
+            try:
+                full = luma_event(r["link"])
+                if full and full["date"] == r["date"]:
+                    r = {**full, "kind": "hackathon"}
+            except Exception as err:
+                say(f"  could not read {r['link']}: {err}")
+            if r["link"] in events or is_dupe(r, events):  # the same event under its Luma name or address
+                listed += 1
+                continue
+        events[r["link"]] = r
+        added.append(r)
+        say(f"  + {r['date']} {r['name'][:70]} ({r['link']})")
+    say(f"hackathon radar: {len(slugs)} Bay Area hackathons named, {read} pages read; {len(added)} added, "
+        f"{listed} already listed, {far} online, elsewhere or outside the next {DAYS} days")
+    return added
+
+
 # ── 4. Social ────────────────────────────────────────────────────────────────
 
 def post_of(t):
@@ -400,6 +521,7 @@ def main():
     refresh_known()
     candidates, tweets = discover()
     events, added = add_events(candidates)
+    added += add_radar(events)
     keep_from = (TODAY - dt.timedelta(days=1)).isoformat()
     rows = sorted((e for e in events.values() if e["date"] >= keep_from and web_link(e["link"])), key=lambda e: (e["date"], e.get("time") or ""))
     dropped = len(events) - len(rows)
