@@ -388,7 +388,7 @@ def add_radar(events):
         if r["link"] in events or is_dupe(r, events):
             listed += 1
             continue
-        if "luma.com/" in r["link"]:  # the organizer's Luma page has the venue, hosts and flyer
+        if r["link"].startswith("https://luma.com/"):  # the organizer's Luma page has the venue, hosts and flyer
             try:
                 full = luma_event(r["link"])
                 if full and full["date"] == r["date"]:
