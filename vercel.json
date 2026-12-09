@@ -5,9 +5,16 @@
   "functions": {
     "api/data.js": {
       "includeFiles": "public/fallback/**"
+    },
+    "api/mcp.js": {
+      "includeFiles": "public/fallback/events.json"
     }
   },
   "rewrites": [
+    {
+      "source": "/mcp",
+      "destination": "/api/mcp"
+    },
     {
       "source": "/events.json",
       "destination": "/api/data?file=events"

@@ -10,7 +10,7 @@ import { FILES, join } from "../pipeline/store.mjs";
 
 const SCHEMA = "buildweek";
 
-async function fromDatabase(file) {
+export async function fromDatabase(file) {
   if (!process.env.BUILDWEEK_READ_DATABASE_URL || process.env.BUILDWEEK_DATA_FROM === "file") return null;
   const db = new pg.Client({ connectionString: process.env.BUILDWEEK_READ_DATABASE_URL, connectionTimeoutMillis: 4000, statement_timeout: 4000 });
   await db.connect();

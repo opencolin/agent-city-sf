@@ -28,6 +28,14 @@ Setup: install the Tenki GitHub App on this repo, then add the repo secrets `TAV
 python3 scripts/daily_agent.py --dry-run
 ```
 
+## For AI agents (MCP)
+
+The calendar is a read-only MCP server at `https://buildweek.ai/mcp` (Streamable HTTP, no key). The code is `api/mcp.js`.
+
+    claude mcp add --transport http buildweek https://buildweek.ai/mcp
+
+Tools: `list_events` (every event; narrow by date, kind, city or words; pages with `more`) and `events_overview` (counts by kind, city, topic and day).
+
 ## Run locally
 
 ```bash
