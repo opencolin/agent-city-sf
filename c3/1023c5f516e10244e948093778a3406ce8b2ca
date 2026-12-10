@@ -1,0 +1,23 @@
+scripts/fetch_calendars.py
+  s_5223872918bdc2::t_b9461635351e2c 24
+scripts/daily_agent.py
+  s_5223872918bdc2::t_b9461635351e2c 10,47
+README.md
+  s_5223872918bdc2::t_b9461635351e2c 22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c31023c5f516e10244e948093778a3406ce8b2ca",
+  "prompts": {},
+  "sessions": {
+    "s_5223872918bdc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3804b475-5484-43ec-8ccd-cc9c939c5c25",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
