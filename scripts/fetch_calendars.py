@@ -21,7 +21,7 @@ from paths import DATA  # noqa: E402
 OUT = DATA / "events.json"
 UA = {"user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"}
 PT = ZoneInfo("America/Los_Angeles")
-DAYS = 30
+DAYS = 60
 BAY = re.compile(r"San Francisco|Berkeley|Oakland|Palo Alto|Mountain View|Sunnyvale|San Jose|Menlo|Redwood|San Mateo|Stanford|Cupertino|Santa Clara|Burlingame|Los Altos|Los Gatos|Fremont|Emeryville|Alameda|Saratoga|Milpitas|Foster City|Hayward|Walnut Creek", re.I)
 
 # Luma calendar slug -> the source name used on the site (matches eventhunt's naming where it overlaps).

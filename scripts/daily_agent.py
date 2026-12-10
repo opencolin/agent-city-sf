@@ -7,7 +7,7 @@ which redeploys buildweek.ai. Steps:
   2. Discover: Tavily web searches for Bay Area builder events, and AIsa X searches for
      #buildweek and event links people are sharing.
   3. Read each new event link. Luma pages are parsed directly; other pages go to an LLM that
-     pulls out the name, date, time and place. Only Bay Area events in the next 30 days are kept.
+     pulls out the name, date, time and place. Only Bay Area events in the next 60 days are kept.
      Then Hackathon Radar: its public list and its San Francisco page name the hackathons, and each
      one's page there gives the date, the place and the organizer's own link.
   4. Pick the Bay Area posts tagged #buildweek, #buildswag or #brunchlife for public/social.json.
@@ -44,7 +44,7 @@ from fetch_calendars import BAY, PT, UA, is_dupe, kind_of, row, web_link  # noqa
 EVENTS = DATA / "events.json"
 SOCIAL = DATA / "social.json"
 REPORT = DATA / "agent.json"
-DAYS = 30
+DAYS = 60
 DRY = "--dry-run" in sys.argv
 TODAY = dt.datetime.now(PT).date()
 UNTIL = TODAY + dt.timedelta(days=DAYS)
