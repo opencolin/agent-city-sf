@@ -17,7 +17,9 @@ which redeploys buildweek.ai. Steps:
 Environment:
   TAVILY_API_KEY     web search (tavily.com)
   AISA_API_KEY       X search, and the model that reads non-Luma event pages and picks relevant
-                     posts (aisa.one; without it only Luma links are added and posts are picked by keyword)
+                     posts (aisa.one; without it only Luma links are added and posts are picked by keyword.
+                     If the model can't be used, the run still finishes: no non-Luma events, topics or
+                     new posts, and agent.json says why in "ai_error")
   AGENT_MODEL        model id on AIsa (default claude-sonnet-5-5)
 
   python3 scripts/daily_agent.py            # full run
@@ -77,6 +79,14 @@ X_QUERIES = [
 SOCIAL_TAGS = {"buildweek", "buildswag", "brunchlife", "sfbuildweek"}
 
 log = []
+for k in ("TAVILY_API_KEY", "AISA_API_KEY"):  # a pasted newline breaks the request, and the error would quote the key
+    if k in os.environ:
+        os.environ[k] = os.environ[k].strip()
+
+
+def reason(err):
+    """What to log about a failed call. The log is public, and an error's text can quote a request header, key and all."""
+    return f"HTTP {err.code}" if isinstance(err, urllib.error.HTTPError) else type(err).__name__
 
 
 def say(msg):
@@ -160,7 +170,7 @@ def discover():
         try:
             res = tavily(q)
         except Exception as err:
-            say(f"tavily {q!r} failed: {err}")
+            say(f"tavily {q!r} failed: {reason(err)}")
             continue
         n = 0
         for r in res:
@@ -174,7 +184,7 @@ def discover():
         try:
             res = aisa_x(q)
         except Exception as err:
-            say(f"aisa {q!r} failed: {err}")
+            say(f"aisa {q!r} failed: {reason(err)}")
             continue
         n = 0
         for t in res:
@@ -207,17 +217,33 @@ def luma_event(link):
     return r
 
 
+ai = {"error": None, "off": False}  # what went wrong with the model this run; once "off", it isn't asked again
+
+
 def llm(prompt, max_tokens=4000):
+    """The model's answer as a list, or None when there is no key or the model can't be used (out of credit,
+    refused, not responding, or not answering with a list). The run carries on: most events don't need it."""
     key = os.environ.get("AISA_API_KEY")
-    if not key:
+    if not key or ai["off"]:
         return None
-    d = json.loads(http("https://api.aisa.one/v1/messages", {  # AIsa serves the Anthropic Messages API
-        "model": os.environ.get("AGENT_MODEL", "claude-sonnet-5-5"), "max_tokens": max_tokens,
-        "messages": [{"role": "user", "content": prompt}],
-    }, {"x-api-key": key, "anthropic-version": "2023-06-01"}, timeout=180))
-    text = "".join(b.get("text", "") for b in d.get("content", []))
-    m = re.search(r"\[.*\]|\{.*\}", text, re.S)
-    return json.loads(m.group(0)) if m else None
+    try:
+        d = json.loads(http("https://api.aisa.one/v1/messages", {  # AIsa serves the Anthropic Messages API
+            "model": os.environ.get("AGENT_MODEL", "claude-sonnet-5-5"), "max_tokens": max_tokens,
+            "messages": [{"role": "user", "content": prompt}],
+        }, {"x-api-key": key, "anthropic-version": "2023-06-01"}, timeout=180))
+        text = "".join(b.get("text", "") for b in d.get("content", []))
+        m = re.search(r"\[.*\]|\{.*\}", text, re.S)
+        res = json.loads(m.group(0)) if m else None
+        if not isinstance(res, list):
+            raise ValueError("no list in the answer")
+        return res
+    except Exception as err:
+        ai["error"] = reason(err)
+        ai["off"] = isinstance(err, OSError) and getattr(err, "code", None) != 400  # refused or not responding
+        say(f"warning: AI step skipped, aisa.one gave no usable answer ({ai['error']})")
+        if os.environ.get("GITHUB_ACTIONS"):
+            print(f"::warning title=AI step skipped::aisa.one gave no usable answer ({ai['error']})", flush=True)
+        return None
 
 
 def extract_events(pages):
@@ -225,7 +251,7 @@ def extract_events(pages):
     if not pages or not os.environ.get("AISA_API_KEY"):
         return []
     items = [{"id": i, "url": u, "title": p["title"], "text": p["text"][:4000]} for i, (u, p) in enumerate(pages.items())]
-    out = []
+    out, bad = [], 0
     for i in range(0, len(items), 12):
         batch = items[i:i + 12]
         res = llm(f"""Today is {TODAY.isoformat()} in San Francisco. Below are web pages that may be event listings.
@@ -241,16 +267,28 @@ city, venue (or null), hosts (array of org names, up to 4), kind ("hackathon", "
 Pages:
 {json.dumps(batch, ensure_ascii=False)}""") or []
         for e in res if isinstance(res, list) else []:
-            src = next((b for b in batch if b["id"] == e.get("id")), None)
-            if not src or not e.get("date") or not BAY.search(e.get("city") or ""):
+            try:  # everything saved from the answer is checked: the page and the run both rely on these types
+                name, city = e["name"].strip(), e["city"].strip()
+                day = dt.date.fromisoformat(e["date"]).isoformat()
+                if not name or not city:
+                    raise ValueError
+            except (AttributeError, KeyError, TypeError, ValueError):
+                bad += 1
                 continue
+            src = next((b for b in batch if b["id"] == e.get("id")), None)
+            if not src or not BAY.search(city):
+                continue
+            hosts = [h for h in e["hosts"] if isinstance(h, str)] if isinstance(e.get("hosts"), list) else []
+            when, venue = (e[k] if isinstance(e.get(k), str) else None for k in ("time", "venue"))
             out.append({k: v for k, v in {
-                "name": e["name"].strip(), "date": e["date"], "time": e.get("time"), "location": f"{e['city']}, CA",
-                "hosts": e.get("hosts") or [], "link": src["url"], "source": (e.get("hosts") or [urllib.parse.urlsplit(src["url"]).netloc])[0],
-                "score": 0, "kind": e.get("kind") if e.get("kind") in ("hackathon", "demo", "talk", "social") else kind_of(e["name"]),
-                "venue": e.get("venue"), "city": e["city"], "venue_visibility": "public" if e.get("venue") else "guests-only",
+                "name": name, "date": day, "time": when, "location": f"{city}, CA",
+                "hosts": hosts, "link": src["url"], "source": (hosts or [urllib.parse.urlsplit(src["url"]).netloc])[0],
+                "score": 0, "kind": e.get("kind") if e.get("kind") in ("hackathon", "demo", "talk", "social") else kind_of(name),
+                "venue": venue, "city": city, "venue_visibility": "public" if venue else "guests-only",
                 "found_by": "agent",
             }.items() if v is not None})
+    if bad:
+        say(f"  {bad} AI answers skipped: name, date or city missing or malformed")
     return out
 
 
@@ -442,8 +480,8 @@ builders, swag, or brunch with builders in SF or the Bay Area. Drop spam, ads, c
 Return only a JSON array of the kept post urls.
 
 {json.dumps([{"url": p["url"], "author": p["author"], "text": p["caption"]} for p in posts], ensure_ascii=False)}""", 2000)
-        keep = set(keep or [])
-        return [p for p in posts if p["url"] in keep]
+        urls = {u for u in keep or [] if isinstance(u, str)}
+        return [p for p in posts if p["url"] in urls]  # no usable answer: nothing new goes public unfiltered
     # Without an LLM, require an explicit Bay Area mention.
     return [p for p in posts if BAY.search(p["caption"]) or re.search(r"\bSF\b|Bay Area", p["caption"])]
 
@@ -532,12 +570,16 @@ def main():
     tag_topics(rows)
     EVENTS.write_text(json.dumps(rows, indent=1, ensure_ascii=False))
     SOCIAL.write_text(json.dumps(social, indent=1, ensure_ascii=False))
-    subprocess.run([sys.executable, str(ROOT / "scripts" / "fetch_venues.py")], timeout=900)  # only reads events without one
-    subprocess.run([sys.executable, str(ROOT / "scripts" / "fetch_covers.py")], timeout=900)  # flyers for anything new
+    for script in ("fetch_venues.py", "fetch_covers.py"):  # venues for events without one, flyers for anything new
+        try:
+            subprocess.run([sys.executable, str(ROOT / "scripts" / script)], timeout=900)
+        except subprocess.TimeoutExpired:
+            say(f"{script} ran out of time; its additions are skipped this run")
     REPORT.write_text(json.dumps({
         "ran_at": started.isoformat(timespec="minutes"), "events": len(rows), "added": [
             {k: e.get(k) for k in ("name", "date", "link", "source")} for e in added],
         "dropped": dropped, "posts_added": len(social_added), "log": log,
+        **({"ai_error": ai["error"]} if ai["error"] else {}),
     }, indent=1, ensure_ascii=False))
 
 

@@ -15,6 +15,8 @@ export async function compare(db, { maxAgeHours = 36, maxDrift = 0.05 } = {}) {
     const entry = { file, old: { ageHours: old ? hours(old.refreshedAt) : null }, new: { ageHours: live ? hours(live.refreshedAt) : null }, sections: [] };
     report.files.push(entry);
     if (!live) { report.problems.push(`${file}: no live copy`); continue; }
+    // The run finishes without the AI model when it can't be used, so say so here: this task's failure is the alert.
+    if (file === "agent" && live.json.ai_error) report.problems.push(`agent: the last run could not use the AI model (${live.json.ai_error})`);
     if (entry.new.ageHours > maxAgeHours) report.problems.push(`${file}: the live copy is ${entry.new.ageHours} h old (limit ${maxAgeHours})`);
     if (!old) { report.problems.push(`${file}: no copy from the old pipeline to compare with`); continue; }
     // A stale baseline makes "no drift" meaningless, so it is a problem too, not a pass.
