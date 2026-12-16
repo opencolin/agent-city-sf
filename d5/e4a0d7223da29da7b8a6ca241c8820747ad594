@@ -1,0 +1,23 @@
+pipeline/compare.mjs
+  s_5223872918bdc2::t_e6e244a8fbb263 18-19
+scripts/daily_agent.py
+  s_5223872918bdc2::t_29eb949d65d654 229-235,240,244
+  s_5223872918bdc2::t_e6e244a8fbb263 20-22,82-89,173,187,220-222,224-225,227,236-239,241-243,245,254,270-277,279,281-282,284-287,290-291,483-484,573-577,582
+  s_5223872918bdc2::t_cf7560274cd86f 228
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d5e4a0d7223da29da7b8a6ca241c8820747ad594",
+  "prompts": {},
+  "sessions": {
+    "s_5223872918bdc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3804b475-5484-43ec-8ccd-cc9c939c5c25",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
